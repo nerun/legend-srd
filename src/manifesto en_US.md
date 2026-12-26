@@ -42,4 +42,4 @@ Daniel Dias Rodrigues
 
 [^1]: Michael Hart, "The History and Philosophy of Project Gutenberg," *Project Gutenberg*, August 1992, [https://www.gutenberg.org/about/<wbr>background/history\_and\_<wbr>philosophy.html](https://www.gutenberg.org/about/background/history_and_philosophy.html#the-project-gutenberg-philosophy-continued-2).
 
-[^2]: "Getting started with pandoc. Step 6: Converting a File," *Pandoc*, accessed July 27, 2023, https://pandoc.org/getting-started.html#step-6-converting-a-file.
+[^2]: "Getting started with pandoc. Step 6: Converting a File," *Pandoc*, accessed July 27, 2023, [https://pandoc.org/<wbr>getting-started.html#<wbr>step-6-converting-a-file](https://pandoc.org/getting-started.html#step-6-converting-a-file).

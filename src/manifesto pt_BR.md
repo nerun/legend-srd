@@ -8,7 +8,7 @@ Isso é relevante porque o formato ASCII resistiu ao teste do tempo e é conside
 
 Nas palavras do Projeto Gutenberg:[^1]
 
-> O ponto principal de tudo isso é que, anos à frente, os textos eletrônicos do Projeto Gutenberg ainda serão viáveis, mas programa após programa, sistema operacional após sistema operacional vão acabar como os dinossauros — assim como todo o hardware que os roda. Claro que isso vale para todos os etexts em ASCII simples... não apenas aqueles que você conseguiu acessar do Projeto Gutenberg. A questão é que daqui a uma década provavelmente não teremos os mesmos sistemas operacionais, nem os mesmos programas, e portanto todos os vários tipos de etexts que não forem ASCII simples estarão obsoletos. Precisamos ter etexts em arquivos que um programa leitor/pesquisador de ASCII simples consiga lidar; isso não quer dizer que nunca deve haver marcação... apenas que as formas de marcação devem ser facilmente conversíveis em arquivos ASCII simples, para que sua utilidade não expire quando os programas deixarem de existir. Lembra de toda a dor de cabeça com programas CONVERT para transformar arquivos de processadores de texto antigos em ASCII simples?
+> O ponto principal de tudo isso é que, daqui a muitos anos, os textos eletrônicos do Projeto Gutenberg ainda serão viáveis, mas programa após programa, sistema operacional após sistema operacional vão acabar como os dinossauros — assim como todo o hardware que os roda. Claro que isso vale para todos os textos eletrônicos em ASCII simples... não apenas aqueles que você conseguiu acessar do Projeto Gutenberg. A questão é que daqui a uma década provavelmente não teremos os mesmos sistemas operacionais, nem os mesmos programas, e portanto todos os vários tipos de textos eletrônicos que não forem ASCII simples estarão obsoletos. Precisamos ter textos eletrônicos em arquivos que um programa de leitura e pesquisa de ASCII simples consiga lidar; isso não quer dizer que nunca deve haver marcação... apenas que as formas de marcação devem ser facilmente conversíveis em arquivos ASCII simples, para que sua utilidade não expire quando os programas deixarem de existir. Lembra de toda a dor de cabeça com programas de CONVERSÃO para transformar arquivos de antigos processadores de texto em ASCII simples?
 
 ## Markdown
 
@@ -36,10 +36,10 @@ O nome do arquivo `teste.md` diz ao Pandoc qual arquivo converter. A opção `-s
 
 A aparência geral do arquivo convertido é excelente — não há realmente nada do que reclamar.
 
-27 de julho de 2023 (_revisado em 17 de julho de 2025_)
+27 de julho de 2023 (_revisado em 13 de junho de 2026_)
 
 Daniel Dias Rodrigues
 
 [^1]: Michael Hart, "The History and Philosophy of Project Gutenberg", *Project Gutenberg*, Agosto de 1992, [https://www.gutenberg.org/about/<wbr>background/history\_and\_<wbr>philosophy.html](https://www.gutenberg.org/about/background/history_and_philosophy.html#the-project-gutenberg-philosophy-continued-2).
 
-[^2]: "Getting started with pandoc. Step 6: Converting a File", *Pandoc*, acessado em 27 de Julho de 2023, https://pandoc.org/getting-started.html#step-6-converting-a-file.
+[^2]: "Getting started with pandoc. Step 6: Converting a File", *Pandoc*, acessado em 27 de Julho de 2023, [https://pandoc.org/<wbr>getting-started.html#<wbr>step-6-converting-a-file](https://pandoc.org/getting-started.html#step-6-converting-a-file).
