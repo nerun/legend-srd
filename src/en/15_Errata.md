@@ -88,27 +88,31 @@ This chapter is not part of the original book. It lists the errors found in the 
 
 ### 6. Combat
 
-| Section                                                           | Original                       | Correction                                  |
-|-------------------------------------------------------------------|--------------------------------|---------------------------------------------|
-| Alaric's Tale                                                     | Lilana                         | Lilina (the spelling used elsewhere)        |
-| Alaric's Tale                                                     | underground layer of the troll | underground lair of the troll               |
-| Combat Skills and Styles                                          | AnAdventurer                   | An Adventurer                               |
-| Combat Actions                                                    | defensive as he wishes When    | defensive as he wishes. When                |
-| Combat Actions                                                    | tthe Adventurer                | the Adventurer                              |
-| No Combat Actions Remaining/Taking No Action                      | remaining or taking no action  | remaining or is taking no action            |
-| Success Levels and Combat Manoeuvres                              | particular type or weapon      | particular type of weapon                   |
-| Combat Manoeuvres Summary Table                                   | Tangle                         | Entangle (the name used in its description) |
-| Multiple Opponents                                                | Combat Acton                   | Combat Action                               |
-| Unarmed Combat                                                    | by gauging, twisting           | by gouging, twisting                        |
-| Ranged Attacks                                                    | aAttacker                      | Attacker                                    |
-| Charging                                                          | Evade skill verses the         | Evade skill versus the                      |
-| Major Wound (Hit Location has lost twice its starting Hit Points) | greater than it's starting     | greater than its starting                   |
-| Optional Combat Rules For Non-Player Characters                   | offers are several             | offers several                              |
-| General Hit Points                                                | 12 General Hits Points         | 12 General Hit Points                       |
-| Alaric's Tale – The Goblin Fight                                  | 1D8+1damage                    | 1D8+1 damage                                |
-| Alaric's Tale – The Goblin Fight                                  | damage, , Size                 | damage, Size                                |
-| First Combat Round                                                | its scores 09                  | it scores 09                                |
-| Second Combat Round                                               | All three goblin are           | All three goblins are                       |
+| Section                                                           | Original                                     | Correction                                          |
+|-------------------------------------------------------------------|----------------------------------------------|-----------------------------------------------------|
+| Alaric's Tale                                                     | Lilana                                       | Lilina (the spelling used elsewhere)                |
+| Alaric's Tale                                                     | underground layer of the troll               | underground lair of the troll                       |
+| Combat Skills and Styles                                          | AnAdventurer                                 | An Adventurer                                       |
+| Combat Actions                                                    | defensive as he wishes When                  | defensive as he wishes. When                        |
+| Combat Actions                                                    | tthe Adventurer                              | the Adventurer                                      |
+| No Combat Actions Remaining/Taking No Action                      | remaining or taking no action                | remaining or is taking no action                    |
+| Success Levels and Combat Manoeuvres                              | particular type or weapon                    | particular type of weapon                           |
+| Combat Manoeuvres Summary Table                                   | Tangle                                       | Entangle (the name used in its description)         |
+| Multiple Opponents                                                | Combat Acton                                 | Combat Action                                       |
+| Unarmed Combat                                                    | by gauging, twisting                         | by gouging, twisting                                |
+| Ranged Attacks                                                    | aAttacker                                    | Attacker                                            |
+| Range                                                             | beyond the weapon's Range automatically fail | beyond double the weapon's Range automatically fail |
+| Charging                                                          | Evade skill verses the                       | Evade skill versus the                              |
+| Major Wound (Hit Location has lost twice its starting Hit Points) | greater than it's starting                   | greater than its starting                           |
+| Optional Combat Rules For Non-Player Characters                   | offers are several                           | offers several                                      |
+| General Hit Points                                                | 12 General Hits Points                       | 12 General Hit Points                               |
+| Alaric's Tale – The Goblin Fight                                  | 1D8+1damage                                  | 1D8+1 damage                                        |
+| Alaric's Tale – The Goblin Fight                                  | damage, , Size                               | damage, Size                                        |
+| First Combat Round                                                | its scores 09                                | it scores 09                                        |
+| First Combat Round                                                | still rammed into the mean goblin's chest    | still rammed into the mean goblin's abdomen         |
+| Second Combat Round                                               | Dragon Breath inflicts 1D10                  | Dragon's Breath inflicts 1D10                       |
+| Second Combat Round                                               | to cast a Dragon Breath spell                | to cast a Dragon's Breath spell                     |
+| Second Combat Round                                               | All three goblin are                         | All three goblins are                               |
 
 ### 7. Magic
 
@@ -211,6 +215,11 @@ The following points look like errors, but the book does not make clear what the
   - **General Items** (Equipment): the 2m chain inflicts 1D6 damage as a weapon, has 8 AP and 8 HP and costs 40 SP, but the Chain in the Close Combat Weapons table, also two metres long, has 1D4, 8/6 and 10 SP.
   - **General Items** (Equipment): used as a weapon, the scythe is considered a "bill", which is not in the Close Combat Weapons table.
   - **Riding and Animal Supplies** (Equipment): the text mentions "the Beasts and Cohorts chapter of this book", but the book has no such chapter.
+  - **Armour Penalty** (Combat): in Alaric's Tale, soft leather has 2 AP, but the Armour Types and Costs table gives 1 AP to Soft Leather and 2 AP to Hard Leather.
+  - **General Hit Points** (Combat): by the rule, a foe with 14 HP and a Critical Wound rating of 7 dies at –7, that is, after 21 points of damage, but the example says "14 or more".
+  - **NPC Critical Wound Table** (Combat): in the example the result is 10, which means knocked back 1 metre and Stunned, but the broo is described as dazed and has to make a Resilience test, which results 10–11 do not ask for.
+  - **First Combat Round** (Combat): Alaric chooses Pin Weapon with a roll of 59, but this manoeuvre needs a critical success.
+  - **Second Combat Round** (Combat): Alaric has Common Magic 64%, but at the end of the Adventurer Creation chapter he has 34%.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
