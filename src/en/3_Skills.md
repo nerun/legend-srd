@@ -595,7 +595,7 @@ Every Adventurer with a Language skill of 50% or more is fluent in that language
 
 Civilised cultures are more likely than other cultures to have developed literacy although this does not mean that every barbarian or nomad culture, for example, has no written form of its language. It is therefore up to the Games Master to decide if fluency in a language also includes the ability to read and write it, depending on the nature and circumstances of the campaign. If the Games Master wishes the literacy percentage of the Adventurer's language may be higher or lower than the spoken skill, in which case an appropriate bonus or penalty can be applied to the base Language skill.
 
-If the Adventurer scores a critical success he has achieved a superb grasp of the language. He gains a bonus equal to his Language critical score for any tests involving communication of personal credibility.
+If the Adventurer scores a critical success he has achieved a superb grasp of the language. He gains a bonus equal to his Language critical score for any tests involving communication and personal credibility.
 
 On a fumble the Adventurer has completely misunderstood or mangled the nuances of the language. All immediate Skill Tests involving communication and personal credibility suffer a penalty.
 
