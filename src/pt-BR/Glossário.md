@@ -11,109 +11,119 @@ Regras:
 
 ## Termos gerais
 
-| Inglês                          | pt-BR                                     |
-|---------------------------------|-------------------------------------------|
-| 1H / 2H (armas)                 | 1M / 2M                                   |
-| Abstract Fatigue                | Fadiga Abstrata                           |
-| Advanced Adventurers            | Aventureiros Experientes                  |
-| Advanced Skills                 | Perícias Avançadas                        |
-| Adventurer                      | Aventureiro                               |
-| Adventurer Advancement          | Avanço de Aventureiro                     |
-| Adventurer Creation             | Criação de Aventureiro                    |
-| Adventurer sheet                | Ficha de Personagem                       |
-| Ageing                          | Envelhecimento                            |
-| Ally                            | Aliado                                    |
-| Armour Penalty                  | Penalidade de Armadura                    |
-| Armour Points (AP)              | Pontos de Armadura (PA)                   |
-| Assistance                      | Auxílio                                   |
-| Attributes                      | Atributos                                 |
-| Automatic Success / Failure     | Sucesso Automático / Falha Automática     |
-| Background Events               | Eventos do Passado                        |
-| Characteristic Design Points    | Pontos de Característica                  |
-| Characteristics                 | Características                           |
-| Close Combat                    | Combate Corpo a Corpo                     |
-| Combat Action (CA)              | Ação de Combate (AC)                      |
-| Combat Round                    | Rodada de Combate                         |
-| Combat Skill                    | Perícia de Combate                        |
-| Combat Style                    | Estilo de Combate                         |
-| Common Skills                   | Perícias Comuns                           |
-| Community                       | Comunidade                                |
-| Connections                     | Conexões                                  |
-| Contact                         | Contato                                   |
-| Copper Pieces (CP)              | Peças de Cobre (PC)                       |
-| Cost of Living                  | Custo de Vida                             |
-| critical score / value / range  | valor crítico                             |
-| Critical Success                | Sucesso Crítico                           |
-| Cultural Background             | Antecedente Cultural                      |
-| Damage                          | Dano                                      |
-| Damage Modifier                 | Modificador de Dano                       |
-| Difficulty and Haste            | Dificuldade e Pressa                      |
-| Down Time                       | Tempo Livre                               |
-| Encumbrance (ENC)               | Carga (CAG)                               |
-| Enemy                           | Inimigo                                   |
-| Exposure, Starvation and Thirst | Exposição, Fome e Sede                    |
-| Failure                         | Falha                                     |
-| Falling Objects                 | Objetos em Queda                          |
-| Falls                           | Quedas                                    |
-| Family Connections              | Conexões da Família                       |
-| Family Reputation               | Reputação da Família                      |
-| Family Ties                     | Laços de Família                          |
-| Fatigue                         | Fadiga                                    |
-| Free Skill Points               | Pontos de Perícia Livres                  |
-| Fumble                          | Falha Crítica                             |
-| Games Master                    | Mestre                                    |
-| grapple                         | agarrão                                   |
-| Group Test                      | Teste em Grupo                            |
-| healer's kit                    | kit de curandeiro                         |
-| Healing Rate                    | Velocidade de Cura                        |
-| Heroic Abilities                | Habilidades Heroicas                      |
-| Hero Points                     | Pontos Heroicos                           |
-| Hit Location                    | Local de Acerto                           |
-| Hit Points (HP)                 | Pontos de Vida (PV)                       |
-| Improvement Roll                | Teste de Experiência                      |
-| Improvement Roll Modifier       | Modificador de Teste de Experiência       |
-| Inanimate Objects               | Objetos Inanimados                        |
-| Knockback                       | Empurrão                                  |
-| Level of Success                | Nível de Sucesso                          |
-| Life Experiences                | Experiências de Vida                      |
-| Light / Medium / Heavy Activity | Atividade Leve / Média / Pesada           |
-| Local Time                      | Tempo Local                               |
-| Major Wound                     | Ferimento Grave                           |
-| Minor / Serious Wound           | Ferimento Leve / Ferimento Sério          |
-| Movement                        | Movimento                                 |
-| Non-Player Character            | Personagem do Mestre (NPC)                |
-| Normal / standard Success       | Sucesso Normal                            |
-| Odd Jobs                        | Bicos                                     |
-| Opposed Skills                  | Perícias Opostas                          |
-| opposed test                    | teste oposto                              |
-| Optional Rule                   | Regra Opcional                            |
-| Overloaded / Overloading        | Sobrecarregado / Sobrecarga               |
-| Points Build                    | Distribuição de Pontos                    |
-| Potency                         | Potência                                  |
-| Previous Experience             | Experiência Prévia                        |
-| Profession                      | Profissão                                 |
-| prone                           | caído no chão                             |
-| Quest                           | Missão                                    |
-| Random Roll, Assign             | Atribuição Aleatória, Distribuição Livre  |
-| Random Roll, In Order           | Atribuição Aleatória, Na Ordem            |
-| Ranged Combat                   | Combate à Distância                       |
-| Reach (arma)                    | Alcance                                   |
-| Rival                           | Rival                                     |
-| Silver Pieces (SP)              | Peças de Prata (PP)                       |
-| Size (arma)                     | Tamanho                                   |
-| Skill Points                    | Pontos de Perícia                         |
-| Skill Test                      | Teste de Perícia                          |
-| Skill Use (Combat Action)       | Uso de Perícia                            |
-| Sorting Test                    | Teste de Seleção                          |
-| sprint                          | correr em disparada                       |
-| Standard of Living              | Padrão de Vida                            |
-| Strategic Time                  | Tempo Estratégico                         |
-| Strike Rank                     | Categoria de Ataque                       |
-| teacher / mentor                | professor / mentor                        |
-| Team Test / reverse team test   | Teste de Equipe / teste de equipe inverso |
-| Time Scales                     | Escalas de Tempo                          |
-| Training                        | Treinamento                               |
-| Unarmed Combat                  | Combate Desarmado                         |
+| Inglês                                                  | pt-BR                                                                     |
+|---------------------------------------------------------|---------------------------------------------------------------------------|
+| 1H / 2H (armas)                                         | 1M / 2M                                                                   |
+| Abstract Fatigue                                        | Fadiga Abstrata                                                           |
+| Advanced Adventurers                                    | Aventureiros Experientes                                                  |
+| Advanced Skills                                         | Perícias Avançadas                                                        |
+| Adventurer                                              | Aventureiro                                                               |
+| Adventurer Advancement                                  | Avanço de Aventureiro                                                     |
+| Adventurer Creation                                     | Criação de Aventureiro                                                    |
+| Adventurer sheet                                        | Ficha de Personagem                                                       |
+| Ageing                                                  | Envelhecimento                                                            |
+| Ally                                                    | Aliado                                                                    |
+| Armour Penalty                                          | Penalidade de Armadura                                                    |
+| Armour Pieces                                           | Peças de Armadura                                                         |
+| Armour Points (AP)                                      | Pontos de Armadura (PA)                                                   |
+| Assistance                                              | Auxílio                                                                   |
+| Attributes                                              | Atributos                                                                 |
+| Automatic Success / Failure                             | Sucesso Automático / Falha Automática                                     |
+| Background Events                                       | Eventos do Passado                                                        |
+| Characteristic Design Points                            | Pontos de Característica                                                  |
+| Characteristics                                         | Características                                                           |
+| Close Combat                                            | Combate Corpo a Corpo                                                     |
+| Combat Action (CA)                                      | Ação de Combate (AC)                                                      |
+| Combat Manoeuvre                                        | Manobra de Combate                                                        |
+| Combat Round                                            | Rodada de Combate                                                         |
+| Combat Skill                                            | Perícia de Combate                                                        |
+| Combat Style                                            | Estilo de Combate                                                         |
+| Common Skills                                           | Perícias Comuns                                                           |
+| Community                                               | Comunidade                                                                |
+| Connections                                             | Conexões                                                                  |
+| Contact                                                 | Contato                                                                   |
+| Copper Penny (CP)                                       | Peça de Cobre (PC)                                                        |
+| Cost of Living                                          | Custo de Vida                                                             |
+| critical score / value / range                          | valor crítico                                                             |
+| Critical Success                                        | Sucesso Crítico                                                           |
+| Cultural Background                                     | Antecedente Cultural                                                      |
+| Damage                                                  | Dano                                                                      |
+| Damage Dice                                             | Dados de Dano                                                             |
+| Damage Modifier                                         | Modificador de Dano                                                       |
+| Difficulty and Haste                                    | Dificuldade e Pressa                                                      |
+| Down Time                                               | Tempo Livre                                                               |
+| Encumbrance (ENC)                                       | Carga (CAG)                                                               |
+| Enemy                                                   | Inimigo                                                                   |
+| Exposure, Starvation and Thirst                         | Exposição, Fome e Sede                                                    |
+| Failure                                                 | Falha                                                                     |
+| Falling Objects                                         | Objetos em Queda                                                          |
+| Falls                                                   | Quedas                                                                    |
+| Family Connections                                      | Conexões da Família                                                       |
+| Family Reputation                                       | Reputação da Família                                                      |
+| Family Ties                                             | Laços de Família                                                          |
+| Fatigue                                                 | Fadiga                                                                    |
+| Free Skill Points                                       | Pontos de Perícia Livres                                                  |
+| Fumble                                                  | Falha Crítica                                                             |
+| Games Master                                            | Mestre                                                                    |
+| Gold Crown (GC)                                         | Coroa de Ouro (CO)                                                        |
+| grapple                                                 | agarrão                                                                   |
+| Group Test                                              | Teste em Grupo                                                            |
+| healer's kit                                            | kit de curandeiro                                                         |
+| Healing Rate                                            | Velocidade de Cura                                                        |
+| Heroic Abilities                                        | Habilidades Heroicas                                                      |
+| Hero Points                                             | Pontos Heroicos                                                           |
+| Hit Location                                            | Local de Acerto                                                           |
+| Hit Points (HP)                                         | Pontos de Vida (PV)                                                       |
+| Improvement Roll                                        | Teste de Experiência                                                      |
+| Improvement Roll Modifier                               | Modificador de Teste de Experiência                                       |
+| improvised weapon                                       | arma improvisada                                                          |
+| Inanimate Objects                                       | Objetos Inanimados                                                        |
+| Knockback                                               | Empurrão                                                                  |
+| Lead Bit (LB)                                           | Lasca de Chumbo (LC)                                                      |
+| Level of Success                                        | Nível de Sucesso                                                          |
+| Life Experiences                                        | Experiências de Vida                                                      |
+| Light / Medium / Heavy Activity                         | Atividade Leve / Média / Pesada                                           |
+| Load (arma)                                             | Recarga                                                                   |
+| Local Time                                              | Tempo Local                                                               |
+| Major Wound                                             | Ferimento Grave                                                           |
+| Minor / Serious Wound                                   | Ferimento Leve / Ferimento Sério                                          |
+| Movement                                                | Movimento                                                                 |
+| Non-Player Character                                    | Personagem do Mestre (NPC)                                                |
+| Normal / standard Success                               | Sucesso Normal                                                            |
+| Odd Jobs                                                | Bicos                                                                     |
+| off-hand                                                | mão inábil                                                                |
+| Opposed Skills                                          | Perícias Opostas                                                          |
+| opposed test                                            | teste oposto                                                              |
+| Optional Rule                                           | Regra Opcional                                                            |
+| Overloaded / Overloading                                | Sobrecarregado / Sobrecarga                                               |
+| Parry                                                   | Aparar                                                                    |
+| Points Build                                            | Distribuição de Pontos                                                    |
+| Potency                                                 | Potência                                                                  |
+| Previous Experience                                     | Experiência Prévia                                                        |
+| Profession                                              | Profissão                                                                 |
+| prone                                                   | caído no chão                                                             |
+| Quest                                                   | Missão                                                                    |
+| Random Roll, Assign                                     | Atribuição Aleatória, Distribuição Livre                                  |
+| Random Roll, In Order                                   | Atribuição Aleatória, Na Ordem                                            |
+| Ranged Combat                                           | Combate à Distância                                                       |
+| Ranged weapon                                           | arma de longa distância                                                   |
+| Reach (arma): Touch / Short / Medium / Long / Very Long | Alcance: Toque (T) / Curto (C) / Médio (M) / Longo (L) / Muito Longo (ML) |
+| Rival                                                   | Rival                                                                     |
+| Silver Pieces (SP)                                      | Peças de Prata (PP)                                                       |
+| Size (arma): Small / Medium / Large / Huge / Enormous   | Tamanho: Pequeno (P) / Médio (M) / Grande (G) / Enorme (E) / Colossal (C) |
+| Skill Points                                            | Pontos de Perícia                                                         |
+| Skill Test                                              | Teste de Perícia                                                          |
+| Skill Use (Combat Action)                               | Uso de Perícia                                                            |
+| Sorting Test                                            | Teste de Seleção                                                          |
+| sprint                                                  | correr em disparada                                                       |
+| Standard of Living                                      | Padrão de Vida                                                            |
+| Strategic Time                                          | Tempo Estratégico                                                         |
+| Strike Rank                                             | Categoria de Ataque                                                       |
+| teacher / mentor                                        | professor / mentor                                                        |
+| Team Test / reverse team test                           | Teste de Equipe / teste de equipe inverso                                 |
+| Time Scales                                             | Escalas de Tempo                                                          |
+| Training                                                | Treinamento                                                               |
+| Unarmed Combat                                          | Combate Desarmado                                                         |
 
 ## Características
 
@@ -309,27 +319,222 @@ Especialidades:
 
 ## Armas e Estilos de Combate
 
-| Inglês            | pt-BR            |
-|-------------------|------------------|
-| Axe               | Machado          |
-| Axe and Shield    | Machado e Escudo |
-| Blowgun           | Zarabatana       |
-| Bow               | Arco             |
-| Crossbow          | Besta            |
-| Dagger            | Adaga            |
-| Hammer            | Martelo          |
-| Hammer and Shield | Martelo e Escudo |
-| Javelin           | Azagaia          |
-| Longsword         | Espada longa     |
-| Polearm           | Arma de Haste    |
-| Rapier            | Rapieira         |
-| Sling             | Funda            |
-| Spear             | Lança            |
-| Spear and Shield  | Lança e Escudo   |
-| Staff             | Bastão           |
-| Sword             | Espada           |
-| Sword and Shield  | Espada e Escudo  |
-| War sword         | Espada de guerra |
+| Inglês            | pt-BR              |
+|-------------------|--------------------|
+| Arbalest          | Arbalesta          |
+| Axe               | Machado            |
+| Axe and Shield    | Machado e Escudo   |
+| Ball and Chain    | Bola e corrente    |
+| Battleaxe         | Machado de batalha |
+| Bill              | Bisarma            |
+| Blowgun           | Zarabatana         |
+| Bolas             | Boleadeira         |
+| Bow               | Arco               |
+| Buckler           | Broquel            |
+| Chain             | Corrente           |
+| Club              | Clava              |
+| Crossbow          | Besta              |
+| Dagger            | Adaga              |
+| Dart              | Dardo              |
+| Dirk              | Adaga longa        |
+| Discus            | Disco              |
+| Falchion          | Alfanje            |
+| Garrotte          | Garrote            |
+| Great axe         | Machado grande     |
+| Great club        | Clava grande       |
+| Great hammer      | Martelo grande     |
+| Great sword       | Espada grande      |
+| Halberd           | Alabarda           |
+| Hammer            | Martelo            |
+| Hammer and Shield | Martelo e Escudo   |
+| Hatchet           | Machadinha         |
+| Heater shield     | Escudo triangular  |
+| Heavy crossbow    | Besta pesada       |
+| Hoplite shield    | Escudo hoplita     |
+| Javelin           | Azagaia            |
+| Kite shield       | Escudo em gota     |
+| Knife             | Faca               |
+| Lance             | Lança de cavalaria |
+| Light crossbow    | Besta leve         |
+| Long bow          | Arco longo         |
+| Long spear        | Lança longa        |
+| Longsword         | Espada longa       |
+| Mace              | Maça               |
+| Main Gauche       | Main gauche        |
+| maul              | malho              |
+| Military flail    | Mangual militar    |
+| Military pick     | Picareta de guerra |
+| Morningstar       | Maça-estrela       |
+| Net               | Rede               |
+| Polearm           | Arma de Haste      |
+| Poleaxe           | Acha de armas      |
+| Poniard           | Punhal             |
+| Quarterstaff      | Bordão             |
+| Rapier            | Rapieira           |
+| Recurve bow       | Arco recurvo       |
+| Sabre             | Sabre              |
+| Scimitar          | Cimitarra          |
+| Short bow         | Arco curto         |
+| Short spear       | Lança curta        |
+| Short sword       | Espada curta       |
+| Sling             | Funda              |
+| Spear             | Lança              |
+| Spear and Shield  | Lança e Escudo     |
+| Staff             | Bastão             |
+| Staff sling       | Funda de haste     |
+| Sword             | Espada             |
+| Sword and Shield  | Espada e Escudo    |
+| Target            | Rodela             |
+| Trident           | Tridente           |
+| war hammer        | martelo de guerra  |
+| War sword         | Espada de guerra   |
+
+## Munição
+
+| Inglês             | pt-BR                       |
+|--------------------|-----------------------------|
+| Arbalest bolt      | Virote de arbalesta         |
+| Arrow, bodkin      | Flecha perfurante           |
+| Arrow, broadhead   | Flecha de ponta larga       |
+| Arrow, fishing     | Flecha de pesca             |
+| Arrow, signal      | Flecha de sinalização       |
+| Arrow, wood-headed | Flecha com ponta de madeira |
+| Blowgun dart       | Dardo de zarabatana         |
+| Crossbow bolt      | Virote de besta             |
+| Sling bullet       | Projétil de funda           |
+
+## Manobras de Combate
+
+| Inglês          | pt-BR                  |
+|-----------------|------------------------|
+| Bash Opponent   | Desequilibrar Oponente |
+| Bleed           | Sangrar                |
+| Bypass Armour   | Contornar Armadura     |
+| Choose Location | Escolher Local         |
+| Entangle        | Enredar                |
+| Impale          | Empalar                |
+| Pin Weapon      | Prender Arma           |
+| Stun Location   | Atordoar Local         |
+| Sunder          | Fender                 |
+
+## Armaduras
+
+| Inglês                | pt-BR                    |
+|-----------------------|--------------------------|
+| Breastplate           | Peitoral                 |
+| Byrnie/Cuirass        | Brunea/Couraça           |
+| Chainmail             | Cota de Malha            |
+| Coat                  | Casaco                   |
+| Coif/Hood             | Coifa/Capuz              |
+| Greaves               | Grevas                   |
+| Hard Leather          | Couro Rígido             |
+| Hauberk               | Loriga                   |
+| Helm                  | Elmo                     |
+| Linen / Linen Cuirass | Linho / Couraça de Linho |
+| Pants or Trews        | Calças                   |
+| Plate                 | Placas                   |
+| Ringmail              | Cota de Anéis            |
+| Scalemail             | Cota de Escamas          |
+| Skirt                 | Saiote                   |
+| Sleeves/Vambraces     | Mangas/Avambraços        |
+| Soft Leather          | Couro Macio              |
+
+## Itens, animais e transporte
+
+| Inglês                                   | pt-BR                                         |
+|------------------------------------------|-----------------------------------------------|
+| Animal call/whistle                      | Chamariz/apito para animais                   |
+| Animal snare/trap                        | Laço/armadilha para animais                   |
+| Ass/Mule                                 | Asno/Mula                                     |
+| Backpack                                 | Mochila                                       |
+| Bedroll                                  | Saco de dormir                                |
+| Bit and Bridle                           | Freio e cabresto                              |
+| Block and tackle                         | Talha de polias                               |
+| Bottle, glass                            | Garrafa de vidro                              |
+| Candle, 1 hour                           | Vela, 1 hora                                  |
+| Candle, 2 hour                           | Vela, 2 horas                                 |
+| Candle, 6 hour                           | Vela, 6 horas                                 |
+| Cart                                     | Carreta                                       |
+| Cart Horse                               | Cavalo de Carroça                             |
+| Chain, 2m                                | Corrente, 2m                                  |
+| Chariot                                  | Biga                                          |
+| Chickens (per half dozen)                | Galinhas (meia dúzia)                         |
+| Climbing kit                             | Kit de escalada                               |
+| Codex                                    | Códice                                        |
+| Cow                                      | Vaca                                          |
+| Craft tools                              | Ferramentas de ofício                         |
+| Crop                                     | Chibata                                       |
+| Crowbar                                  | Pé de cabra                                   |
+| Donkey                                   | Jumento                                       |
+| Doorjamb                                 | Calço de porta                                |
+| Driver's whip                            | Chicote de condutor                           |
+| Ducks (per half dozen)                   | Patos (meia dúzia)                            |
+| Dye, coloured                            | Tintura colorida                              |
+| Falconer's Kit                           | Kit de falcoeiro                              |
+| Falcon (or similar trained bird of prey) | Falcão (ou ave de rapina treinada semelhante) |
+| Feed/mount rations (per day)             | Forragem/rações para montaria (por dia)       |
+| First aid kit                            | Kit de primeiros socorros                     |
+| Fish hook                                | Anzol                                         |
+| Fishing kit                              | Kit de pesca                                  |
+| Flint and tinder                         | Pederneira e isca                             |
+| Footpads                                 | Solas silenciosas                             |
+| Geese (per half dozen)                   | Gansos (meia dúzia)                           |
+| Goad                                     | Aguilhão                                      |
+| Goat                                     | Cabra                                         |
+| Good Quality Riding Horse                | Cavalo de Montaria de Boa Qualidade           |
+| Grappling hook                           | Gancho de escalada                            |
+| Hourglass                                | Ampulheta                                     |
+| Ladder, rope 3m                          | Escada de corda, 3m                           |
+| Lantern, basic                           | Lanterna básica                               |
+| Lantern, cowled                          | Lanterna com capuz                            |
+| Lantern, hanging                         | Lanterna suspensa                             |
+| Lock picks                               | Gazuas                                        |
+| Magnifying Lens                          | Lente de aumento                              |
+| Milling Stone                            | Pedra de moer                                 |
+| Mining pick                              | Picareta de mineração                         |
+| Musical instrument                       | Instrumento musical                           |
+| Net, fishing                             | Rede de pesca                                 |
+| Oar, collapsible                         | Remo dobrável                                 |
+| Oil, flask                               | Óleo, frasco                                  |
+| Oil, Jellied                             | Óleo gelatinoso                               |
+| Oil, weapon                              | Óleo para armas                               |
+| Ox/Bison                                 | Boi/Bisão                                     |
+| Papyrus, sheet                           | Papiro, folha                                 |
+| Pig                                      | Porco                                         |
+| Plough Horse                             | Cavalo de Arado                               |
+| Pole, 3m                                 | Vara, 3m                                      |
+| Poor Quality Riding Horse                | Cavalo de Montaria de Qualidade Ruim          |
+| Quiver                                   | Aljava                                        |
+| Razor, folding                           | Navalha dobrável                              |
+| Reasonable Quality Riding Horse          | Cavalo de Montaria de Qualidade Razoável      |
+| Rope, 10m                                | Corda, 10m                                    |
+| Rope, silken                             | Corda de seda                                 |
+| Sack, large                              | Saco grande                                   |
+| Sack, small                              | Saco pequeno                                  |
+| Saddlebag                                | Alforje                                       |
+| Saddle, flight                           | Sela de voo                                   |
+| Saddle, pack                             | Sela de carga                                 |
+| Saddle, riding                           | Sela de montaria                              |
+| Saddle, war                              | Sela de guerra                                |
+| Saw, hand                                | Serra de mão                                  |
+| Scythe                                   | Gadanha                                       |
+| Seal                                     | Sinete                                        |
+| Shoes, horse                             | Ferraduras                                    |
+| Spade                                    | Pá                                            |
+| Tent, 4 person                           | Tenda, 4 pessoas                              |
+| Tent, 8 person                           | Tenda, 8 pessoas                              |
+| Torch, 1 hour                            | Tocha, 1 hora                                 |
+| Torch, 6 hour                            | Tocha, 6 horas                                |
+| Torch, waterproof                        | Tocha à prova d'água                          |
+| Travel (by coach)                        | Viagem (de carruagem)                         |
+| Travel (by post-horse)                   | Viagem (a cavalo de posta)                    |
+| Travel (by ship)                         | Viagem (de navio)                             |
+| Travel (by wagon)                        | Viagem (de carroça)                           |
+| Wagon                                    | Carroça                                       |
+| War Horse                                | Cavalo de Guerra                              |
+| Waterskin                                | Odre                                          |
+| Wax, block                               | Cera, bloco                                   |
+| Writing kit                              | Kit de escrita                                |
 
 ## Antecedentes Culturais
 
@@ -513,14 +718,15 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 
 ## Seções citadas em outros capítulos
 
-| Inglês                            | pt-BR                          |
-|-----------------------------------|--------------------------------|
-| Asphyxiation/Suffocation/Drowning | Asfixia/Sufocamento/Afogamento |
-| Damage and Wound Levels           | Dano e Níveis de Ferimento     |
-| General Items                     | Itens Gerais                   |
-| Movement in Armour                | Movimento com Armadura         |
-| Natural Healing                   | Cura Natural                   |
-| Ranged Attacks                    | Ataques à Distância            |
+| Inglês                                 | pt-BR                                       |
+|----------------------------------------|---------------------------------------------|
+| Asphyxiation/Suffocation/Drowning      | Asfixia/Sufocamento/Afogamento              |
+| Damage and Wound Levels                | Dano e Níveis de Ferimento                  |
+| General Items                          | Itens Gerais                                |
+| Movement in Armour                     | Movimento com Armadura                      |
+| Natural Healing                        | Cura Natural                                |
+| Ranged Attacks                         | Ataques à Distância                         |
+| Weapon Reach – Closing and Disengaging | Alcance da Arma – Aproximação e Afastamento |
 
 ## Títulos dos capítulos
 

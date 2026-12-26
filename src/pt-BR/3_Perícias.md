@@ -313,7 +313,7 @@ Ao usar Desarmado, o Aventureiro pode escolher entre golpear para causar dano ou
 
 ### Esquiva (DES x2)
 
-Esquiva é usada para escapar de um perigo iminente e pode ser usada contra armas de longo alcance (desviando ou mergulhando para fora do caminho), para evitar armadilhas (acionadas, disparadas ou de outro tipo), para mudar a distância de engajamento em combate e, em geral, para sair do caminho de um possível perigo físico.
+Esquiva é usada para escapar de um perigo iminente e pode ser usada contra armas de longa distância (desviando ou mergulhando para fora do caminho), para evitar armadilhas (acionadas, disparadas ou de outro tipo), para mudar a distância de engajamento em combate e, em geral, para sair do caminho de um possível perigo físico.
 
 Para a maioria das tarefas, como se esquivar de armadilhas ou feitiços, a perícia sofre a oposição da letalidade da armadilha (ou seja, da perícia de quem a armou) ou da perícia de lançamento do feiticeiro. Vencer o teste oposto permite ao usuário escapar completamente do dano. Por outro lado, se ele perder, sofre as consequências normais.
 

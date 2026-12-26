@@ -31,7 +31,7 @@
   * [✅ Criação de Aventureiro](pt-BR/2_Criação_de_Aventureiro.md)
   * [✅ Perícias](pt-BR/3_Perícias.md)
   * [✅ Sistema de Jogo](pt-BR/4_Sistema_de_Jogo.md)
-  * [❌ Equipment](pt-BR/5_Equipment.md)
+  * [✅ Equipamento](pt-BR/5_Equipamento.md)
   * [❌ Combat](pt-BR/6_Combat.md)
   * [❌ Magic](pt-BR/7_Magic.md)
   * [❌ Common Magic](pt-BR/8_Common_Magic.md)

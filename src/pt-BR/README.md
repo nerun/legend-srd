@@ -12,7 +12,7 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 2 Criação de Aventureiro      |  33   |  33   | 100,0 |
 | 3 Perícias                    |  28   |  28   | 100,0 |
 | 4 Sistema de Jogo             |  28   |  28   | 100,0 |
-| 5 Equipment                   |  29   |   0   |   0   |
+| 5 Equipamento                 |  29   |  29   | 100,0 |
 | 6 Combat                      |  30   |   0   |   0   |
 | 7 Magic                       |   3   |   0   |   0   |
 | 8 Common Magic                |  15   |   0   |   0   |
@@ -22,4 +22,4 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 12 Heroic Abilities           |   7   |   0   |   0   |
 | 13 Gamemastering Legend       |  14   |   0   |   0   |
 | 14 Licença                    |   2   |   2   | 100,0 |
-| TOTAL                         | 239   |  94   |  39,3 |
+| TOTAL                         | 239   |  123  |  51,5 |
