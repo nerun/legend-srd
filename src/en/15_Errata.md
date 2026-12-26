@@ -52,19 +52,24 @@ This chapter is not part of the original book. It lists the errors found in the 
 
 ### 4. Game System
 
-| Section                   | Original                             | Correction                                      |
-|---------------------------|--------------------------------------|-------------------------------------------------|
-| Action and Time           | activities not need to be            | activities do not need to be                    |
-| Local Time                | time required are in given in        | time required are given in                      |
-| Alaric's Tale             | disinterested and contribute nothing | disinterested and contributed nothing           |
-| Improvement Roll Modifier | of –1means                           | of –1 means                                     |
-| Using Improvement Rolls   | 1d4+1 points                         | 1D4+1 points                                    |
-| Skills Above 100%         | takes it 47                          | takes it to 47                                  |
-| Alaric's Tale             | to impress Selina                    | to impress Selena (the spelling used elsewhere) |
-| Potent Snake Venom        | Nausia                               | Nausea                                          |
-| Falling Distance          | 11 to 15m                            | 11m to 15m                                      |
-| Fire and Heat             | Scolding steam                       | Scalding steam                                  |
-| Down Time                 | when Adventurer spend their          | when Adventurers spend their                    |
+| Section                   | Original                                                       | Correction                                                            |
+|---------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------|
+| Action and Time           | activities not need to be                                      | activities do not need to be                                          |
+| Local Time                | time required are in given in                                  | time required are given in                                            |
+| Alaric's Tale             | disinterested and contribute nothing                           | disinterested and contributed nothing                                 |
+| Improvement Roll Modifier | of –1means                                                     | of –1 means                                                           |
+| Using Improvement Rolls   | 1d4+1 points                                                   | 1D4+1 points                                                          |
+| Skills Above 100%         | takes it 47                                                    | takes it to 47                                                        |
+| Alaric's Tale             | to impress Selina                                              | to impress Selena (the spelling used elsewhere)                       |
+| Teachers and Mentors      | per 1% of Training skill                                       | per 1% of Teaching skill                                              |
+| Training Costs            | a teacher who has Teach 85%                                    | a teacher who has Teaching 85%                                        |
+| Life Experiences          | a –20% penalty to his Resilience and Persistence tests         | a –20% penalty to his Resilience tests                                |
+| Potent Snake Venom        | Nausia                                                         | Nausea                                                                |
+| Falling Distance          | 11 to 15m                                                      | 11m to 15m                                                            |
+| Fire and Heat             | Scolding steam                                                 | Scalding steam                                                        |
+| Down Time                 | when Adventurer spend their                                    | when Adventurers spend their                                          |
+| Movement in Armour        | Total Locations Armoured, divided by five and rounded up.      | Total Armour Points on all locations, divided by five and rounded up. |
+| Movement in Armour        | (6 AP on seven locations gives an Armour Penalty of 42/5 = –9) | (6 AP on seven locations) gives an Armour Penalty of 42/5 = –9        |
 
 ### 5. Equipment
 
@@ -200,6 +205,8 @@ The following points look like errors, but the book does not make clear what the
 
   - **Magic Using Characters** (Adventurer Creation) and **Ranks** (Guilds, Factions and Cults): "Pious Members" is not one of the ranks described in the book. It seems to correspond to Initiated Members.
   - **Close Combat Weapons** and **Ranged Weapons** (Equipment): the dagger has AP/HP 6/8 in the first table and 4/6 in the second.
+  - **Skills Above 100%** (Game System): the 1D4+1 increase needs a roll "over 100" in the rule, but "100 or more" in the second example, and only a result "less than 100" gives 1 point. A result of exactly 100 is not clear.
+  - **Comparative Movement** (Game System): some distances per Hour do not match those per Minute. For example, 96m per minute is about 5.8km per hour, not 5.6km, and 192m per minute is about 11.5km, not 11.2km.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 

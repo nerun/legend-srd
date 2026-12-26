@@ -177,7 +177,7 @@ Teachers also benefit from the Teaching Advanced Skill. Teaching is the ability 
 The Teaching skill also confers two other benefits, as follows:
 
   - The teacher can instruct an additional student for every 20% he has in Teaching. Thus, a teacher with Teaching 60% could teach four students simultaneously.
-  - The teacher can add one silver piece per 1% of Training skill to the standard training cost.
+  - The teacher can add one silver piece per 1% of Teaching skill to the standard training cost.
 
 It is not necessary for a teacher to have the Teaching skill but it is clearly an advantage to the student if it is present.
 
@@ -237,7 +237,7 @@ The standard costs for training are based on the Adventurer's current level in t
   </tbody>
 </table>
 
-Therefore, an Adventurer wanting to train in his Sorcery (Grimoire) skill, currently at 74%, with a teacher who has Teach 85%, would spend 885 Silver Pieces for a week's training.
+Therefore, an Adventurer wanting to train in his Sorcery (Grimoire) skill, currently at 74%, with a teacher who has Teaching 85%, would spend 885 Silver Pieces for a week's training.
 
 If an Adventurer is a member of a cult or guild that offers training in certain skills related to its membership, then he often benefits from a discount on training costs. The cult or guild's description will specify what skills it trains in, what teachers it has available and what discount is offered to members. The Training Costs Table is used as the base cost for the training, unless otherwise specified in the cult or guild's description.
 
@@ -256,7 +256,7 @@ The march of Time is inevitable. Unless an Adventurer is the lucky beneficiary o
 | Resurrected from Death | –15% (Persistence and Resilience)    |
 | Serious Wound          | –5% (Resilience)                     |
 
-Each different life experience is cumulative; so an Adventurer who has been poisoned and suffered a Major Wound incurs a –20% penalty to his Resilience and Persistence tests. However, the Adventurer does not suffer from accumulated penalties for the multiple occurrences of the same experience. Thus, even though an Adventurer may have suffered several Major Wounds, he only incurs a single –10% penalty.
+Each different life experience is cumulative; so an Adventurer who has been poisoned and suffered a Major Wound incurs a –20% penalty to his Resilience tests. However, the Adventurer does not suffer from accumulated penalties for the multiple occurrences of the same experience. Thus, even though an Adventurer may have suffered several Major Wounds, he only incurs a single –10% penalty.
 
 If the Resilience and/or Persistence test is made successfully, the Adventurer does not incur any ageing effects _that year_. If either test fails, the Adventurer must roll on the appropriate, or both, columns of the Adventurer Ageing Table to determine which Characteristics suffer from the effects of ageing that year.
 
@@ -790,7 +790,7 @@ The Comparative Movement table summarises typical distances covered, by creature
 
 The armour an Adventurer wears acts against the Movement rate and certain kinds of actions such as swimming or climbing.
 
-_Armour Penalty = Total Locations Armoured, divided by five and rounded up. Thus, a full suit of plate armour (6 AP on seven locations gives an Armour Penalty of 42/5 = –9)_
+_Armour Penalty = Total Armour Points on all locations, divided by five and rounded up. Thus, a full suit of plate armour (6 AP on seven locations) gives an Armour Penalty of 42/5 = –9_
 
 The effects of Armour Penalty on an Adventurer's Movement are as follows:
 
