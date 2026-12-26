@@ -30,9 +30,12 @@ Regras:
 | Attributes                                              | Atributos                                                                 |
 | Automatic Success / Failure                             | Sucesso Automático / Falha Automática                                     |
 | Background Events                                       | Eventos do Passado                                                        |
+| braced weapon                                           | arma firmada                                                              |
 | Characteristic Design Points                            | Pontos de Característica                                                  |
 | Characteristics                                         | Características                                                           |
+| charge / Charging                                       | investida / Investida                                                     |
 | Close Combat                                            | Combate Corpo a Corpo                                                     |
+| Closing / Disengaging                                   | Aproximação / Afastamento                                                 |
 | Combat Action (CA)                                      | Ação de Combate (AC)                                                      |
 | Combat Manoeuvre                                        | Manobra de Combate                                                        |
 | Combat Round                                            | Rodada de Combate                                                         |
@@ -44,8 +47,11 @@ Regras:
 | Contact                                                 | Contato                                                                   |
 | Copper Penny (CP)                                       | Peça de Cobre (PC)                                                        |
 | Cost of Living                                          | Custo de Vida                                                             |
+| Cover                                                   | Cobertura                                                                 |
+| Critical Hit                                            | Acerto Crítico                                                            |
 | critical score / value / range                          | valor crítico                                                             |
 | Critical Success                                        | Sucesso Crítico                                                           |
+| Critical Wound (NPC)                                    | Ferimento Crítico                                                         |
 | Cultural Background                                     | Antecedente Cultural                                                      |
 | Damage                                                  | Dano                                                                      |
 | Damage Dice                                             | Dados de Dano                                                             |
@@ -54,6 +60,7 @@ Regras:
 | Down Time                                               | Tempo Livre                                                               |
 | Encumbrance (ENC)                                       | Carga (CAG)                                                               |
 | Enemy                                                   | Inimigo                                                                   |
+| engagement distance / engaged                           | distância de engajamento / engajado                                       |
 | Exposure, Starvation and Thirst                         | Exposição, Fome e Sede                                                    |
 | Failure                                                 | Falha                                                                     |
 | Falling Objects                                         | Objetos em Queda                                                          |
@@ -62,15 +69,19 @@ Regras:
 | Family Reputation                                       | Reputação da Família                                                      |
 | Family Ties                                             | Laços de Família                                                          |
 | Fatigue                                                 | Fadiga                                                                    |
+| Flyby Attack                                            | Ataque em Voo Rasante                                                     |
 | Free Skill Points                                       | Pontos de Perícia Livres                                                  |
+| Full-Round Manoeuvre                                    | Manobra de Rodada Completa                                                |
 | Fumble                                                  | Falha Crítica                                                             |
 | Games Master                                            | Mestre                                                                    |
+| General Hit Points                                      | Pontos de Vida Gerais                                                     |
 | Gold Crown (GC)                                         | Coroa de Ouro (CO)                                                        |
 | grapple                                                 | agarrão                                                                   |
 | Group Test                                              | Teste em Grupo                                                            |
 | healer's kit                                            | kit de curandeiro                                                         |
 | Healing Rate                                            | Velocidade de Cura                                                        |
 | Heroic Abilities                                        | Habilidades Heroicas                                                      |
+| Heroic Last Action                                      | Última Ação Heroica                                                       |
 | Hero Points                                             | Pontos Heroicos                                                           |
 | Hit Location                                            | Local de Acerto                                                           |
 | Hit Points (HP)                                         | Pontos de Vida (PV)                                                       |
@@ -78,8 +89,10 @@ Regras:
 | Improvement Roll Modifier                               | Modificador de Teste de Experiência                                       |
 | improvised weapon                                       | arma improvisada                                                          |
 | Inanimate Objects                                       | Objetos Inanimados                                                        |
+| Initiative                                              | Iniciativa                                                                |
 | Knockback                                               | Empurrão                                                                  |
 | Lead Bit (LB)                                           | Lasca de Chumbo (LC)                                                      |
+| Leaping Attack                                          | Ataque com Salto                                                          |
 | Level of Success                                        | Nível de Sucesso                                                          |
 | Life Experiences                                        | Experiências de Vida                                                      |
 | Light / Medium / Heavy Activity                         | Atividade Leve / Média / Pesada                                           |
@@ -87,7 +100,9 @@ Regras:
 | Local Time                                              | Tempo Local                                                               |
 | Major Wound                                             | Ferimento Grave                                                           |
 | Minor / Serious Wound                                   | Ferimento Leve / Ferimento Sério                                          |
+| Mounted Combat                                          | Combate Montado                                                           |
 | Movement                                                | Movimento                                                                 |
+| Natural Weapon                                          | Arma Natural                                                              |
 | Non-Player Character                                    | Personagem do Mestre (NPC)                                                |
 | Normal / standard Success                               | Sucesso Normal                                                            |
 | Odd Jobs                                                | Bicos                                                                     |
@@ -102,6 +117,7 @@ Regras:
 | Previous Experience                                     | Experiência Prévia                                                        |
 | Profession                                              | Profissão                                                                 |
 | prone                                                   | caído no chão                                                             |
+| Pulled Blow                                             | Golpe Contido                                                             |
 | Quest                                                   | Missão                                                                    |
 | Random Roll, Assign                                     | Atribuição Aleatória, Distribuição Livre                                  |
 | Random Roll, In Order                                   | Atribuição Aleatória, Na Ordem                                            |
@@ -110,6 +126,7 @@ Regras:
 | Reach (arma): Touch / Short / Medium / Long / Very Long | Alcance: Toque (T) / Curto (C) / Médio (M) / Longo (L) / Muito Longo (ML) |
 | Rival                                                   | Rival                                                                     |
 | Silver Pieces (SP)                                      | Peças de Prata (PP)                                                       |
+| Situational Modifiers                                   | Modificadores Situacionais                                                |
 | Size (arma): Small / Medium / Large / Huge / Enormous   | Tamanho: Pequeno (P) / Médio (M) / Grande (G) / Enorme (E) / Colossal (C) |
 | Skill Points                                            | Pontos de Perícia                                                         |
 | Skill Test                                              | Teste de Perícia                                                          |
@@ -119,11 +136,13 @@ Regras:
 | Standard of Living                                      | Padrão de Vida                                                            |
 | Strategic Time                                          | Tempo Estratégico                                                         |
 | Strike Rank                                             | Categoria de Ataque                                                       |
+| Surprise                                                | Surpresa                                                                  |
 | teacher / mentor                                        | professor / mentor                                                        |
 | Team Test / reverse team test                           | Teste de Equipe / teste de equipe inverso                                 |
 | Time Scales                                             | Escalas de Tempo                                                          |
 | Training                                                | Treinamento                                                               |
 | Unarmed Combat                                          | Combate Desarmado                                                         |
+| Underling                                               | Capanga                                                                   |
 
 ## Características
 
@@ -319,75 +338,78 @@ Especialidades:
 
 ## Armas e Estilos de Combate
 
-| Inglês            | pt-BR              |
-|-------------------|--------------------|
-| Arbalest          | Arbalesta          |
-| Axe               | Machado            |
-| Axe and Shield    | Machado e Escudo   |
-| Ball and Chain    | Bola e corrente    |
-| Battleaxe         | Machado de batalha |
-| Bill              | Bisarma            |
-| Blowgun           | Zarabatana         |
-| Bolas             | Boleadeira         |
-| Bow               | Arco               |
-| Buckler           | Broquel            |
-| Chain             | Corrente           |
-| Club              | Clava              |
-| Crossbow          | Besta              |
-| Dagger            | Adaga              |
-| Dart              | Dardo              |
-| Dirk              | Adaga longa        |
-| Discus            | Disco              |
-| Falchion          | Alfanje            |
-| Garrotte          | Garrote            |
-| Great axe         | Machado grande     |
-| Great club        | Clava grande       |
-| Great hammer      | Martelo grande     |
-| Great sword       | Espada grande      |
-| Halberd           | Alabarda           |
-| Hammer            | Martelo            |
-| Hammer and Shield | Martelo e Escudo   |
-| Hatchet           | Machadinha         |
-| Heater shield     | Escudo triangular  |
-| Heavy crossbow    | Besta pesada       |
-| Hoplite shield    | Escudo hoplita     |
-| Javelin           | Azagaia            |
-| Kite shield       | Escudo em gota     |
-| Knife             | Faca               |
-| Lance             | Lança de cavalaria |
-| Light crossbow    | Besta leve         |
-| Long bow          | Arco longo         |
-| Long spear        | Lança longa        |
-| Longsword         | Espada longa       |
-| Mace              | Maça               |
-| Main Gauche       | Main gauche        |
-| maul              | malho              |
-| Military flail    | Mangual militar    |
-| Military pick     | Picareta de guerra |
-| Morningstar       | Maça-estrela       |
-| Net               | Rede               |
-| Polearm           | Arma de Haste      |
-| Poleaxe           | Acha de armas      |
-| Poniard           | Punhal             |
-| Quarterstaff      | Bordão             |
-| Rapier            | Rapieira           |
-| Recurve bow       | Arco recurvo       |
-| Sabre             | Sabre              |
-| Scimitar          | Cimitarra          |
-| Short bow         | Arco curto         |
-| Short spear       | Lança curta        |
-| Short sword       | Espada curta       |
-| Sling             | Funda              |
-| Spear             | Lança              |
-| Spear and Shield  | Lança e Escudo     |
-| Staff             | Bastão             |
-| Staff sling       | Funda de haste     |
-| Sword             | Espada             |
-| Sword and Shield  | Espada e Escudo    |
-| Target            | Rodela             |
-| Trident           | Tridente           |
-| war hammer        | martelo de guerra  |
-| War sword         | Espada de guerra   |
+| Inglês            | pt-BR               |
+|-------------------|---------------------|
+| Arbalest          | Arbalesta           |
+| Axe               | Machado             |
+| Axe and Shield    | Machado e Escudo    |
+| Ball and Chain    | Bola e corrente     |
+| Battleaxe         | Machado de batalha  |
+| Bill              | Bisarma             |
+| Blowgun           | Zarabatana          |
+| Bolas             | Boleadeira          |
+| Bow               | Arco                |
+| Broadsword        | Espada larga        |
+| Buckler           | Broquel             |
+| Chain             | Corrente            |
+| Club              | Clava               |
+| Crossbow          | Besta               |
+| Dagger            | Adaga               |
+| Dart              | Dardo               |
+| Dirk              | Adaga longa         |
+| Discus            | Disco               |
+| Falchion          | Alfanje             |
+| Garrotte          | Garrote             |
+| Glaive            | Glaive              |
+| Great axe         | Machado grande      |
+| Great club        | Clava grande        |
+| Great hammer      | Martelo grande      |
+| Great sword       | Espada grande       |
+| Halberd           | Alabarda            |
+| Hammer            | Martelo             |
+| Hammer and Shield | Martelo e Escudo    |
+| Hatchet           | Machadinha          |
+| Heater shield     | Escudo triangular   |
+| Heavy crossbow    | Besta pesada        |
+| Hoplite shield    | Escudo hoplita      |
+| Javelin           | Azagaia             |
+| Kite shield       | Escudo em gota      |
+| Knife             | Faca                |
+| Lance             | Lança de cavalaria  |
+| Light crossbow    | Besta leve          |
+| Long bow          | Arco longo          |
+| Long spear        | Lança longa         |
+| Longsword         | Espada longa        |
+| Mace              | Maça                |
+| Main Gauche       | Main gauche         |
+| maul              | malho               |
+| Military flail    | Mangual militar     |
+| Military pick     | Picareta de guerra  |
+| Morningstar       | Maça-estrela        |
+| Net               | Rede                |
+| Polearm           | Arma de Haste       |
+| Poleaxe           | Acha de armas       |
+| Poniard           | Punhal              |
+| Quarterstaff      | Bordão              |
+| Rapier            | Rapieira            |
+| Recurve bow       | Arco recurvo        |
+| Sabre             | Sabre               |
+| Scimitar          | Cimitarra           |
+| Short bow         | Arco curto          |
+| Short spear       | Lança curta         |
+| Short sword       | Espada curta        |
+| Sling             | Funda               |
+| Spear             | Lança               |
+| Spear and Shield  | Lança e Escudo      |
+| Staff             | Bastão              |
+| Staff sling       | Funda de haste      |
+| Sword             | Espada              |
+| Sword and Shield  | Espada e Escudo     |
+| Target            | Rodela              |
+| Trident           | Tridente            |
+| Two-Handed Sword  | Espada de Duas Mãos |
+| war hammer        | martelo de guerra   |
+| War sword         | Espada de guerra    |
 
 ## Munição
 
@@ -405,17 +427,88 @@ Especialidades:
 
 ## Manobras de Combate
 
-| Inglês          | pt-BR                  |
-|-----------------|------------------------|
-| Bash Opponent   | Desequilibrar Oponente |
-| Bleed           | Sangrar                |
-| Bypass Armour   | Contornar Armadura     |
-| Choose Location | Escolher Local         |
-| Entangle        | Enredar                |
-| Impale          | Empalar                |
-| Pin Weapon      | Prender Arma           |
-| Stun Location   | Atordoar Local         |
-| Sunder          | Fender                 |
+| Inglês              | pt-BR                  |
+|---------------------|------------------------|
+| Bash Opponent       | Desequilibrar Oponente |
+| Bleed               | Sangrar                |
+| Blind Opponent      | Cegar Oponente         |
+| Bypass Armour       | Contornar Armadura     |
+| Bypass Parry        | Contornar Defesa       |
+| Change Range        | Mudar Distância        |
+| Choose Location     | Escolher Local         |
+| Damage Weapon       | Danificar Arma         |
+| Disarm Opponent     | Desarmar Oponente      |
+| Enhance Parry       | Aprimorar Defesa       |
+| Entangle            | Enredar                |
+| Grip                | Segurar                |
+| Impale              | Empalar                |
+| Maximise Damage     | Maximizar Dano         |
+| Overextend Opponent | Desguarnecer Oponente  |
+| Pin Weapon          | Prender Arma           |
+| Redirect Blow       | Redirecionar Golpe     |
+| Regain Footing      | Reerguer-se            |
+| Riposte             | Ripostar               |
+| Slip Free           | Desvencilhar-se        |
+| Stand Fast          | Manter-se Firme        |
+| Stun Location       | Atordoar Local         |
+| Sunder              | Fender                 |
+| Take Weapon         | Tomar Arma             |
+| Trip Opponent       | Derrubar Oponente      |
+
+## Usos da Ação de Combate
+
+| Inglês          | pt-BR              |
+|-----------------|--------------------|
+| Attack          | Atacar             |
+| Cast Spell      | Lançar Feitiço     |
+| Change Distance | Alterar Distância  |
+| Change Stance   | Mudar de Postura   |
+| Delay           | Esperar            |
+| Do Nothing      | Não Fazer Nada     |
+| Evade (action)  | Esquivar-se        |
+| Mount/Dismount  | Montar/Desmontar   |
+| Move            | Mover-se           |
+| Outmanoeuvre    | Superar em Manobra |
+| Parry (action)  | Aparar             |
+| Ready Weapon    | Preparar Arma      |
+
+## Falhas críticas em combate
+
+| Inglês                 | pt-BR                |
+|------------------------|----------------------|
+| Bedevilled             | Endemoniado          |
+| Cursed                 | Amaldiçoado          |
+| Damage Limb            | Membro Danificado    |
+| Damage Weapon (fumble) | Arma Danificada      |
+| Damned                 | Maldito              |
+| Disoriented            | Desorientado         |
+| Doomed                 | Condenado            |
+| Drop Weapon            | Arma Derrubada       |
+| Entangle Self          | Enredado em Si Mesmo |
+| Falter                 | Vacilo               |
+| Fated                  | Malfadado            |
+| Hesitate               | Hesitação            |
+| Hit Ally               | Aliado Atingido      |
+| Injure Limb            | Membro Ferido        |
+| Lose Armour            | Armadura Perdida     |
+| Lose Balance           | Desequilíbrio        |
+| Lose Weapon            | Arma Perdida         |
+| Misfire                | Disparo Acidental    |
+| Numb Limb              | Membro Dormente      |
+| Snare Weapon           | Arma Enroscada       |
+| Sprawl                 | Estatelado           |
+| Stumble                | Tropeço              |
+| Unlucky                | Azarado              |
+
+## Ferimentos críticos de NPC
+
+| Inglês                          | pt-BR                                   |
+|---------------------------------|-----------------------------------------|
+| Dazed                           | Tonto                                   |
+| Stunned                         | Atordoado                               |
+| Arm / Leg Disabled              | Braço Inutilizado / Perna Inutilizada   |
+| Abdominal / Chest / Head Injury | Lesão no Abdômen / no Peito / na Cabeça |
+| Fatal Injury                    | Lesão Fatal                             |
 
 ## Armaduras
 
@@ -605,24 +698,25 @@ Especialidades:
 
 ## Nomes e lugares
 
-| Inglês                | pt-BR                  |
-|-----------------------|------------------------|
-| Alaric the Brave      | Alaric, o Bravo        |
-| Alaric's Tale         | A Saga de Alaric       |
-| Bleak Isle            | Ilha Desolada          |
-| Gloaming (idioma)     | Crepuscular            |
-| Gloamwood             | Mata do Crepúsculo     |
-| Jade Throne Kingdom   | Reino do Trono de Jade |
-| Legend (o jogo)       | Lendas                 |
-| Matvalk the Merchant  | Matvalk, o Mercador    |
-| Nomads of the Wastes  | Nômades dos Ermos      |
-| Shah of Ashan         | Xá de Ashan            |
-| The Thunderer         | O Trovejante           |
-| The Trickster         | O Trapaceiro           |
-| Thunder Worshippers   | Adoradores do Trovão   |
-| Vadrus the Charioteer | Vadrus, o Auriga       |
+| Inglês                          | pt-BR                  |
+|---------------------------------|------------------------|
+| Alaric's Tale                   | A Saga de Alaric       |
+| Alaric the Brave                | Alaric, o Bravo        |
+| Bleak Isle                      | Ilha Desolada          |
+| Gloaming (idioma)               | Crepuscular            |
+| Gloamwood                       | Mata do Crepúsculo     |
+| Goblin Smiter (lança de Thrace) | Flagelo dos Goblins    |
+| Jade Throne Kingdom             | Reino do Trono de Jade |
+| Legend (o jogo)                 | Lendas                 |
+| Matvalk the Merchant            | Matvalk, o Mercador    |
+| Nomads of the Wastes            | Nômades dos Ermos      |
+| Shah of Ashan                   | Xá de Ashan            |
+| The Thunderer                   | O Trovejante           |
+| The Trickster                   | O Trapaceiro           |
+| Thunder Worshippers             | Adoradores do Trovão   |
+| Vadrus the Charioteer           | Vadrus, o Auriga       |
 
-Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes.
+Gustubus, Illsa Skessa, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
 
 ## Graus de dificuldade
 

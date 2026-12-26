@@ -209,9 +209,9 @@ Cada arma de Combate Corpo a Corpo é caracterizada pelas seguintes qualidades:
 
 **Lança Curta:** Mais robusta que uma azagaia e equipada com uma cabeça mais larga feita para estocar, a lança curta é comumente usada em conjunto com um escudo. A lança curta é uma arma popular e onipresente, barata de fabricar e com vantagem de alcance sobre a maioria das outras armas de uma mão.
 
-**Lança de Cavalaria:** Uma lança de tamanho avantajado, projetada para ser usada do lombo de uma montaria, a lança de cavalaria pode ser uma arma devastadora em uma carga. Um personagem montado que use uma lança de cavalaria durante uma carga pode somar ao dano o Modificador de Dano de sua montaria, em vez do seu próprio.
+**Lança de Cavalaria:** Uma lança de tamanho avantajado, projetada para ser usada do lombo de uma montaria, a lança de cavalaria pode ser uma arma devastadora em uma investida. Um personagem montado que use uma lança de cavalaria durante uma investida pode somar ao dano o Modificador de Dano de sua montaria, em vez do seu próprio.
 
-**Lança Longa:** A lança longa é uma arma comprida de perfuração, com uma cabeça de lâmina larga, muitas vezes usada em unidades em formação para derrotar cargas de cavalaria.
+**Lança Longa:** A lança longa é uma arma comprida de perfuração, com uma cabeça de lâmina larga, muitas vezes usada em unidades em formação para derrotar investidas de cavalaria.
 
 **Maça:** A maça consiste em um grande peso com flanges ou saliências montado em uma das pontas de um cabo, muitas vezes reforçado com metal. Sua capacidade de incapacitar até oponentes com armadura pesada faz dela uma arma popular em culturas civilizadas.
 
@@ -287,7 +287,7 @@ Cada arma de Combate Corpo a Corpo é caracterizada pelas seguintes qualidades:
 | Sabre                  | 1D6+1         | 7/7        | M       | M       | Empalar, Sangrar                 | 1   | 6/8   | 225 PP |
 | Tridente[^2]           | 1D8           | 10/7       | M       | L       | Empalar                          | 2   | 4/10  | 155 PP |
 
-[^1]: Esta arma pode ser firmada contra uma carga.
+[^1]: Esta arma pode ser firmada contra uma investida.
 [^2]: Esta arma não sofre penalidade quando arremessada.
 [^3]: Esta arma pode Aparar armas de longa distância.
 
