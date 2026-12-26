@@ -10,7 +10,7 @@
 * [English](en/README.md)
   * [✅ Welcome to Legend](en/1_Welcome_to_Legend.md)
   * [✅ Adventurer Creation](en/2_Adventurer_Creation.md)
-  * [❌ Skills](en/3_Skills.md)
+  * [✅ Skills](en/3_Skills.md)
   * [❌ Game System](en/4_Game_System.md)
   * [✅ Equipment](en/5_Equipment.md)
   * [❌ Combat](en/6_Combat.md)
