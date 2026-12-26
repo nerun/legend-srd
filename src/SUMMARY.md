@@ -12,7 +12,7 @@
   * [❌ Adventurer Creation](en/2_Adventurer_Creation.md)
   * [❌ Skills](en/3_Skills.md)
   * [❌ Game System](en/4_Game_System.md)
-  * [❌ Equipment](en/5_Equipment.md)
+  * [✅ Equipment](en/5_Equipment.md)
   * [❌ Combat](en/6_Combat.md)
   * [✅ Magic](en/7_Magic.md)
   * [✅ Common Magic](en/8_Common_Magic.md)
