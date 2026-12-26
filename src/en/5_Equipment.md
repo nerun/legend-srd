@@ -243,38 +243,6 @@ Each Close Combat weapon is characterised by the following qualities:
 
 **War Sword:** The most common sword type available, the war sword is generally slightly less than a metre in length and possesses a sharpened tip to thrust with. It is the ubiquitous weapon of choice amongst many Adventurers.
 
-### Ranged Combat Weapons
-
-Just as Close Combat weapons are defined by certain qualities, so are Ranged weapons.
-
-**Category:** The type of weapon this is. This is used as a basis for Combat Styles.
-
-**Damage Dice:** The damage the weapon deals on a successful attack.
-
-**Range:** This is the effective range of the weapon. The maximum range a weapon can be fired or thrown is twice this score.
-
-**Load:** This shows how many Combat Actions are required to load or reload the weapon.
-
-**STR/DEX:** The minimum STR and DEX scores needed to easily wield this weapon. For every point a Characteristic is below these minimums, a –5% penalty is applied to an Adventurer's skill when attacking with this weapon.
-
-**Size:** Each ranged weapon possesses a size rating. In the case of projectile weapons, this does not relate to the firing weapon itself but rather to how 'forceful' its ammunition is. The value is used to determine whether the weapon can overcome any shield which may parry it. The size categories are Small (S), Medium (M), Large (L), Huge (H) and Enormous (E).
-
-**Combat Manoeuvres:** Any specific Combat Manoeuvres applicable to the weapon or its ammunition.
-
-**ENC:** The weight and bulk of the weapon. See the Encumbrance section in the Game System chapter for more details on its effects on Adventurers.
-
-**AP/HP:** The Armour Points and Hit Points possessed by the weapon. When Hit Points reach zero, the weapon is broken and useless.
-
-**Cost:** The average cost in Silver Pieces to purchase this weapon.
-
-#### Ranged Combat Weapon Descriptions
-
-**Arbalest:** This is a metal-armed crossbow that when stood on its end is as tall as a man. It fires specially crafted arbalest bolts that have been reinforced in order to withstand the sheer force that its braided cord propels them at. Able to drive a finger-thick bolt a full hand's depth into an oak tree, the arbalest hits with force enough to punch through armour as if it were thin cloth but requires the use of a windlass to re-cock it. An Adventurer's Damage Modifier is never applied when he is using an arbalest.
-
-**Blowgun:** This is a hollow tube or pipe, usually made of wood or bone, which expels a tiny dart when its user blows on one end. As the dart itself is capable of negligible damage, blowguns are seldom used without some kind of poison. An Adventurer's Damage Modifier is never applied when he is using a blowgun. If fired at someone wearing more protection than normal clothing, it requires the Combat Manoeuvre of either Bypass Armour or Choose Location to strike flesh.
-
-**Bolas:** A thrown weapon comprising of two or more weights tied together with lengths of cord. Whirled and released, the bolas works by entangling its target in the cords and inflicts damage from the winding weights. Unlike other Ranged weapons, the bolas cannot be parried by shields. It may only be evaded.
-
 ##### Close Combat Weapons
 
 | Weapon | Damage Dice | STR/DEX | Size | Reach | Combat Manoeuvres | ENC | AP/HP | Cost |
@@ -322,6 +290,38 @@ Just as Close Combat weapons are defined by certain qualities, so are Ranged wea
 [^1]: This weapon may be set against a charge.
 [^2]: This weapon suffers no penalty when thrown.
 [^3]: This weapon may Parry Ranged weapons.
+
+### Ranged Combat Weapons
+
+Just as Close Combat weapons are defined by certain qualities, so are Ranged weapons.
+
+**Category:** The type of weapon this is. This is used as a basis for Combat Styles.
+
+**Damage Dice:** The damage the weapon deals on a successful attack.
+
+**Range:** This is the effective range of the weapon. The maximum range a weapon can be fired or thrown is twice this score.
+
+**Load:** This shows how many Combat Actions are required to load or reload the weapon.
+
+**STR/DEX:** The minimum STR and DEX scores needed to easily wield this weapon. For every point a Characteristic is below these minimums, a –5% penalty is applied to an Adventurer's skill when attacking with this weapon.
+
+**Size:** Each ranged weapon possesses a size rating. In the case of projectile weapons, this does not relate to the firing weapon itself but rather to how 'forceful' its ammunition is. The value is used to determine whether the weapon can overcome any shield which may parry it. The size categories are Small (S), Medium (M), Large (L), Huge (H) and Enormous (E).
+
+**Combat Manoeuvres:** Any specific Combat Manoeuvres applicable to the weapon or its ammunition.
+
+**ENC:** The weight and bulk of the weapon. See the Encumbrance section in the Game System chapter for more details on its effects on Adventurers.
+
+**AP/HP:** The Armour Points and Hit Points possessed by the weapon. When Hit Points reach zero, the weapon is broken and useless.
+
+**Cost:** The average cost in Silver Pieces to purchase this weapon.
+
+#### Ranged Combat Weapon Descriptions
+
+**Arbalest:** This is a metal-armed crossbow that when stood on its end is as tall as a man. It fires specially crafted arbalest bolts that have been reinforced in order to withstand the sheer force that its braided cord propels them at. Able to drive a finger-thick bolt a full hand's depth into an oak tree, the arbalest hits with force enough to punch through armour as if it were thin cloth but requires the use of a windlass to re-cock it. An Adventurer's Damage Modifier is never applied when he is using an arbalest.
+
+**Blowgun:** This is a hollow tube or pipe, usually made of wood or bone, which expels a tiny dart when its user blows on one end. As the dart itself is capable of negligible damage, blowguns are seldom used without some kind of poison. An Adventurer's Damage Modifier is never applied when he is using a blowgun. If fired at someone wearing more protection than normal clothing, it requires the Combat Manoeuvre of either Bypass Armour or Choose Location to strike flesh.
+
+**Bolas:** A thrown weapon comprising of two or more weights tied together with lengths of cord. Whirled and released, the bolas works by entangling its target in the cords and inflicts damage from the winding weights. Unlike other Ranged weapons, the bolas cannot be parried by shields. It may only be evaded.
 
 **Dart:** A dart resembles an arrow with a longer head and shorter shaft (usually slightly less than half a metre in length). Darts are rarely a warrior's weapon and are found in the hands of small game huntsmen and roguish Adventurers.
 
@@ -449,7 +449,7 @@ Each item has a description noting any specifics or game effects. The Cultures c
 | Codex               | A bound volume of 100 papyrus or parchment sheets. The price is for a blank codex; codices containing sage lore are considerably pricier.                                                                                                                                                                                                                                                                                                                                                                                                                                | Civilised                   | 1   | 60 SP  |
 | Craft tools         | This is a small satchel containing portable tools appropriate to a particular craft. These tools are the bare minimum required to practise the craft without a skill penalty. A set of craft tools is useful for only one craft – an Adventurer must buy more sets of tools for any additional crafts.                                                                                                                                                                                                                                                                   | Barbarian, Civilised, Nomad | 2   | 75 SP  |
 | Crowbar             | Adds +10% to Brawn rolls to lever open doors, casket lids and the like. If used as a weapon, it is considered a club (wielded with a –10% penalty).                                                                                                                                                                                                                                                                                                                                                                                                                      | Barbarian, Civilised, Nomad | 1   | 25 SP  |
-| Doorjamb            | This wedge of serrated metal is roughly the length of a man's hand, with very rough rasps up and down two of its sides. It is used under a wooden door to keep it from opening. It takes two Combat Actions to place and hammer a doorjamb but when it has bitten into the door and gripped the floor, it makes the door immobile without a Brawn roll pull the door open (with a –20% penalty).                                                                                                                                                                         | Civilised                   | 2   | 5 SP   |
+| Doorjamb            | This wedge of serrated metal is roughly the length of a man's hand, with very rough rasps up and down two of its sides. It is used under a wooden door to keep it from opening. It takes two Combat Actions to place and hammer a doorjamb but when it has bitten into the door and gripped the floor, it makes the door immobile without a Brawn roll to pull the door open (with a –20% penalty).                                                                                                                                                                         | Civilised                   | 2   | 5 SP   |
 | Dye, coloured       | Used for temporarily colouring clothing, hair or even skin, dye comes in a thick paste that must be spooned into a water-vinegar mix to dilute properly. Any dyed object will take on the new colour but it will eventually fade or wash out after 1D6 weeks.                                                                                                                                                                                                                                                                                                            | Barbarian, Civilised, Nomad | 1   | 13 SP  |
 | First aid kit       | A first aid kit is made up primarily of bandages, tourniquets and herbal compresses. It allows the owner to use the First Aid skill without penalty. A first aid kit is good for five uses (whether the Skill Test succeeds or fails) before it is used up.                                                                                                                                                                                                                                                                                                              | Barbarian, Civilised, Nomad | —   | 25 SP  |
 | Fish hook           | A small metal hook used to catch fish. This item allows an Adventurer to use his Survival skill to catch a fish without suffering a penalty on the test.                                                                                                                                                                                                                                                                                                                                                                                                                 | All                         | —   | 2 LB   |

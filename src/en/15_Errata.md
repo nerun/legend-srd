@@ -73,17 +73,18 @@ This chapter is not part of the original book. It lists the errors found in the 
 
 ### 5. Equipment
 
-| Section                          | Original                   | Correction                                      |
-|----------------------------------|----------------------------|-------------------------------------------------|
-| Armour Types                     | weight of other materials  | weight of other materials. (missing full stop)  |
-| Clothing                         | reinforcement in the soul  | reinforcement in the sole                       |
-| Clothing                         | ruffs, lace or other       | ruffs, lace or other adornments. (missing word) |
-| Close Combat Weapons             | applied to a Adventurer    | applied to an Adventurer                        |
-| Close Combat Weapon Descriptions | sheering power             | shearing power                                  |
-| Close Combat Weapon Descriptions | it is has a hammer head    | it has a hammer head                            |
-| Ranged Weapons                   | 03/06/11                   | 3/6 (as in the Close Combat Weapons table)      |
-| General Items                    | would costs 140            | would cost 140                                  |
-| Riding and Animal Supplies       | that Adventurer could find | that Adventurers could find                     |
+| Section                          | Original                                | Correction                                      |
+|----------------------------------|-----------------------------------------|-------------------------------------------------|
+| Armour Types                     | weight of other materials               | weight of other materials. (missing full stop)  |
+| Clothing                         | reinforcement in the soul               | reinforcement in the sole                       |
+| Clothing                         | ruffs, lace or other                    | ruffs, lace or other adornments. (missing word) |
+| Close Combat Weapons             | applied to a Adventurer                 | applied to an Adventurer                        |
+| Close Combat Weapon Descriptions | sheering power                          | shearing power                                  |
+| Close Combat Weapon Descriptions | it is has a hammer head                 | it has a hammer head                            |
+| Ranged Weapons                   | 03/06/11                                | 3/6 (as in the Close Combat Weapons table)      |
+| General Items                    | would costs 140                         | would cost 140                                  |
+| General Items                    | without a Brawn roll pull the door open | without a Brawn roll to pull the door open      |
+| Riding and Animal Supplies       | that Adventurer could find              | that Adventurers could find                     |
 
 ### 6. Combat
 
@@ -207,6 +208,9 @@ The following points look like errors, but the book does not make clear what the
   - **Close Combat Weapons** and **Ranged Weapons** (Equipment): the dagger has AP/HP 6/8 in the first table and 4/6 in the second.
   - **Skills Above 100%** (Game System): the 1D4+1 increase needs a roll "over 100" in the rule, but "100 or more" in the second example, and only a result "less than 100" gives 1 point. A result of exactly 100 is not clear.
   - **Comparative Movement** (Game System): some distances per Hour do not match those per Minute. For example, 96m per minute is about 5.8km per hour, not 5.6km, and 192m per minute is about 11.5km, not 11.2km.
+  - **General Items** (Equipment): the 2m chain inflicts 1D6 damage as a weapon, has 8 AP and 8 HP and costs 40 SP, but the Chain in the Close Combat Weapons table, also two metres long, has 1D4, 8/6 and 10 SP.
+  - **General Items** (Equipment): used as a weapon, the scythe is considered a "bill", which is not in the Close Combat Weapons table.
+  - **Riding and Animal Supplies** (Equipment): the text mentions "the Beasts and Cohorts chapter of this book", but the book has no such chapter.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
