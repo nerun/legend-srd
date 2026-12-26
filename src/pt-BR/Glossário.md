@@ -11,89 +11,114 @@ Regras:
 
 ## Termos gerais
 
-| Inglês                         | pt-BR                                     |
-| ------------------------------ | ----------------------------------------- |
-| 1H / 2H (armas)                | 1M / 2M                                   |
-| Advanced Adventurers           | Aventureiros Experientes                  |
-| Advanced Skills                | Perícias Avançadas                        |
-| Adventurer                     | Aventureiro                               |
-| Adventurer Advancement         | Avanço de Aventureiro                     |
-| Adventurer Creation            | Criação de Aventureiro                    |
-| Adventurer sheet               | Ficha de Personagem                       |
-| Ally                           | Aliado                                    |
-| Armour Penalty                 | Penalidade de Armadura                    |
-| Armour Points (AP)             | Pontos de Armadura (PA)                   |
-| Assistance                     | Auxílio                                   |
-| Attributes                     | Atributos                                 |
-| Automatic Success / Failure    | Sucesso Automático / Falha Automática     |
-| Background Events              | Eventos do Passado                        |
-| Characteristic Design Points   | Pontos de Característica                  |
-| Characteristics                | Características                           |
-| Close Combat                   | Combate Corpo a Corpo                     |
-| Combat Action (CA)             | Ação de Combate (AC)                      |
-| Combat Round                   | Rodada de Combate                         |
-| Combat Style                   | Estilo de Combate                         |
-| Common Skills                  | Perícias Comuns                           |
-| Community                      | Comunidade                                |
-| Connections                    | Conexões                                  |
-| Contact                        | Contato                                   |
-| critical score / value / range | valor crítico                             |
-| Critical Success               | Sucesso Crítico                           |
-| Cultural Background            | Antecedente Cultural                      |
-| Damage                         | Dano                                      |
-| Damage Modifier                | Modificador de Dano                       |
-| Difficulty and Haste           | Dificuldade e Pressa                      |
-| Encumbrance (ENC)              | Carga (CAG)                               |
-| Enemy                          | Inimigo                                   |
-| Failure                        | Falha                                     |
-| Family Connections             | Conexões da Família                       |
-| Family Reputation              | Reputação da Família                      |
-| Family Ties                    | Laços de Família                          |
-| Fatigue                        | Fadiga                                    |
-| Free Skill Points              | Pontos de Perícia Livres                  |
-| Fumble                         | Falha Crítica                             |
-| Games Master                   | Mestre                                    |
-| grapple                        | agarrão                                   |
-| Group Test                     | Teste em Grupo                            |
-| healer's kit                   | kit de curandeiro                         |
-| Hero Points                    | Pontos Heroicos                           |
-| Heroic Abilities               | Habilidades Heroicas                      |
-| Hit Location                   | Local de Acerto                           |
-| Hit Points (HP)                | Pontos de Vida (PV)                       |
-| Improvement Roll               | Teste de Experiência                      |
-| Improvement Roll Modifier      | Modificador de Teste de Experiência       |
-| Level of Success               | Nível de Sucesso                          |
-| Major Wound                    | Ferimento Grave                           |
-| Minor / Serious Wound          | Ferimento Leve / Ferimento Sério          |
-| Movement                       | Movimento                                 |
-| Non-Player Character           | Personagem do Mestre (NPC)                |
-| Normal / standard Success      | Sucesso Normal                            |
-| Opposed Skills                 | Perícias Opostas                          |
-| opposed test                   | teste oposto                              |
-| Optional Rule                  | Regra Opcional                            |
-| Points Build                   | Distribuição de Pontos                    |
-| Potency                        | Potência                                  |
-| Previous Experience            | Experiência Prévia                        |
-| Profession                     | Profissão                                 |
-| Random Roll, Assign            | Atribuição Aleatória, Distribuição Livre  |
-| Random Roll, In Order          | Atribuição Aleatória, Na Ordem            |
-| Ranged Combat                  | Combate à Distância                       |
-| Reach (arma)                   | Alcance                                   |
-| Rival                          | Rival                                     |
-| Silver Pieces (SP)             | Peças de Prata (PP)                       |
-| Size (arma)                    | Tamanho                                   |
-| Skill Points                   | Pontos de Perícia                         |
-| Skill Test                     | Teste de Perícia                          |
-| Skill Use (Combat Action)      | Uso de Perícia                            |
-| Sorting Test                   | Teste de Seleção                          |
-| Strike Rank                    | Categoria de Ataque                       |
-| Team Test / reverse team test  | Teste de Equipe / teste de equipe inverso |
-| Unarmed Combat                 | Combate Desarmado                         |
+| Inglês                          | pt-BR                                     |
+|---------------------------------|-------------------------------------------|
+| 1H / 2H (armas)                 | 1M / 2M                                   |
+| Abstract Fatigue                | Fadiga Abstrata                           |
+| Advanced Adventurers            | Aventureiros Experientes                  |
+| Advanced Skills                 | Perícias Avançadas                        |
+| Adventurer                      | Aventureiro                               |
+| Adventurer Advancement          | Avanço de Aventureiro                     |
+| Adventurer Creation             | Criação de Aventureiro                    |
+| Adventurer sheet                | Ficha de Personagem                       |
+| Ageing                          | Envelhecimento                            |
+| Ally                            | Aliado                                    |
+| Armour Penalty                  | Penalidade de Armadura                    |
+| Armour Points (AP)              | Pontos de Armadura (PA)                   |
+| Assistance                      | Auxílio                                   |
+| Attributes                      | Atributos                                 |
+| Automatic Success / Failure     | Sucesso Automático / Falha Automática     |
+| Background Events               | Eventos do Passado                        |
+| Characteristic Design Points    | Pontos de Característica                  |
+| Characteristics                 | Características                           |
+| Close Combat                    | Combate Corpo a Corpo                     |
+| Combat Action (CA)              | Ação de Combate (AC)                      |
+| Combat Round                    | Rodada de Combate                         |
+| Combat Skill                    | Perícia de Combate                        |
+| Combat Style                    | Estilo de Combate                         |
+| Common Skills                   | Perícias Comuns                           |
+| Community                       | Comunidade                                |
+| Connections                     | Conexões                                  |
+| Contact                         | Contato                                   |
+| Copper Pieces (CP)              | Peças de Cobre (PC)                       |
+| Cost of Living                  | Custo de Vida                             |
+| critical score / value / range  | valor crítico                             |
+| Critical Success                | Sucesso Crítico                           |
+| Cultural Background             | Antecedente Cultural                      |
+| Damage                          | Dano                                      |
+| Damage Modifier                 | Modificador de Dano                       |
+| Difficulty and Haste            | Dificuldade e Pressa                      |
+| Down Time                       | Tempo Livre                               |
+| Encumbrance (ENC)               | Carga (CAG)                               |
+| Enemy                           | Inimigo                                   |
+| Exposure, Starvation and Thirst | Exposição, Fome e Sede                    |
+| Failure                         | Falha                                     |
+| Falling Objects                 | Objetos em Queda                          |
+| Falls                           | Quedas                                    |
+| Family Connections              | Conexões da Família                       |
+| Family Reputation               | Reputação da Família                      |
+| Family Ties                     | Laços de Família                          |
+| Fatigue                         | Fadiga                                    |
+| Free Skill Points               | Pontos de Perícia Livres                  |
+| Fumble                          | Falha Crítica                             |
+| Games Master                    | Mestre                                    |
+| grapple                         | agarrão                                   |
+| Group Test                      | Teste em Grupo                            |
+| healer's kit                    | kit de curandeiro                         |
+| Healing Rate                    | Velocidade de Cura                        |
+| Heroic Abilities                | Habilidades Heroicas                      |
+| Hero Points                     | Pontos Heroicos                           |
+| Hit Location                    | Local de Acerto                           |
+| Hit Points (HP)                 | Pontos de Vida (PV)                       |
+| Improvement Roll                | Teste de Experiência                      |
+| Improvement Roll Modifier       | Modificador de Teste de Experiência       |
+| Inanimate Objects               | Objetos Inanimados                        |
+| Knockback                       | Empurrão                                  |
+| Level of Success                | Nível de Sucesso                          |
+| Life Experiences                | Experiências de Vida                      |
+| Light / Medium / Heavy Activity | Atividade Leve / Média / Pesada           |
+| Local Time                      | Tempo Local                               |
+| Major Wound                     | Ferimento Grave                           |
+| Minor / Serious Wound           | Ferimento Leve / Ferimento Sério          |
+| Movement                        | Movimento                                 |
+| Non-Player Character            | Personagem do Mestre (NPC)                |
+| Normal / standard Success       | Sucesso Normal                            |
+| Odd Jobs                        | Bicos                                     |
+| Opposed Skills                  | Perícias Opostas                          |
+| opposed test                    | teste oposto                              |
+| Optional Rule                   | Regra Opcional                            |
+| Overloaded / Overloading        | Sobrecarregado / Sobrecarga               |
+| Points Build                    | Distribuição de Pontos                    |
+| Potency                         | Potência                                  |
+| Previous Experience             | Experiência Prévia                        |
+| Profession                      | Profissão                                 |
+| prone                           | caído no chão                             |
+| Quest                           | Missão                                    |
+| Random Roll, Assign             | Atribuição Aleatória, Distribuição Livre  |
+| Random Roll, In Order           | Atribuição Aleatória, Na Ordem            |
+| Ranged Combat                   | Combate à Distância                       |
+| Reach (arma)                    | Alcance                                   |
+| Rival                           | Rival                                     |
+| Silver Pieces (SP)              | Peças de Prata (PP)                       |
+| Size (arma)                     | Tamanho                                   |
+| Skill Points                    | Pontos de Perícia                         |
+| Skill Test                      | Teste de Perícia                          |
+| Skill Use (Combat Action)       | Uso de Perícia                            |
+| Sorting Test                    | Teste de Seleção                          |
+| sprint                          | correr em disparada                       |
+| Standard of Living              | Padrão de Vida                            |
+| Strategic Time                  | Tempo Estratégico                         |
+| Strike Rank                     | Categoria de Ataque                       |
+| teacher / mentor                | professor / mentor                        |
+| Team Test / reverse team test   | Teste de Equipe / teste de equipe inverso |
+| Time Scales                     | Escalas de Tempo                          |
+| Training                        | Treinamento                               |
+| Unarmed Combat                  | Combate Desarmado                         |
 
 ## Características
 
 | Inglês             | pt-BR              |
-| ------------------ | ------------------ |
+|--------------------|--------------------|
 | Charisma (CHA)     | Carisma (CAR)      |
 | Constitution (CON) | Constituição (CON) |
 | Dexterity (DEX)    | Destreza (DES)     |
@@ -105,7 +130,7 @@ Regras:
 ## Locais de Acerto
 
 | Inglês             | pt-BR                      |
-| ------------------ | -------------------------- |
+|--------------------|----------------------------|
 | Abdomen            | Abdômen                    |
 | Arm (Right / Left) | Braço (Direito / Esquerdo) |
 | Chest              | Peito                      |
@@ -115,7 +140,7 @@ Regras:
 ## Perícias Comuns
 
 | Inglês          | pt-BR              |
-| --------------- | ------------------ |
+|-----------------|--------------------|
 | Athletics       | Atletismo          |
 | Brawn           | Musculatura        |
 | Common Magic    | Magia Comum        |
@@ -142,7 +167,7 @@ Regras:
 ## Perícias Avançadas
 
 | Inglês                     | pt-BR                        |
-| -------------------------- | ---------------------------- |
+|----------------------------|------------------------------|
 | Acrobatics                 | Acrobacia                    |
 | Art                        | Arte                         |
 | Boating                    | Remo                         |
@@ -171,7 +196,7 @@ Regras:
 Especialidades:
 
 | Inglês             | pt-BR                |
-| ------------------ | -------------------- |
+|--------------------|----------------------|
 | Alchemy            | Alquimia             |
 | Armourer           | Armeiro              |
 | Art                | Arte                 |
@@ -196,7 +221,7 @@ Especialidades:
 ## Magia
 
 | Inglês                     | pt-BR                             |
-| -------------------------- | --------------------------------- |
+|----------------------------|-----------------------------------|
 | casting                    | lançamento                        |
 | Combine (manipulation)     | Combinação                        |
 | cult                       | culto                             |
@@ -221,7 +246,7 @@ Especialidades:
 ### Feitiços de Magia Comum
 
 | Inglês                | pt-BR                     |
-| --------------------- | ------------------------- |
+|-----------------------|---------------------------|
 | Abacus                | Ábaco                     |
 | Armoursmith's Boon    | Dádiva do Armeiro         |
 | Babel                 | Babel                     |
@@ -285,7 +310,7 @@ Especialidades:
 ## Armas e Estilos de Combate
 
 | Inglês            | pt-BR            |
-| ----------------- | ---------------- |
+|-------------------|------------------|
 | Axe               | Machado          |
 | Axe and Shield    | Machado e Escudo |
 | Blowgun           | Zarabatana       |
@@ -309,7 +334,7 @@ Especialidades:
 ## Antecedentes Culturais
 
 | Inglês    | pt-BR      |
-| --------- | ---------- |
+|-----------|------------|
 | Barbarian | Bárbaro    |
 | Civilised | Civilizado |
 | Nomad     | Nômade     |
@@ -318,7 +343,7 @@ Especialidades:
 ## Profissões
 
 | Inglês                        | pt-BR                             |
-| ----------------------------- | --------------------------------- |
+|-------------------------------|-----------------------------------|
 | Acrobat                       | Acrobata                          |
 | Alchemist                     | Alquimista                        |
 | Animal Trainer                | Adestrador de Animais             |
@@ -353,7 +378,7 @@ Especialidades:
 ## Níveis de experiência e postos
 
 | Inglês                                                        | pt-BR                                |
-| ------------------------------------------------------------- | ------------------------------------ |
+|---------------------------------------------------------------|--------------------------------------|
 | Seasoned / Veteran / Master / Hero (Aventureiros Experientes) | Calejado / Veterano / Perito / Herói |
 | abbot                                                         | abade                                |
 | acolyte                                                       | acólito                              |
@@ -376,7 +401,7 @@ Especialidades:
 ## Nomes e lugares
 
 | Inglês                | pt-BR                  |
-| --------------------- | ---------------------- |
+|-----------------------|------------------------|
 | Alaric the Brave      | Alaric, o Bravo        |
 | Alaric's Tale         | A Saga de Alaric       |
 | Bleak Isle            | Ilha Desolada          |
@@ -396,21 +421,21 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 
 ## Graus de dificuldade
 
-| Inglês     | pt-BR         |
-| ---------- | ------------- |
-| Very Easy  | Muito Fácil   |
-| Easy       | Fácil         |
-| Simple     | Simples       |
-| Routine    | Rotineiro     |
-| Difficult  | Árduo         |
-| Hard       | Difícil       |
-| Very Hard  | Muito Difícil |
-| Formidable | Formidável    |
+| Inglês                 | pt-BR         |
+|------------------------|---------------|
+| Very Easy              | Muito Fácil   |
+| Easy                   | Fácil         |
+| Simple                 | Simples       |
+| Routine / Normal (+0%) | Rotineiro     |
+| Difficult              | Árduo         |
+| Hard                   | Difícil       |
+| Very Hard              | Muito Difícil |
+| Formidable             | Formidável    |
 
 ## Competências
 
 | Inglês       | pt-BR        |
-| ------------ | ------------ |
+|--------------|--------------|
 | Novice       | Novato       |
 | Competent    | Competente   |
 | Professional | Profissional |
@@ -418,10 +443,78 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 | Master       | Perito       |
 | Grand Master | Grão-mestre  |
 
+## Usos de Pontos Heroicos
+
+| Inglês                    | pt-BR                            |
+|---------------------------|----------------------------------|
+| Glancing Blow             | Golpe de Raspão                  |
+| Heroic Insight            | Intuição Heroica                 |
+| Last Chance Combat Action | Ação de Combate de Última Chance |
+| Second Chance             | Segunda Chance                   |
+
+## Níveis de Fadiga
+
+| Inglês      | pt-BR      |
+|-------------|------------|
+| Fresh       | Descansado |
+| Winded      | Ofegante   |
+| Tired       | Cansado    |
+| Wearied     | Extenuado  |
+| Exhausted   | Exausto    |
+| Debilitated | Debilitado |
+
+## Doenças e venenos
+
+| Inglês                       | pt-BR                              |
+|------------------------------|------------------------------------|
+| Antidote/Cure                | Antídoto/Cura                      |
+| Application                  | Aplicação                          |
+| Blade Venom                  | Veneno de Lâmina                   |
+| Conditions                   | Condições                          |
+| Contact (application)        | Contato                            |
+| Creeping Chills              | Calafrios Rastejantes              |
+| Cure Disease                 | Curar Doença                       |
+| Cure Poison                  | Curar Veneno                       |
+| Disease                      | Doença                             |
+| Ingested / Ingestion         | Ingestão                           |
+| Inhaled / Inhalation         | Inalação                           |
+| Injected / Injection         | Injeção                            |
+| Onset Time                   | Tempo de Início                    |
+| Poison                       | Veneno                             |
+| Potent Snake Venom           | Veneno de Cobra Potente            |
+| Rabies                       | Raiva                              |
+| Resistance / Resistance roll | Resistência / teste de Resistência |
+| Resistance Time              | Tempo de Resistência               |
+| Sleeping Draught             | Poção do Sono                      |
+| Soul Palsy                   | Paralisia da Alma                  |
+
+## Condições
+
+| Inglês        | pt-BR         |
+|---------------|---------------|
+| Agony         | Agonia        |
+| Asphyxiation  | Asfixia       |
+| Bleeding      | Sangramento   |
+| Blindness     | Cegueira      |
+| Confusion     | Confusão      |
+| Contagious    | Contagioso    |
+| Deafness      | Surdez        |
+| Death         | Morte         |
+| Dumbness      | Mudez         |
+| Exhaustion    | Exaustão      |
+| Fever         | Febre         |
+| Hallucination | Alucinação    |
+| Maiming       | Mutilação     |
+| Mania         | Mania         |
+| Nausea        | Náusea        |
+| Paralysis     | Paralisia     |
+| Sapping       | Drenagem      |
+| Unconscious   | Inconsciência |
+
 ## Seções citadas em outros capítulos
 
 | Inglês                            | pt-BR                          |
-| --------------------------------- | ------------------------------ |
+|-----------------------------------|--------------------------------|
 | Asphyxiation/Suffocation/Drowning | Asfixia/Sufocamento/Afogamento |
 | Damage and Wound Levels           | Dano e Níveis de Ferimento     |
 | General Items                     | Itens Gerais                   |
@@ -432,7 +525,7 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 ## Títulos dos capítulos
 
 | Inglês                         | pt-BR                         |
-| ------------------------------ | ----------------------------- |
+|--------------------------------|-------------------------------|
 | 1. Welcome to Legend           | 1. Bem-vindo a Lendas         |
 | 2. Adventurer Creation         | 2. Criação de Aventureiro     |
 | 3. Skills                      | 3. Perícias                   |
@@ -445,4 +538,5 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 | 10. Sorcery                    | 10. Feitiçaria                |
 | 11. Guilds, Factions and Cults | 11. Guildas, Facções e Cultos |
 | 12. Heroic Abilities           | 12. Habilidades Heroicas      |
+| 13. Gamemastering Legend       | 13. Mestrando Lendas          |
 | 14. License                    | 14. Licença                   |

@@ -8,7 +8,7 @@
   <br />
   <a href="https://nerun.github.io/legend-srd/en/index.html"><img src="https://progress-bar.xyz/100/?title=conversion%20to%20markdown" /></a>
   <a href="https://nerun.github.io/legend-srd/en/index.html"><img src="https://progress-bar.xyz/100/?title=formatting%20and%20revision" /></a>
-  <a href="https://nerun.github.io/legend-srd/pt-BR/index.html"><img src="https://progress-bar.xyz/28/?title=translation%20(pt-BR)" /></a>
+  <a href="https://nerun.github.io/legend-srd/pt-BR/index.html"><img src="https://progress-bar.xyz/39/?title=translation%20(pt-BR)" /></a>
 </p>
 
 [Legend Core Rulebook](https://www.mongoosepublishing.com/products/legend-core-rulebook?variant=42088757854455) was published by _Mongoose Publishing_ in 2011 and has been available in PDF format for just US$ 0.99 ever since.
