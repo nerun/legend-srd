@@ -27,7 +27,7 @@
 ---
 
 * [Português](pt-BR/README.md)
-  * [✅ Bem-vindo à Lendas](pt-BR/1_Bem-vindo_à_Lendas.md)
+  * [✅ Bem-vindo a Lendas](pt-BR/1_Bem-vindo_a_Lendas.md)
   * [✅ Criação de Aventureiro](pt-BR/2_Criação_de_Aventureiro.md)
   * [❌ Skills](pt-BR/3_Skills.md)
   * [❌ Game System](pt-BR/4_Game_System.md)
