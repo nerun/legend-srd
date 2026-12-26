@@ -363,7 +363,7 @@ People of other cultures commonly dismiss primitive people as little more than a
 > 
 > _Running through the skill bonuses and options, Alaric's adjusted Common skills now look like this:_
 > 
-> _Athletics 35% Brawn 31% Culture (Own) 62%, Lore (Regional) 62%, Perception 35%, Resilience 24%, Ride 32%, Stealth 34%._
+> _Athletics 35%, Brawn 31%, Culture (Own) 62%, Lore (Regional) 62%, Perception 35%, Resilience 24%, Ride 32%, Stealth 34%._
 > 
 > _Alaric also gets to choose three Combat Styles gaining a +10% bonus to each. He chooses Spear and Shield, Dagger and Sling. Spear and Shield, and Dagger, are both Close Combat styles, whilst Sling is a Ranged Combat style. His Close Combat skills start at STR+DEX, which for Alaric is 25%, and Ranged Combat skills start at DEX x2, which is 26%. With his barbarian 10% bonus Alaric's weapon skills are therefore Spear and Shield 35%, Dagger 35%, Sling 36%._
 > 
@@ -437,7 +437,7 @@ _For example, if Alaric, as part of his Free Skill Points, chose to buy Tracking
 > 
 > _So, having determined cultural background and profession, Alaric's skills are now:_
 > 
-> _Common: Athletics 40%, Brawn 36%, Culture (Own) 62%, Dance 23%, Drive 27%, Evade 31%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 62%, Perception 35%, Persistence 28%, Resilience 24%, Ride 32%, Sing 24%, Sleight 23%, Stealth 34%, Swim 19%, Unarmed 25%._
+> _Common: Athletics 40%, Brawn 36%, Culture (Own) 62%, Dance 23%, Drive 27%, Evade 31%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 62%, Perception 35%, Persistence 28%, Resilience 29%, Ride 32%, Sing 24%, Sleight 23%, Stealth 34%, Swim 19%, Unarmed 25%._
 > 
 > _Advanced: Language (Gloaming) 76%, Lore (The Thunderer) 32%, Lore (Tactics) 32%, Survival 21%_
 > 
@@ -457,7 +457,7 @@ _For example, if Alaric, as part of his Free Skill Points, chose to buy Tracking
 > | Insight              | +25%  | 55%             |
 > | Perception           | +20%  | 55%             |
 > | Persistence          | +30%  | 58%             |
-> | Resilience           | +30%  | 54%             |
+> | Resilience           | +30%  | 59%             |
 > | Spear and Shield     | +25%  | 70%             |
 > | Sling                | +25%  | 61%             |
 > | Common Magic         | +10%  | 34%             |

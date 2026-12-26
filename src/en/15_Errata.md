@@ -8,22 +8,25 @@ This chapter is not part of the original book. It lists the errors found in the 
 
 ### 2. Adventurer Creation
 
-| Section                    | Original                               | Correction                                                             |
-|----------------------------|----------------------------------------|------------------------------------------------------------------------|
-| Power (POW)                | on circumstances, Adventurer can exist | on circumstances, an Adventurer can exist                              |
-| Random Roll, Assign        | which score with be allocated          | which score will be allocated                                          |
-| Alaric's Tale              | Athletics 25%,Brawn                    | Athletics 25%, Brawn                                                   |
-| Alaric's Tale              | Brawn 26%, Common Magic 24%            | Brawn 26%, Close Combat 25%, Common Magic 24% (missing skill, STR+DEX) |
-| Alaric's Tale              | Driving 27%                            | Drive 27% (the name used in the Common Skills table)                   |
-| Professions                | Driving                                | Drive (the name used in the Skills chapter)                            |
-| Professions                | Riding +5%                             | Ride +5% (the name used in the Skills chapter)                         |
-| Advanced Adventurers Table | Fives times that                       | Five times that                                                        |
-| Advanced Adventurers Table | May be an journeyman                   | May be a journeyman                                                    |
-| Background Events          | it can either be ignore, or            | it can either be ignored, or                                           |
-| Magic                      | magical chapter and the Skills chapter | magical chapter and the Skills chapter. (missing full stop)            |
-| Cultural Background Magic  | Mason's Boon Repair                    | Mason's Boon, Repair                                                   |
-| Magic Using Characters     | forms of higher magic are granted      | forms of higher magic is granted                                       |
-| Magic Using Characters     | Priests and Shamen                     | Priests and Shamans                                                    |
+| Section                    | Original                                | Correction                                                             |
+|----------------------------|-----------------------------------------|------------------------------------------------------------------------|
+| Power (POW)                | on circumstances, Adventurer can exist  | on circumstances, an Adventurer can exist                              |
+| Random Roll, Assign        | which score with be allocated           | which score will be allocated                                          |
+| Alaric's Tale              | Athletics 25%,Brawn                     | Athletics 25%, Brawn                                                   |
+| Alaric's Tale              | Brawn 26%, Common Magic 24%             | Brawn 26%, Close Combat 25%, Common Magic 24% (missing skill, STR+DEX) |
+| Alaric's Tale              | Driving 27%                             | Drive 27% (the name used in the Common Skills table)                   |
+| Alaric's Tale              | Athletics 35% Brawn 31% Culture         | Athletics 35%, Brawn 31%, Culture                                      |
+| Alaric's Tale              | Resilience 24% (after choosing Warrior) | Resilience 29% (the +5% from Warrior had not been added)               |
+| Alaric's Tale              | Resilience +30%, 54%                    | Resilience +30%, 59% (follows from the previous correction)            |
+| Professions                | Driving                                 | Drive (the name used in the Skills chapter)                            |
+| Professions                | Riding +5%                              | Ride +5% (the name used in the Skills chapter)                         |
+| Advanced Adventurers Table | Fives times that                        | Five times that                                                        |
+| Advanced Adventurers Table | May be an journeyman                    | May be a journeyman                                                    |
+| Background Events          | it can either be ignore, or             | it can either be ignored, or                                           |
+| Magic                      | magical chapter and the Skills chapter  | magical chapter and the Skills chapter. (missing full stop)            |
+| Cultural Background Magic  | Mason's Boon Repair                     | Mason's Boon, Repair                                                   |
+| Magic Using Characters     | forms of higher magic are granted       | forms of higher magic is granted                                       |
+| Magic Using Characters     | Priests and Shamen                      | Priests and Shamans                                                    |
 
 ### 3. Skills
 
