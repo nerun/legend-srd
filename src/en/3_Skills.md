@@ -196,7 +196,7 @@ _For example: The cunning thief is attempting to sneak past the vigilant palace 
 
 If both had failed then other circumstances would have intervened. In the previous example, for instance, a chambermaid might have entered the courtyard distracting the guard but interrupting the thief. Once she has passed, the opposed test can be attempted again.
 
-_Example: Alaric and Owain are engaged in a race. This calls for Athletics opposed skills. Alaric's Athletics is 35% and Owain's is 95%. The dice are rolled and Owain scores 94 – a very good roll since it is a high roll and less than his skill percentage. Alaric's roll is 02 – a critical success and this beats Owain's standard success. Alaric's lucky burst of speed clearly overwhelmed Owain's energy-conserving pace. Had Alaric rolled between 05 and 24, Owain would have won because whilst both Adventurers succeed, Owain's is the higher roll whilst still being a normal success._
+_Example: Alaric and Owain are engaged in a race. This calls for Athletics opposed skills. Alaric's Athletics is 35% and Owain's is 95%. The dice are rolled and Owain scores 94 – a very good roll since it is a high roll and less than his skill percentage. Alaric's roll is 02 – a critical success and this beats Owain's standard success. Alaric's lucky burst of speed clearly overwhelmed Owain's energy-conserving pace. Had Alaric rolled between 05 and 35, Owain would have won because whilst both Adventurers succeed, Owain's is the higher roll whilst still being a normal success._
 
 Opposed Skill Tests are extremely useful for many situations where the skills of one party need to be weighed directly against the skills of another.
 
@@ -375,7 +375,7 @@ For a fumble, the Adventurer completely misjudges the analysed person's motives 
 
 > #### Alaric's Tale
 > 
-> _Matvalk the merchant has come to Alaric's village to sell his collection of rare pottery. Alaric is suspicious of the merchant's intentions, sensing that Matvalk believes the barbarians of the village to be unsophisticated half-wits. The Games Master makes an Insight roll for Alaric, concealing the result from Alaric's player: the result is 03 – a critical success against Alaric's Insight 45%. Taking Alaric's player to one side the Games Master tells him that Matvalk, whilst making a convincing and sincere pretence of being an honest trader has all the hallmarks of worshipping the Trickster god – never a good sign in a barbarian settlement. From now on Alaric will be on the look out for Matvalk's cunning plans and schemes to make trouble. However, the Games Master does not tell Alaric's player what the degree of success actually was for the Insight roll: Alaric will find this out for himself in the course of play but the Games Master will ensure that Alaric notices anything Matvalk does that reeks of Trickster worship._
+> _Matvalk the merchant has come to Alaric's village to sell his collection of rare pottery. Alaric is suspicious of the merchant's intentions, sensing that Matvalk believes the barbarians of the village to be unsophisticated half-wits. The Games Master makes an Insight roll for Alaric, concealing the result from Alaric's player: the result is 03 – a critical success against Alaric's Insight 55%. Taking Alaric's player to one side the Games Master tells him that Matvalk, whilst making a convincing and sincere pretence of being an honest trader has all the hallmarks of worshipping the Trickster god – never a good sign in a barbarian settlement. From now on Alaric will be on the look out for Matvalk's cunning plans and schemes to make trouble. However, the Games Master does not tell Alaric's player what the degree of success actually was for the Insight roll: Alaric will find this out for himself in the course of play but the Games Master will ensure that Alaric notices anything Matvalk does that reeks of Trickster worship._
 
 ### Lore (INT x2)
 
@@ -689,7 +689,7 @@ For a fumble the trail is completely lost and cannot be recovered.
 
 The magical skills here are distinct from Common Magic and apply to the specific magical paths of Divine Magic and Sorcery. These styles use a combination of two skills to govern how magic works – both the power of spells and their casting. A more thorough explanation of how the skills work can be found in the respective magic chapters but a summary of each skill follows:
 
-### Lore (Specific Theology) (INT+POW)
+### Lore (Specific Theology) (INT x2)
 
 This is the knowledge and understanding of one's cult or religion; its history, myths and context in the world. The skill allows the Adventurer to call upon miracles or magic from his deity and is used in casting Divine Spells (see the Divine Magic chapter).
 

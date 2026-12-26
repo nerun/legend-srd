@@ -36,15 +36,18 @@ This chapter is not part of the original book. It lists the errors found in the 
 | When and When Not to Roll                           | Difficult and Haste                          | Difficulty and Haste                                                                                   |
 | Fumbles                                             | 99 or 00.The modified                        | 99 or 00. The modified                                                                                 |
 | Fumbles                                             | he has experience a dramatic                 | he has experienced a dramatic                                                                          |
+| Opposed Skills                                      | Had Alaric rolled between 05 and 24          | Had Alaric rolled between 05 and 35 (his Athletics is 35%)                                             |
 | Dance (DEX+CHA)                                     | discretssion                                 | discretion                                                                                             |
 | Evade (DEX x2)                                      | In a the same way                            | In the same way                                                                                        |
 | Language (INT+CHA)                                  | communication of personal credibility        | communication and personal credibility                                                                 |
+| Insight, Alaric's Tale                              | Alaric's Insight 45%                         | Alaric's Insight 55% (30% + 25 Free Skill Points, as in the Adventurer Creation chapter)               |
 | Lore (INT x2)                                       | campaign that the he can                     | campaign that he can                                                                                   |
 | Perception (INT+POW)                                | ring layinglies a metre                      | ring lies a metre                                                                                      |
 | Persistence (POW x2)                                | have any affect on                           | have any effect on                                                                                     |
 | Resilience (CON x2)                                 | as outlined on page 11                       | as outlined in the Damage and Wound Levels section of the Combat chapter (page 11 is about Hit Points) |
 | Shiphandling (INT+CON)                              | reduce the craft's Movement by half          | reduce the craft's Movement by half. (missing full stop)                                               |
 | Streetwise (POW+CHA)                                | looking for 1D2 hours, rather than usual 1D4 | looking for in 1D2 hours, rather than the usual 1D4                                                    |
+| Lore (Specific Theology)                            | INT+POW                                      | INT x2 (as in the Divine Magic chapter and in Alaric's Lore (The Thunderer))                           |
 | Pact (Specific Cult or Deity) (CHA + Dedicated POW) | with the Pact simultaneously                 | with the Pact simultaneously. (missing full stop)                                                      |
 
 ### 4. Game System
@@ -196,9 +199,6 @@ This chapter is not part of the original book. It lists the errors found in the 
 The following points look like errors, but the book does not make clear what the right text would be. They were left as printed.
 
   - **Magic Using Characters** (Adventurer Creation) and **Ranks** (Guilds, Factions and Cults): "Pious Members" is not one of the ranks described in the book. It seems to correspond to Initiated Members.
-  - **Opposed Skills** (Skills): in the race example Alaric has Athletics 35%, so Owain would win with any roll of Alaric's from 05 to 35, not only "between 05 and 24".
-  - **Insight** (Skills): Alaric has Insight 45%, but at the end of the Adventurer Creation chapter he has 55%.
-  - **Lore (Specific Theology)**: the base value is INT+POW in the Skills chapter and INT x2 in the Divine Magic chapter. Alaric's Lore (The Thunderer) uses INT x2.
   - **Close Combat Weapons** and **Ranged Weapons** (Equipment): the dagger has AP/HP 6/8 in the first table and 4/6 in the second.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
