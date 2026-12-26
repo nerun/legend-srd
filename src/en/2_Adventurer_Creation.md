@@ -296,7 +296,7 @@ The existence of Common Magic in a game is up to the Games Master. In a high-fan
 > 
 > _Alaric's player checks with the Games Master and learns that Common Magic is available to everyone in the setting. Alaric's basic scores in each of the Common skills are therefore as follows:_
 > 
-> _Athletics 25%, Brawn 26%, Common Magic 24%, Culture (Own) 32%, Dance 23%, Drive 27%, Evade 26%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 32%, Perception 30%, Persistence 28%, Ranged Combat 26%, Resilience 14%, Ride 27%, Sing 24%, Sleight 23%, Stealth 29%, Swim 19%, Unarmed 25%._
+> _Athletics 25%, Brawn 26%, Close Combat 25%, Common Magic 24%, Culture (Own) 32%, Dance 23%, Drive 27%, Evade 26%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 32%, Perception 30%, Persistence 28%, Ranged Combat 26%, Resilience 14%, Ride 27%, Sing 24%, Sleight 23%, Stealth 29%, Swim 19%, Unarmed 25%._
 > 
 > _Bear in mind that these are Alaric's starting skill values reflecting his natural abilities and competencies: many of these areas will improve as the Adventurer Creation process continues._
 
