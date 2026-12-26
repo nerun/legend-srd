@@ -396,16 +396,16 @@ Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus n
 
 ## Graus de dificuldade
 
-| Inglês     | pt-BR       |
-| ---------- | ----------- |
-| Very Easy  | Muito Fácil |
-| Easy       | Fácil       |
-| Simple     | Simples     |
-| Routine    | Rotineiro   |
-| Difficult  | Difícil     |
-| Hard       | Árduo       |
-| Very Hard  | Muito Árduo |
-| Formidable | Formidável  |
+| Inglês     | pt-BR         |
+| ---------- | ------------- |
+| Very Easy  | Muito Fácil   |
+| Easy       | Fácil         |
+| Simple     | Simples       |
+| Routine    | Rotineiro     |
+| Difficult  | Árduo         |
+| Hard       | Difícil       |
+| Very Hard  | Muito Difícil |
+| Formidable | Formidável    |
 
 ## Competências
 

@@ -33,35 +33,35 @@ As circunstâncias são graduadas na tabela Modificadores de Dificuldade e Press
 
 ##### Modificadores de Dificuldade e Pressa
 
-| Dificuldade | Tempo Gasto                | Modificador do Teste de Perícia |
-| ----------- | :------------------------: | :-----------------------------: |
-| Muito Fácil | Dez vezes o tempo normal   | +60%                            |
-| Fácil       | Cinco vezes o tempo normal | +40%                            |
-| Simples     | Dobro do tempo normal      | +20%                            |
-| Rotineiro   | Tempo normal               | +0%                             |
-| Difícil     | —                          | –20%                            |
-| Árduo       | Metade do tempo normal     | –40%                            |
-| Muito Árduo | —                          | –60%                            |
-| Formidável  | Quase instantâneo          | –80%                            |
+| Dificuldade   | Tempo Gasto                | Modificador do Teste de Perícia |
+| ------------- | :------------------------: | :-----------------------------: |
+| Muito Fácil   | Dez vezes o tempo normal   | +60%                            |
+| Fácil         | Cinco vezes o tempo normal | +40%                            |
+| Simples       | Dobro do tempo normal      | +20%                            |
+| Rotineiro     | Tempo normal               | +0%                             |
+| Árduo         | —                          | –20%                            |
+| Difícil       | Metade do tempo normal     | –40%                            |
+| Muito Difícil | —                          | –60%                            |
+| Formidável    | Quase instantâneo          | –80%                            |
 
 A tabela Exemplos de Dificuldade lista alguns exemplos de Testes de Perícia que podem ocorrer em uma partida, que perícias seriam usadas e que dificuldade deveria ser atribuída a eles. Os Mestres podem usar essa tabela como referência ao criar seus próprios Testes de Perícia para os Aventureiros.
 
 ##### Exemplos de Dificuldade
 
-| Situação                                                                                                                   | Perícia Usada    | Dificuldade        |
-| -------------------------------------------------------------------------------------------------------------------------- | :--------------: | :----------------: |
-| Escalar um penhasco perto de uma grande cachoeira.                                                                         | Atletismo        | Difícil (–20%)     |
-| Atravessar um mar tempestuoso em um barco a remo.                                                                          | Remo             | Muito Árduo (–60%) |
-| Conduzir com precisão um barco a remo em um rio de correnteza rápida, mas largo.                                           | Remo             | Simples (+20%)     |
-| Lembrar quais plantas são comestíveis em terras cultivadas.                                                                | Saber (Regional) | Fácil (+40%)       |
-| Lembrar quais plantas são comestíveis em uma selva inexplorada.                                                            | Saber (Plantas)  | Difícil (–20%)     |
-| Avistar uma moeda de ouro brilhante no chão de um cômodo bem iluminado e arrumado.                                         | Percepção        | Simples (+20%)     |
-| Encontrar uma moeda de ouro em um grande monte de lixo.                                                                    | Percepção        | Árduo (–40%)       |
-| Encontrar comida e água em um deserto desolado.                                                                            | Sobrevivência    | Árduo (–40%)       |
-| Encontrar comida e água em uma floresta.                                                                                   | Sobrevivência    | Simples (+20%)     |
-| Localizar rastros na neve.                                                                                                 | Rastreamento     | Muito Fácil (+60%) |
-| Localizar rastros em uma rua movimentada da cidade.                                                                        | Rastreamento     | Árduo (–40%)       |
-| Consertar uma fechadura complicada, de projeto estrangeiro, com nada mais que uma faca, enquanto arqueiros atiram em você. | Mecanismos       | Formidável (–80%)  |
+| Situação                                                                                                                   | Perícia Usada    | Dificuldade          |
+| -------------------------------------------------------------------------------------------------------------------------- | :--------------: | :------------------: |
+| Escalar um penhasco perto de uma grande cachoeira.                                                                         | Atletismo        | Árduo (–20%)         |
+| Atravessar um mar tempestuoso em um barco a remo.                                                                          | Remo             | Muito Difícil (–60%) |
+| Conduzir com precisão um barco a remo em um rio de correnteza rápida, mas largo.                                           | Remo             | Simples (+20%)       |
+| Lembrar quais plantas são comestíveis em terras cultivadas.                                                                | Saber (Regional) | Fácil (+40%)         |
+| Lembrar quais plantas são comestíveis em uma selva inexplorada.                                                            | Saber (Plantas)  | Árduo (–20%)         |
+| Avistar uma moeda de ouro brilhante no chão de um cômodo bem iluminado e arrumado.                                         | Percepção        | Simples (+20%)       |
+| Encontrar uma moeda de ouro em um grande monte de lixo.                                                                    | Percepção        | Difícil (–40%)       |
+| Encontrar comida e água em um deserto desolado.                                                                            | Sobrevivência    | Difícil (–40%)       |
+| Encontrar comida e água em uma floresta.                                                                                   | Sobrevivência    | Simples (+20%)       |
+| Localizar rastros na neve.                                                                                                 | Rastreamento     | Muito Fácil (+60%)   |
+| Localizar rastros em uma rua movimentada da cidade.                                                                        | Rastreamento     | Difícil (–40%)       |
+| Consertar uma fechadura complicada, de projeto estrangeiro, com nada mais que uma faca, enquanto arqueiros atiram em você. | Mecanismos       | Formidável (–80%)    |
 
 ### Jogadas Secretas
 
@@ -196,7 +196,7 @@ _Por exemplo: O ladrão ardiloso está tentando passar furtivamente pelo vigilan
 
 Se ambos tivessem falhado, então outras circunstâncias teriam interferido. No exemplo anterior, uma camareira poderia ter entrado no pátio, distraindo o guarda, mas interrompendo o ladrão. Depois que ela passasse, o teste oposto poderia ser tentado novamente.
 
-_Exemplo: Alaric e Owain estão disputando uma corrida. Isso exige perícias opostas de Atletismo. O Atletismo de Alaric é 35% e o de Owain é 95%. Os dados são jogados e Owain obtém 94 – um resultado muito bom, pois é alto e menor que a porcentagem de sua perícia. O resultado de Alaric é 02 – um sucesso crítico, e isso vence o sucesso normal de Owain. O sortudo arranque de velocidade de Alaric claramente superou o ritmo de Owain, que poupava energia. Se Alaric tivesse obtido um resultado entre 05 e 24, Owain teria vencido, porque, embora ambos os Aventureiros tivessem sucesso, o resultado de Owain é o mais alto e ainda é um sucesso normal._
+_Exemplo: Alaric e Owain estão disputando uma corrida. Isso exige perícias opostas de Atletismo. O Atletismo de Alaric é 35% e o de Owain é 95%. Os dados são jogados e Owain obtém 94 – um resultado muito bom, pois é alto e menor que a porcentagem de sua perícia. O resultado de Alaric é 02 – um sucesso crítico, e isso vence o sucesso normal de Owain. O sortudo arranque de velocidade de Alaric claramente superou o ritmo de Owain, que poupava energia. Se Alaric tivesse obtido um resultado entre 05 e 35, Owain teria vencido, porque, embora ambos os Aventureiros tivessem sucesso, o resultado de Owain é o mais alto e ainda é um sucesso normal._
 
 Testes de Perícia opostos são extremamente úteis em muitas situações nas quais as perícias de uma parte precisam ser comparadas diretamente com as perícias de outra.
 
@@ -355,7 +355,7 @@ Em uma falha crítica, o Aventureiro interpreta de forma completamente errada as
 
 > #### A Saga de Alaric
 > 
-> _Matvalk, o mercador, veio à aldeia de Alaric para vender sua coleção de cerâmica rara. Alaric desconfia das intenções do mercador, sentindo que Matvalk considera os bárbaros da aldeia uns tolos sem sofisticação. O Mestre faz um teste de Intuição por Alaric, escondendo o resultado do jogador: o resultado é 03 – um sucesso crítico contra a Intuição 45% de Alaric. Chamando o jogador de Alaric para um canto, o Mestre lhe diz que Matvalk, embora finja de forma convincente e sincera ser um comerciante honesto, tem todas as marcas de um adorador do deus Trapaceiro – o que nunca é um bom sinal em um povoado bárbaro. De agora em diante, Alaric ficará atento aos planos ardilosos e às tramas de Matvalk para causar problemas. No entanto, o Mestre não conta ao jogador de Alaric qual foi de fato o grau de sucesso do teste de Intuição: Alaric descobrirá isso por si mesmo no decorrer do jogo, mas o Mestre garantirá que Alaric perceba qualquer coisa que Matvalk faça que cheire a adoração ao Trapaceiro._
+> _Matvalk, o mercador, veio à aldeia de Alaric para vender sua coleção de cerâmica rara. Alaric desconfia das intenções do mercador, sentindo que Matvalk considera os bárbaros da aldeia uns tolos sem sofisticação. O Mestre faz um teste de Intuição por Alaric, escondendo o resultado do jogador: o resultado é 03 – um sucesso crítico contra a Intuição 55% de Alaric. Chamando o jogador de Alaric para um canto, o Mestre lhe diz que Matvalk, embora finja de forma convincente e sincera ser um comerciante honesto, tem todas as marcas de um adorador do deus Trapaceiro – o que nunca é um bom sinal em um povoado bárbaro. De agora em diante, Alaric ficará atento aos planos ardilosos e às tramas de Matvalk para causar problemas. No entanto, o Mestre não conta ao jogador de Alaric qual foi de fato o grau de sucesso do teste de Intuição: Alaric descobrirá isso por si mesmo no decorrer do jogo, mas o Mestre garantirá que Alaric perceba qualquer coisa que Matvalk faça que cheire a adoração ao Trapaceiro._
 
 ### Magia Comum (POD+CAR)
 
@@ -369,7 +369,7 @@ Se o teste for uma falha crítica, então o Aventureiro gasta todos os Pontos de
 
 Se um Aventureiro estiver montando uma criatura (com a ajuda de qualquer equipamento de montaria comum em seu Antecedente Cultural) a não mais que a velocidade de caminhada, em terreno plano, um teste de Montaria nunca será necessário. Testes são necessários quando um Aventureiro quer fazer algo fora do comum com uma montaria – atravessar terreno traiçoeiro, saltar obstáculos, montar em pelo e assim por diante.
 
-Montar uma espécie desconhecida é, no mínimo, um teste Difícil (–20%); montar uma espécie de um meio diferente (um cavaleiro montando um golfinho ou um grifo, por exemplo) é, no mínimo, um teste Árduo (–40%).
+Montar uma espécie desconhecida é, no mínimo, um teste Árduo (–20%); montar uma espécie de um meio diferente (um cavaleiro montando um golfinho ou um grifo, por exemplo) é, no mínimo, um teste Difícil (–40%).
 
 Um sucesso crítico em Montaria permite que o Aventureiro dobre o Movimento da montaria por um número de Rodadas de Combate igual ao valor crítico da perícia Montaria do cavaleiro. Assim, um Aventureiro com Montaria 50% dobraria a taxa de movimento por cinco Rodadas de Combate.
 
@@ -717,7 +717,7 @@ Se um sucesso crítico for obtido ao recuperar feitiços Divinos, o Aventureiro 
 
 Se o teste de Pacto for uma falha crítica, então nenhum feitiço Divino usado pode ser recuperado, e o Aventureiro, independentemente de sua posição no culto ou na igreja, deve retornar a um santuário ou templo para orar pelo retorno deles.
 
-### Saber (Teologia Específica) (INT+POD)
+### Saber (Teologia Específica) (INT x2)
 
 É o conhecimento e a compreensão do próprio culto ou religião; sua história, seus mitos e seu contexto no mundo. A perícia permite que o Aventureiro invoque milagres ou magia de sua divindade e é usada no lançamento de feitiços Divinos (veja o capítulo Magia Divina).
 
