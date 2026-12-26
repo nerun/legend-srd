@@ -14,7 +14,7 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 4 Sistema de Jogo             |  28   |  28   | 100,0 |
 | 5 Equipamento                 |  29   |  29   | 100,0 |
 | 6 Combate                     |  30   |  30   | 100,0 |
-| 7 Magic                       |   3   |   0   |   0   |
+| 7 Magia                       |   3   |   3   | 100,0 |
 | 8 Common Magic                |  15   |   0   |   0   |
 | 9 Divine Magic                |  19   |   0   |   0   |
 | 10 Sorcery                    |  19   |   0   |   0   |
@@ -22,4 +22,4 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 12 Heroic Abilities           |   7   |   0   |   0   |
 | 13 Gamemastering Legend       |  14   |   0   |   0   |
 | 14 Licença                    |   2   |   2   | 100,0 |
-| TOTAL                         | 239   |  153  |  64,0 |
+| TOTAL                         | 239   |  156  |  65,3 |

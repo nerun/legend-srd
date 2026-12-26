@@ -33,7 +33,7 @@
   * [✅ Sistema de Jogo](pt-BR/4_Sistema_de_Jogo.md)
   * [✅ Equipamento](pt-BR/5_Equipamento.md)
   * [✅ Combate](pt-BR/6_Combate.md)
-  * [❌ Magic](pt-BR/7_Magic.md)
+  * [✅ Magia](pt-BR/7_Magia.md)
   * [❌ Common Magic](pt-BR/8_Common_Magic.md)
   * [❌ Divine Magic](pt-BR/9_Divine_Magic.md)
   * [❌ Sorcery](pt-BR/10_Sorcery.md)

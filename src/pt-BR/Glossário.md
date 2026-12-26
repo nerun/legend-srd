@@ -251,6 +251,8 @@ Especialidades:
 
 | Inglês                     | pt-BR                             |
 |----------------------------|-----------------------------------|
+| cantrip                    | truque                            |
+| caster / spellcaster       | conjurador                        |
 | casting                    | lançamento                        |
 | Combine (manipulation)     | Combinação                        |
 | cult                       | culto                             |
@@ -259,18 +261,22 @@ Especialidades:
 | Duration                   | Duração                           |
 | Grimoire                   | Grimório                          |
 | Lore (Specific Theology)   | Saber (Teologia Específica)       |
-| Magic Points               | Pontos de Magia                   |
 | Magical Healing            | Cura Mágica                       |
 | Magical Skills             | Perícias Mágicas                  |
+| Magic Item                 | Item Mágico                       |
+| Magic Points               | Pontos de Magia                   |
 | Magnitude                  | Magnitude                         |
 | Manipulation / Manipulate  | Manipulação                       |
 | Pact (Cult or God / Deity) | Pacto (Culto ou Deus / Divindade) |
+| Pursuit of Magic           | Busca pela Magia                  |
 | Range (spell, weapon)      | Distância                         |
 | Sorcery                    | Feitiçaria                        |
 | Sorcery (Grimoire)         | Feitiçaria (Grimório)             |
 | sorcery order              | ordem de feitiçaria               |
 | spell                      | feitiço                           |
 | Target                     | Alvo                              |
+| Types of Magic             | Tipos de Magia                    |
+| worship / worshipper       | adorar / adorador                |
 
 ### Feitiços de Magia Comum
 

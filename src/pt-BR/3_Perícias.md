@@ -707,7 +707,7 @@ A perícia Manipulação é usada para manipular os componentes Alvo, Combinaç�
 
 Cada 10%, ou fração disso, da perícia Manipulação permite que 1 ponto de Manipulação seja atribuído ao componente manipulado. Os feiticeiros, portanto, precisam especificar, no momento do lançamento, como os pontos de sua perícia Manipulação serão usados. Por exemplo: um feiticeiro com Manipulação 50% poderia colocar três pontos em Duração e dois em Distância; ou cinco em um único componente.
 
-Esta perícia não é testada no lançamento de feitiços. Seu valor apenas limita o quanto o lançador pode manipular um feitiço de Feitiçaria. No entanto, feitiços de Feitiçaria custam tantos Pontos de Magia para lançar quanto o número de componentes de manipulação aplicados a eles, com um custo mínimo de 1.
+Esta perícia não é testada no lançamento de feitiços. Seu valor apenas limita o quanto o conjurador pode manipular um feitiço de Feitiçaria. No entanto, feitiços de Feitiçaria custam tantos Pontos de Magia para lançar quanto o número de componentes de manipulação aplicados a eles, com um custo mínimo de 1.
 
 ### Pacto (Culto ou Divindade Específica) (CAR + POD Dedicado)
 
