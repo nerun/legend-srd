@@ -9,7 +9,7 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | Capítulo                      | Págs. | Trad. |   %   |
 |-------------------------------|:-----:|:-----:|------:|
 | 1 Bem-vindo a Lendas          |   3   |   3   | 100,0 |
-| 2 Criação de Aventureiro      |  33   |  10   |  30,3 |
+| 2 Criação de Aventureiro      |  33   |  33   | 100,0 |
 | 3 Skills                      |  28   |   0   |   0   |
 | 4 Game System                 |  28   |   0   |   0   |
 | 5 Equipment                   |  29   |   0   |   0   |
@@ -22,4 +22,4 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 12 Heroic Abilities           |   7   |   0   |   0   |
 | 13 Gamemastering Legend       |  14   |   0   |   0   |
 | 14 Licença                    |   2   |   2   | 100,0 |
-| TOTAL                         | 239   |  15   |   6,3 |
+| TOTAL                         | 239   |  38   |  15,9 |
