@@ -48,7 +48,7 @@ INT is also used as a bonus when rolling to improve skills. See the Skills chapt
 
 #### Power (POW)
 
-A somewhat abstract Characteristic, POW represents the force of both an Adventurer's soul and his innate magical and spiritual presence. The more Power an Adventurer has, the greater their force of will, confidence and capacity for magic. Human POW cannot naturally exceed 21. POW can also be pledged to show devotion to the gods and in exchange for certain divine gifts or benefits. If POW is reduced to zero, the Adventurer usually dies — either completely sapped of his soul or his spirit has been taken into the gods' care. However, depending on circumstances, Adventurer can exist with zero POW — but may have ceased to be human altogether.
+A somewhat abstract Characteristic, POW represents the force of both an Adventurer's soul and his innate magical and spiritual presence. The more Power an Adventurer has, the greater their force of will, confidence and capacity for magic. Human POW cannot naturally exceed 21. POW can also be pledged to show devotion to the gods and in exchange for certain divine gifts or benefits. If POW is reduced to zero, the Adventurer usually dies — either completely sapped of his soul or his spirit has been taken into the gods' care. However, depending on circumstances, an Adventurer can exist with zero POW — but may have ceased to be human altogether.
 
 #### Dexterity (DEX)
 
@@ -177,13 +177,19 @@ Humans have seven Hit Locations: Head, Chest, Abdomen, Right Arm, Left Arm, Righ
 
 ##### Hit Points per Location
 
-| CON + SIZ | 1–5 | 6–10 | 11–15 | 16–20 | 21–25 | 26–30 | 31–35 | 36–40 | +5  |
-| --------- | :-: | :--: | :---: | :---: | :---: | :---: | :---: | :---: | :-: |
-| Each Leg  | 1   | 2    | 3     | 4     | 5     | 6     | 7     | 8     | +1  |
-| Abdomen   | 2   | 3    | 4     | 5     | 6     | 7     | 8     | 9     | +1  |
-| Chest     | 3   | 4    | 5     | 6     | 7     | 8     | 9     | 10    | +1  |
-| Each Arm  | 1   | 1    | 2     | 3     | 4     | 5     | 6     | 7     | +1  |
-| Head      | 1   | 2    | 3     | 4     | 5     | 6     | 7     | 8     | +1  |
+<table>
+  <thead>
+    <tr><th rowspan="2">Location</th><th colspan="9">CON + SIZ</th></tr>
+    <tr><th>1–5</th><th>6–10</th><th>11–15</th><th>16–20</th><th>21–25</th><th>26–30</th><th>31–35</th><th>36–40</th><th>+5</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Each Leg</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>+1</td></tr>
+    <tr><td>Abdomen</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>+1</td></tr>
+    <tr><td>Chest</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>+1</td></tr>
+    <tr><td>Each Arm</td><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>+1</td></tr>
+    <tr><td>Head</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>+1</td></tr>
+  </tbody>
+</table>
 
 > #### Alaric's Tale
 > 
@@ -290,7 +296,7 @@ The existence of Common Magic in a game is up to the Games Master. In a high-fan
 > 
 > _Alaric's player checks with the Games Master and learns that Common Magic is available to everyone in the setting. Alaric's basic scores in each of the Common skills are therefore as follows:_
 > 
-> _Athletics 25%, Brawn 26%, Common Magic 24%, Culture (Own) 32%, Dance 23%, Driving 27%, Evade 26%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 32%, Perception 30%, Persistence 28%, Ranged Combat 26%, Resilience 14%, Ride 27%, Sing 24%, Sleight 23%, Stealth 29%, Swim 19%, Unarmed 25%._
+> _Athletics 25%, Brawn 26%, Common Magic 24%, Culture (Own) 32%, Dance 23%, Drive 27%, Evade 26%, Evaluate 26%, First Aid 29%, Influence 20%, Insight 30%, Lore (Regional) 32%, Perception 30%, Persistence 28%, Ranged Combat 26%, Resilience 14%, Ride 27%, Sing 24%, Sleight 23%, Stealth 29%, Swim 19%, Unarmed 25%._
 > 
 > _Bear in mind that these are Alaric's starting skill values reflecting his natural abilities and competencies: many of these areas will improve as the Adventurer Creation process continues._
 
@@ -381,22 +387,22 @@ If a profession duplicates an Advanced Skill gained through the cultural backgro
 | ----------------------------- | :-----------------------------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | Acrobat                       | Barbarian, Civilised            | Athletics +15%, Evade +15%, Sleight +10%                                                                                                                                                                                 | Acrobatics                                                                                     |                                                                                                            |
 | Alchemist                     | Civilised                       | Evaluate +10%, First Aid +10%                                                                                                                                                                                            | Lore (Alchemy)                                                                                 | Manipulate, Sorcery (Grimoire)                                                                             |
-| Animal Trainer                | All                             | Driving +5%, First Aid +5%, Lore (Regional) +20%, Persistence +10%, Resilience +5%, Riding +5%                                                                                                                           |                                                                                                |                                                                                                            |
+| Animal Trainer                | All                             | Drive +5%, First Aid +5%, Lore (Regional) +20%, Persistence +10%, Resilience +5%, Ride +5%                                                                                                                           |                                                                                                |                                                                                                            |
 | Bard                          | All                             | Influence +5%, Lore (Regional) +5%, Perception +5%, Sing +10%, Sleight +5%                                                                                                                                               | **Select Two**<br>Language, Lore, Play Instrument                                              |                                                                                                            |
 | Blacksmith                    | Barbarian, Civilised            | Brawn +15%, Evaluate +5%, Hammer +10%, Resilience +10%                                                                                                                                                                   | Craft (Blacksmith)                                                                             |                                                                                                            |
-| Champion/Knight/Noble Warrior | All                             | Influence +5%, Athletics OR Brawn OR Riding +5%<br><br>Pick any **two** Combat Styles appropriate to your culture, receiving both at a +10% bonus.                                                                       | **Select Two**<br>Courtesy, Culture (Other), Oratory, Play Instrument                          |                                                                                                            |
+| Champion/Knight/Noble Warrior | All                             | Influence +5%, Athletics OR Brawn OR Ride +5%<br><br>Pick any **two** Combat Styles appropriate to your culture, receiving both at a +10% bonus.                                                                       | **Select Two**<br>Courtesy, Culture (Other), Oratory, Play Instrument                          |                                                                                                            |
 | Courtier                      | Civilised                       | Influence +15%, Lore (Regional) +5%, Perception +5%, Sleight OR Dance +5%                                                                                                                                                | **Select Two**<br>Courtesy, Lore (Art), Lore (Heraldry), Lore (Philosophy), Play Instrument    |                                                                                                            |
 | Craftsman                     | All                             | Evaluate +20%, Influence +5%, Persistence +5%                                                                                                                                                                            | Craft (Any)<br><br>**Select One**<br>Craft (Other), Engineering, Mechanisms                    |                                                                                                            |
 | Diplomat                      | Civilised                       | Culture (Own) +10%, Influence +10%, Perception +10%                                                                                                                                                                      | **Select Two**<br>Courtesy, Culture (Other), Language (Other), Lore (Any), Play Instrument     |                                                                                                            |
 | Explorer                      | Barbarian, Civilised            | Lore (Regional) +20%, Perception +5%, Resilience +5%                                                                                                                                                                     | **Select Two**<br>Language (Other), Lore (Astronomy), Lore (Geography), Shiphandling, Survival |                                                                                                            |
-| Farmer                        | Barbarian, Civilised, Primitive | Athletics +5%, Brawn +10%, Driving +5%, Lore (Regional) +10%, Resilience +10%                                                                                                                                            | Craft (Farming)                                                                                |                                                                                                            |
+| Farmer                        | Barbarian, Civilised, Primitive | Athletics +5%, Brawn +10%, Drive +5%, Lore (Regional) +10%, Resilience +10%                                                                                                                                            | Craft (Farming)                                                                                |                                                                                                            |
 | Fisherman                     | All                             | Athletics +5%, Lore (Regional) +5%, Resilience +10%, Swim +10%                                                                                                                                                           | **Select Two**<br>Boating, Craft (Any), Shiphandling, Survival                                 |                                                                                                            |
 | Herdsman                      | Barbarian, Nomad, Primitive     | First Aid +5%, Lore (Regional) +10%, Resilience +15%, Sling +10%                                                                                                                                                         | Survival                                                                                       |                                                                                                            |
 | Hunter                        | All                             | Lore (Regional) +10%, Resilience +10%, Stealth +10%, **One** missile weapon style appropriate to your culture +10%                                                                                                       | Track                                                                                          |                                                                                                            |
-| Mercenary                     | Barbarian, Nomad, Civilised     | Pick any **two** Combat Styles appropriate to your culture, receiving both at a +10% bonus.<br><br>**Select Two**<br>Athletics +10%, Driving +10%, Evade +10%, Evaluate +10%, Resilience +10%, Riding +10%, Unarmed +10% | Lore (Tactics)                                                                                 |                                                                                                            |
+| Mercenary                     | Barbarian, Nomad, Civilised     | Pick any **two** Combat Styles appropriate to your culture, receiving both at a +10% bonus.<br><br>**Select Two**<br>Athletics +10%, Drive +10%, Evade +10%, Evaluate +10%, Resilience +10%, Ride +10%, Unarmed +10% | Lore (Tactics)                                                                                 |                                                                                                            |
 | Merchant                      | Civilised, Barbarian            | Evaluate +20%, Influence +5%, Lore (Regional) +5%                                                                                                                                                                        | **Select Two**<br>Commerce, Language (Other), Lore (Logistics), Shiphandling                   |                                                                                                            |
 | Miner                         | Barbarian, Civilised            | Athletics +10%, Brawn +10%, Hammer +10%, Resilience +10%                                                                                                                                                                 | Lore (Mineral)                                                                                 |                                                                                                            |
-| Noble                         | Civilised                       | Sword +10%, Influence +10%, Persistence +5%, Riding +5%                                                                                                                                                                  | **Select Two**<br>Courtesy, Culture (Other), Language, Lore (Any), Play Instrument             |                                                                                                            |
+| Noble                         | Civilised                       | Sword +10%, Influence +10%, Persistence +5%, Ride +5%                                                                                                                                                                  | **Select Two**<br>Courtesy, Culture (Other), Language, Lore (Any), Play Instrument             |                                                                                                            |
 | Physician                     | Civilised                       | Evaluate +5%, First Aid +20%, Lore (Regional) +5%, Perception +10%                                                                                                                                                       | Healing                                                                                        |                                                                                                            |
 | Priest                        | Barbarian, Civilised, Nomad     | Influence +15%, Lore (Regional) +5%, Persistence +10%                                                                                                                                                                    |                                                                                                | Lore (Specific Theology), Pact (Cult or God)                                                               |
 | Sailor                        | Civilised, Primitive            | Athletics +10%, Lore (Regional) +5%, Resilience +5%, Swim +10%                                                                                                                                                           | **Select Two**<br>Boating, Culture (Other), Language (Other), Shiphandling                     |                                                                                                            |
@@ -687,7 +693,7 @@ The skills used for Divine Magic and Sorcery, and the way each works, are detail
 
 Various professions — Sorcerer, Priest, Shaman and Witch — begin the game with additional magic to Common Magic, as noted in the Magic column. The skills in this column reflect the higher types of magic these Professions use, such as Sorcery in the case of the Sorcerer.
 
-Usually access to these forms of higher magic are granted through cult membership, as discussed in the Cults chapter. Players choosing these Professions may therefore be considered Pious Members of a divine cult or sorcery order, appropriate to the Adventurer's background.
+Usually access to these forms of higher magic is granted through cult membership, as discussed in the Cults chapter. Players choosing these Professions may therefore be considered Pious Members of a divine cult or sorcery order, appropriate to the Adventurer's background.
 
 **Priests and Shamans:** Gain Divine spells appropriate to their cult as defined in the Divine Magic chapter and based on how much POW is dedicated to the Pact with the god.
 
@@ -695,25 +701,25 @@ Usually access to these forms of higher magic are granted through cult membershi
 
 Greater detail on these types of magic is found in the respective magic chapters.
 
-### Equipment
-
-The Equipment chapter has an extensive list of items Adventurers can purchase but all Adventurers are assumed to begin the game with the following:
-
-  - Clothes they wear and a set of spares.
-  - Some personal mementoes, good-luck charms, talismans or similar.
-  - A week's worth of food, either fresh or preserved.
-  - One weapon relevant to their weapon skills and culture.
-
-If the Adventurer is a Noble by Profession then he also has _one_ of the following:
-
-  - A set of armour with a maximum protection of 1D6 Armour Points.
-  - An additional weapon that is considered an heirloom.
-  - A mount appropriate to the culture (horse, camel, mule and so forth).
-  - A flask of very good wine.
-  - A piece of flashy-looking jewellery worth 1D6 x100 Silver Pieces.
-  - A set of very fine and expensive spare clothes suitable for a ball or banquet.
-
-Note down the Size, Reach, Damage, attack skill, AP and HP of any weapons the Adventurer possesses. Also note down Unarmed Combat damage (1D3).
+> ### Equipment
+>
+> The Equipment chapter has an extensive list of items Adventurers can purchase but all Adventurers are assumed to begin the game with the following:
+>
+>   - Clothes they wear and a set of spares.
+>   - Some personal mementoes, good-luck charms, talismans or similar.
+>   - A week's worth of food, either fresh or preserved.
+>   - One weapon relevant to their weapon skills and culture.
+>
+> If the Adventurer is a Noble by Profession then he also has _one_ of the following:
+>
+>   - A set of armour with a maximum protection of 1D6 Armour Points.
+>   - An additional weapon that is considered an heirloom.
+>   - A mount appropriate to the culture (horse, camel, mule and so forth).
+>   - A flask of very good wine.
+>   - A piece of flashy-looking jewellery worth 1D6 x100 Silver Pieces.
+>   - A set of very fine and expensive spare clothes suitable for a ball or banquet.
+>
+> Note down the Size, Reach, Damage, attack skill, AP and HP of any weapons the Adventurer possesses. Also note down Unarmed Combat damage (1D3).
 
 > #### Alaric's Tale
 > 
@@ -723,4 +729,4 @@ Note down the Size, Reach, Damage, attack skill, AP and HP of any weapons the Ad
 > 
 > _He casts all four of these spells at his Common Magic skill of 34%._
 > 
-> _Equipment he will decide upon later but all the essential components for Alaric are in place. His completed Adventurer sheet is shown overleaf._
+> _Equipment he will decide upon later but all the essential components for Alaric are in place. His completed Adventurer sheet is shown at the end of this chapter in the original book._

@@ -21,7 +21,9 @@ This project aims to convert to markdown the PDF version of [Legend Core Ruleboo
 | 9 Divine Magic                |  19  |  19  | 100.0 |
 | 10 Sorcery                    |  19  |  19  | 100.0 |
 | 11 Guilds, Factions and Cults |   9  |   9  | 100.0 |
-| 12 Heroic Ablities            |   7  |   7  | 100.0 |
+| 12 Heroic Abilities           |   7  |   7  | 100.0 |
 | 13 Gamemastering Legend       |  14  |  14  | 100.0 |
 | 14 License                    |   2  |   2  | 100.0 |
 | TOTAL                         | 239  | 239  | 100.0 |
+
+The errors found in the original book, already corrected in the text, are listed in the [Errata](15_Errata.md).

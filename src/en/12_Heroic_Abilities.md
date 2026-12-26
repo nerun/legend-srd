@@ -12,7 +12,7 @@ Gaining a Heroic Ability is not as simple as training in a skill or buying a spe
   - Undertaking epic or heroic quests, either as part of cult business or some other endeavour decided by the Games Master.
   - Studying with another hero – learning from them, emulating them and, eventually, developing a similar technique.
 
-At their simplest, Heroic Abilities are gained once an Adventurer has accrued enough Hero Points to buy one. However, this should never be the *sole* criteria for gaining a Heroic Ability. Games Masters should bear in mind that a Heroic Ability is not a piece of merchandise that an Adventurer can pick up at the market after accumulating enough 'money' in the form of Hero Points. These are rare and wonderful abilities, not merely an 'Adventurer sheet upgrade'. In order to learn these abilities, an Adventurer must have proved himself heroically and not simply on a one-off endeavour. True heroes continue to live up to their reputations and are prepared to undergo countless hazards with a more or less selfless outlook.
+At their simplest, Heroic Abilities are gained once an Adventurer has accrued enough Hero Points to buy one. However, this should never be the *sole* criterion for gaining a Heroic Ability. Games Masters should bear in mind that a Heroic Ability is not a piece of merchandise that an Adventurer can pick up at the market after accumulating enough 'money' in the form of Hero Points. These are rare and wonderful abilities, not merely an 'Adventurer sheet upgrade'. In order to learn these abilities, an Adventurer must have proved himself heroically and not simply on a one-off endeavour. True heroes continue to live up to their reputations and are prepared to undergo countless hazards with a more or less selfless outlook.
 
 Thus, although an Adventurer might reach the rank of, say, Priest in a church and thereby become eligible for a Heroic Ability (if his cult offers them) he is not necessarily entitled to add it to his Adventurer sheet. The Games Master may very well require the Adventurer to earn the Heroic Ability through a specific scenario or further adventure.
 
@@ -46,7 +46,7 @@ Your reactions are preternatural, allowing you to parry missile attacks with mel
 
 **Duration:** One melee attack
 
-Invoked whilst wielding a bludgeoning weapon or using Unarmed combat, you cause an automatic knockback of one metre per two points of rolled damage *before* it is reduced by parrying, armour or magic. If the victim strikes any obstacle they smash into it, fall prone and automatically receive the attacker's Damage Bonus to a random location, ignoring any protection.
+Invoked whilst wielding a bludgeoning weapon or using Unarmed combat, you cause an automatic knockback of one metre per two points of rolled damage *before* it is reduced by parrying, armour or magic. If the victim strikes any obstacle they smash into it, fall prone and automatically receive the attacker's Damage Modifier to a random location, ignoring any protection.
 
 ### Battle Fury
 
@@ -60,13 +60,13 @@ You are a terrible foe on the battlefield, as fearsome and unstoppable as a ragi
 
 ### Born to the Saddle
 
-**Requirements:** POW 15 or higher, Riding 90% or higher
+**Requirements:** POW 15 or higher, Ride 90% or higher
 
 **Hero Points:** 8
 
 **Duration:** Until the terrain or situation has been cleared, or if in combat, a number of melee rounds equal to CON
 
-Sitting in the saddle is more natural to you than walking. Each time this ability is invoked you may ignore any and all riding based situational modifiers for terrain or the mount's behaviour. In addition you may use your Riding skill instead of your Evade skill when evading missiles.
+Sitting in the saddle is more natural to you than walking. Each time this ability is invoked you may ignore any and all riding based situational modifiers for terrain or the mount's behaviour. In addition you may use your Ride skill instead of your Evade skill when evading missiles.
 
 ### Dead Eye
 
@@ -86,7 +86,7 @@ Your accuracy with either thrown or projected missile weapons (whichever type yo
 
 **Duration:** One extraordinary jump
 
-You are able to defy gravity when performing a single vertical or horizontal jump. You may roll your Damage Bonus and add this value in metres to the distance achieved.
+You are able to defy gravity when performing a single vertical or horizontal jump. You may roll your Damage Modifier and add this value in metres to the distance achieved.
 
 ### Deflecting Parry
 
@@ -126,7 +126,7 @@ Mastery of your chosen duelling weapon allows you, for brief moments, to react w
 
 **Duration:** One injury
 
-One of the more unusual of the Heroic Abilities, Empathic Wound is a dangerous and taxing ability and is normally only used by those who shun or forswear violence. When invoked, any damage you suffer from being harmed is mirrored upon your attacker, whether it be from torture, stuck by a weapon, or targeted by a spell. Your inviolate sanctity causes the assailant to psychosomatically or mystically suffer the exact same effects of any damage caused to you.
+One of the more unusual of the Heroic Abilities, Empathic Wound is a dangerous and taxing ability and is normally only used by those who shun or forswear violence. When invoked, any damage you suffer from being harmed is mirrored upon your attacker, whether it be from torture, struck by a weapon, or targeted by a spell. Your inviolate sanctity causes the assailant to psychosomatically or mystically suffer the exact same effects of any damage caused to you.
 
 ### Heroic Aura
 

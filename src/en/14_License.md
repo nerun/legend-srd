@@ -4,7 +4,7 @@
 
 Here at Mongoose Publishing, we want what we truly believe to be one of the best fantasy RPGs on the market to be easy to use and modify. We have therefore made this rulebook Open Content, in conjunction with the Open Game Licence.
 
-All the text of this book is designated as Open Content – this means you are free to use the Open Game Licence (overleaf ) to reproduce this text and build upon it with your own scenarios and mechanics. You can even print and sell such work, if that is your desire (and we would wish you the very best of luck if you choose to do this!).
+All the text of this book is designated as Open Content – this means you are free to use the Open Game Licence (below) to reproduce this text and build upon it with your own scenarios and mechanics. You can even print and sell such work, if that is your desire (and we would wish you the very best of luck if you choose to do this!).
 
 By using the Open Content of this book, you also have permission to download the Legend Compatible logo from our web site (on the Legend product pages), and use that on any Legend work you publish, to demonstrate your material is part of the wider Legend family.
 

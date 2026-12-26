@@ -16,9 +16,7 @@ As its default currency, _Legend_ uses coins minted in lead, copper, silver and 
 
 ## Armour
 
-Armour absorbs weapon damage. Any successful attack must first penetrate an Adventurer's armour before it starts reducing Hit Points. This simple fact alone makes armour an essential for any Adventurer intending to face great peril or deliberately seek out dangerous challenges.
-
-However, armour is not infallible: every piece of armour has certain limitations and weak-spots and a well-aimed or well-timed blow can bypass armour completely. So a total reliance on armour — even good metal armour — is perhaps misplaced. For comfort, and as part of its protection, all armour is considered lined or padded.
+Armour absorbs weapon damage. Any successful attack must first penetrate an Adventurer's armour before it starts reducing Hit Points. This simple fact alone makes armour an essential for any Adventurer intending to face great peril or deliberately seek out dangerous challenges. However, armour is not infallible: every piece of armour has certain limitations and weak-spots and a well-aimed or well-timed blow can bypass armour completely. So a total reliance on armour — even good metal armour — is perhaps misplaced. For comfort, and as part of its protection, all armour is considered lined or padded.
 
 Each piece of armour is characterised by the following qualities:
 
@@ -48,9 +46,9 @@ Armour made for an Adventurer of SIZ 1 to 5 will have its cost and ENC halved fr
 
 **Hard Leather:** Strengthened hides and cured leather used for shields and body armour. Hard leather is the consistency of shoe leather: hard wearing yet flexible.
 
-**Linen Cuirass:** Similar to a heavy leather cuirass but the armour is crafted from multiple layers of quilted linen. The thick, stiff fabric provides decent protection at a fraction of the weight of other materials
+**Linen Cuirass:** Similar to a heavy leather cuirass but the armour is crafted from multiple layers of quilted linen. The thick, stiff fabric provides decent protection at a fraction of the weight of other materials.
 
-**Ringmail** : Bronze or iron rings sewn onto a leather backing. Heavier than leather but affords much better protection.
+**Ringmail:** Bronze or iron rings sewn onto a leather backing. Heavier than leather but affords much better protection.
 
 **Scalemail:** Similar to Ringmail but the rings are replaced with scales of metal that overlap, like the scales of a fish or serpent.
 
@@ -72,7 +70,7 @@ Armour made for an Adventurer of SIZ 1 to 5 will have its cost and ENC halved fr
 
 Thus, a full suit of plate, covering all seven Hit Locations, would cost 8,400 SP. A full suit of Hard Leather costs 700.
 
-However armour does not need to be bought as a full suit: different pieces can be mixed and matched, although nobles, especially, delight in wearing crafted armour of one type. The  coverage offered by different armour types and styles is summarised in the Armour Pieces table:
+However armour does not need to be bought as a full suit: different pieces can be mixed and matched, although nobles, especially, delight in wearing crafted armour of one type. The coverage offered by different armour types and styles is summarised in the Armour Pieces table:
 
 ##### Armour Pieces Table
 
@@ -91,7 +89,7 @@ However armour does not need to be bought as a full suit: different pieces can b
 
 ## Clothing
 
-This section is a collection of outfits and special items of clothing that are available from place-to- place. Unlike common goods, many of these items are very self-explanatory. The way someone is dressed can modify Influence rolls in certain situations. Being well dressed may offer a bonus when trying to convince poorer folk, or may bring a penalty when negotiating your way past bandits.
+This section is a collection of outfits and special items of clothing that are available from place-to-place. Unlike common goods, many of these items are very self-explanatory. The way someone is dressed can modify Influence rolls in certain situations. Being well dressed may offer a bonus when trying to convince poorer folk, or may bring a penalty when negotiating your way past bandits.
 
 | Article of Clothing | Description                                                                                                                                                                                                                                                                                                                                                                                                                | Cost   |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ |
@@ -151,11 +149,9 @@ Each Close Combat weapon is characterised by the following qualities:
 
 **Damage Dice:** The damage the weapon deals on a successful attack.
 
-**STR/DEX:** The minimum STR and DEX scores needed to easily wield this weapon. For every point a Characteristic is below these minimums, a –5% penalty is applied to a Adventurer's skill when attacking and parrying with this weapon.
+**STR/DEX:** The minimum STR and DEX scores needed to easily wield this weapon. For every point a Characteristic is below these minimums, a –5% penalty is applied to an Adventurer's skill when attacking and parrying with this weapon.
 
-**Size:** Each weapon possesses a size rating. This is related to its mass, leverage and stability.
-
-The value is used to determine both the weapon's ability to inflict and parry damage. The size categories are Small (S), Medium (M), Large (L), Huge (H) and Enormous (E).
+**Size:** Each weapon possesses a size rating. This is related to its mass, leverage and stability. The value is used to determine both the weapon's ability to inflict and parry damage. The size categories are Small (S), Medium (M), Large (L), Huge (H) and Enormous (E).
 
 **Reach:** The weapon's length, how far it can reach in combat (see Weapon Reach — Closing and Disengaging section in the Combat chapter). The size categories are Touch (T), Short (S), Medium (M), Long (L) and Very Long (VL).
 
@@ -173,9 +169,7 @@ The value is used to determine both the weapon's ability to inflict and parry da
 
 **Battleaxe:** A single-bladed weapon with a sturdy haft, the battleaxe may be used with one or two hands, depending on the wielder's preference. A battleaxe can be used to bash through doors and obstacles rather quickly. It suffers no damage when attacking inanimate wooden objects.
 
-**Buckler:** This small, round shield is held in the hand and used to 'punch block' incoming blows.
-
-Bucklers are often used to attack with the off-hand, when the main weapon is tied up. Its small size however, provides little protection against larger weapons or missile fire.
+**Buckler:** This small, round shield is held in the hand and used to 'punch block' incoming blows. Bucklers are often used to attack with the off-hand, when the main weapon is tied up. Its small size however, provides little protection against larger weapons or missile fire.
 
 **Chain:** This two metre length of chain is one step above using an improvised weapon. It is very difficult to parry, any weapon interposed against a chain is treated as one step smaller for the purpose of blocking damage. However, the wielder also suffers the same penalty when parrying with this weapon. If an opponent is caught by surprise, it can also be used as a garrotte.
 
@@ -191,11 +185,11 @@ Bucklers are often used to attack with the off-hand, when the main weapon is tie
 
 **Great Axe:** Up to two metres in length, dwarfing the battleaxe in size, the great axe may be either single or double-bladed and must be used with both hands. It also suffers no damage when used to break inanimate wooden objects.
 
-**Great Club:** Little more than a massive branch of wood banded in metal, a great club is much less a designed weapon and more a makeshift one. Some cultures might create their own varieties of other materials but overall the great club is the weapon of choice for low-intelligence, low- resource beings of massive strength and size.
+**Great Club:** Little more than a massive branch of wood banded in metal, a great club is much less a designed weapon and more a makeshift one. Some cultures might create their own varieties of other materials but overall the great club is the weapon of choice for low-intelligence, low-resource beings of massive strength and size.
 
-**Great Hammer:** The great hammer, or maul, is an enormous weapon that deals impressive bludgeoning damage. It is a tool as well as a weapon and can sometimes be found with a pick- like spike on the back portion of its head. Great hammers may be used on inanimate objects without being destroyed.
+**Great Hammer:** The great hammer, or maul, is an enormous weapon that deals impressive bludgeoning damage. It is a tool as well as a weapon and can sometimes be found with a pick-like spike on the back portion of its head. Great hammers may be used on inanimate objects without being destroyed.
 
-**Great Sword:** This group nomenclature pertains to a number of massive blades that can be found as much as two metres in length. They are used by those warriors who want the enemy at more than arm's length, or cleaved beneath the sheering power of the weapon's strike. Part of the blade is unsharpened and leather-bound on many great swords, allowing the wielder to grip them for more effective parries.
+**Great Sword:** This group nomenclature pertains to a number of massive blades that can be found as much as two metres in length. They are used by those warriors who want the enemy at more than arm's length, or cleaved beneath the shearing power of the weapon's strike. Part of the blade is unsharpened and leather-bound on many great swords, allowing the wielder to grip them for more effective parries.
 
 **Halberd:** An axe head combined with a thrusting tip and a hook, mounted on a spear shaft, the halberd is a multi-purpose weapon. Halberdiers are versatile opponents that can bring any version of the weapon's attack to bear in an instant.
 
@@ -227,7 +221,7 @@ Bucklers are often used to attack with the off-hand, when the main weapon is tie
 
 **Net:** Used by gladiators, huntsmen and watchmen, the net is more than a mere fishing net to be tossed at a target. A fighter's net is made of thick cord and leather, tipped with numerous hooks and heavy weights. It can be swung like a flail, the weights lashing out to batter an opponent, inflicting the damage listed.
 
-**Poleaxe:** A polearm about the height of a man, it is has a hammer head backed with a metal spike and a spear tip for thrusting. This style of two handed war hammer, is very popular against heavy armour types.
+**Poleaxe:** A polearm about the height of a man, it has a hammer head backed with a metal spike and a spear tip for thrusting. This style of two handed war hammer, is very popular against heavy armour types.
 
 **Poniard:** This duellist's weapon is a long dagger, designed to be thrust into a target.
 
@@ -363,7 +357,7 @@ Just as Close Combat weapons are defined by certain qualities, so are Ranged wea
 | Dagger | 1D4 | Y | 10m | — | –/9 | S | Impale | — | 4/6 | 30 SP |
 | Dart | 1D4 | Y | 20m | — | –/9 | S | Impale | — | 2/1 | 10 SP |
 | Discus | 1D4+1 | Y | 50m | — | –/9 | L | Stun Location | — | 2/3 | 30 SP |
-| Hatchet | 1D6 | Y | 10m | — | 7/11 | S | Bleed | 1 | 03/06/11 | 25 SP |
+| Hatchet | 1D6 | Y | 10m | — | 7/11 | S | Bleed | 1 | 3/6 | 25 SP |
 | Heavy crossbow | 1D10 | N | 150m | 3 | 7/9 | H | Impale, Sunder | 2 | 4/8 | 350 SP |
 | Javelin | 1D8 | Y | 30m | — | 5/9 | H | Impale, Pin Weapon (Shield) | 1 | 3/8 | 20 SP |
 | Light crossbow | 1D8 | N | 100m | 2 | 5/9 | L | Impale | 1 | 4/5 | 150 SP |

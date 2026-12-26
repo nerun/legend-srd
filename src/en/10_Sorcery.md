@@ -22,7 +22,7 @@ A sorcerer works magic through two skills, Sorcery (Grimoire) and Manipulation.
 
 The Sorcery (Grimoire) skill reflects the knowledge of all the spells _learned_ from within a particular grimoire. It is this skill which a sorcerer rolls against to see if they cast a spell correctly. The skill also limits the effect of the spell. A sorcerer can study more than one Grimoire and thus possess many Sorcery (Grimoire) skills. Sorcerers are not in the habit of carrying their grimoires around with them: a grimoire is a powerful document and the physical thing is often closely guarded. Therefore sorcerers are forced to memorise spells from their grimoire(s). The complex equations, symbols, incantations and arcane gestures consume a great deal of mental capacity. Therefore no sorcerer can ever memorise more spells, from one or multiple grimoires, than he has INT, with one spell occupying one point of the INT Characteristic. A sorcerer with INT 16 could thus keep in his mind up to 16 spells from the same or multiple grimoires. Casting a spell does not erase it from his mind; but to change which spells he has memorised a sorcerer must spend 1D6 hours expelling an old spell from memory and memorising a new one from its grimoire.
 
-_For Example, Jedekiah is a sorcerer of one of the illustrious Jade Circle Schools. As a member of the Seventh Circle sect he has Sorcery (Seventh Jade Grimoire) 60% and Sorcery (Book of the Whisperer) 45%. His INT is 14. The Seventh Jade grimoire has over a dozen spells in its pages whilst the Whisperer's Bookhas only six. Jedekiah can therefore memorise any combination of spells from either grimoire as long as the total number of spells does not exceed 14. To successfully cast those spells found in the Seventh Jade Grimoire he needs to roll 60% or less; and 45% or less to cast those from the Whisperer'sBook._
+_For Example, Jedekiah is a sorcerer of one of the illustrious Jade Circle Schools. As a member of the Seventh Circle sect he has Sorcery (Seventh Jade Grimoire) 60% and Sorcery (Book of the Whisperer) 45%. His INT is 14. The Seventh Jade grimoire has over a dozen spells in its pages whilst the Whisperer's Book has only six. Jedekiah can therefore memorise any combination of spells from either grimoire as long as the total number of spells does not exceed 14. To successfully cast those spells found in the Seventh Jade Grimoire he needs to roll 60% or less; and 45% or less to cast those from the Whisperer's Book._
 
 If the same spell is found in one or more grimoires a sorcerer knows, he always casts it at the highest rated Sorcery (Grimoire) percentage.
 
@@ -44,7 +44,7 @@ Manipulation of the following components is possible:
 
 The Sorcery Manipulation Table shows what effect each point of Manipulation has on the different spell components. It takes no Manipulation to cast a Sorcery spell in its basic format (as indicated by the 'None' row).
 
-#### _Sorcery Manipulation Table_
+##### Sorcery Manipulation Table
 
 | Points of Manipulation | Magnitude | Range | Duration (minutes) | Targets | Combine |
 |:-------------:|:--:|:----------:|:--------:|:--:|:---------:|
@@ -61,13 +61,13 @@ The Sorcery Manipulation Table shows what effect each point of Manipulation has 
 | 10            | 11 | 15km x POW | 11 x POW | 11 | 11 Spells |
 | Each point... | +1 Magnitude | +5km x POW | +1 x POW | +1 | +1 Spells |
 
-### _Magnitude_
+### Magnitude
 
 Sorcery spells have a default Magnitude of 1 at no additional Magic Point cost. It costs one Magic Point to augment the Magnitude of a Sorcery spell, regardless of its final intensity.
 
 Manipulating this component allows the sorcerer to increase the Magnitude of a spell. For Sorcery spells Magnitude is only used to see if it will overcome magical defences or resist magical attacks. It does _not_ modify the effect of the spell which is controlled by the Sorcery (Grimoire) skill.
 
-### _Range_
+### Range
 
 Sorcery spells have a default Range of Touch, at no additional Magic Point cost. It costs one Magic Point to augment the Range of a Sorcery spell, regardless of its final distance.
 
@@ -77,19 +77,19 @@ Spells cast at a Range of Touch require the sorcerer to make a successful Unarme
 
 If Range is augmented beyond Touch then the caster automatically strikes his intended target, unless the target is able to dive for cover or flee out of reach _before_ the spell is completed.
 
-### _Duration_
+### Duration
 
 Sorcery spells have a default Duration equal to the POW of the caster in minutes, at no additional Magic Point cost. It costs one Magic Point to augment the Duration of a Sorcery spell, regardless of its final time span.
 
-Manipulating this component allows the sorcerer to increase the Duration of a Sorcery spell. The maximum Duration to which the spell can be increased to is noted in the Sorcery Manipulation table.
+Manipulating this component allows the sorcerer to increase the Duration of a Sorcery spell. The maximum Duration to which the spell can be increased is noted in the Sorcery Manipulation table.
 
-### _Targets_
+### Targets
 
 Sorcery spells have a default Target of one person or item, at no additional Magic Point cost. It costs one Magic Point to augment the Targets of a Sorcery spell, regardless of the final number of recipients.
 
 Manipulating this component allows the sorcerer to increase the number of targets of a Sorcery spell. The maximum number of targets the spell can affect is noted in the Sorcery Manipulation table. If the spell is cast successfully, the _effect_ of the spell is applied multiple times, once for each target included; the spell's potency is never divided between them.
 
-### _Combine_
+### Combine
 
 Manipulating this component allows the sorcerer to combine the effects of multiple Sorcery spells in a single casting, so they will affect the target simultaneously. This is the most powerful aspect of Sorcery, as it allows a skilful sorcerer to use his Magic Points judiciously and achieve multiple effects within a short space of time.
 
@@ -107,27 +107,27 @@ A sorcerer must be able to gesture with his hands, be able to visualise the lay-
 
 Casting a Sorcery spell requires a successful Skill Test of the Sorcery (Grimoire) skill to which that spell belongs.
 
-### _Magic Points_
+### Magic Points
 
 Sorcery spells cost one Magic Point plus as many Magic Points as the number of Manipulation effects applied to it. Jedekiah, for example, casting a Sorcery spell upon himself with no Manipulation uses only a single Magic Point. Applying five Manipulations would cost six Magic Points (one for the basic spell, plus one point per Manipulation). Casting _two_ spells upon himself at the same time with the same Manipulations applied to both spells would cost seven Magic Points, as well as reducing his Sorcery (Grimoire) skill by 10%.
 
-### _Casting Modifiers_
+### Casting Modifiers
 
 Sorcery spellcasting tests apply the same modifiers as Common Magic spellcasting tests.
 
-### _Casting Critical Successes_
+### Casting Critical Successes
 
 If the Sorcery (Grimoire) roll is a critical success, the spell costs no Magic Points to cast, irrespective of the amount of Manipulation applied to it.
 
-### _Casting Failures_
+### Casting Failures
 
 If the casting test fails the spell does not take effect and costs the caster a single Magic Point.
 
-### _Casting Fumbles_
+### Casting Fumbles
 
 If the Sorcery roll is fumbled the spell fails and the sorcerer loses the full Magic Point cost of the spell.
 
-### _Casting Time_
+### Casting Time
 
 All Sorcery spells take as many Combat Actions to cast as the number of Manipulations used to cast them, with a minimum casting time of 1. No other Combat Action may be taken while casting a spell, although the Adventurer may still walk up to his Movement rate while spellcasting.
 
@@ -139,7 +139,7 @@ Physical and magical attacks on a sorcerer as he casts automatically ruin the sp
 
 Like Common Magic, a caster can dismiss any active Sorcery spell(s) he has cast as a single Combat Action, at any point.
 
-### _Acquiring Sorcery_
+### Acquiring Sorcery
 
 Adventurers desiring to learn Sorcery must fulfil certain conditions:
 
@@ -154,7 +154,7 @@ Each spell takes a further week and two Improvement Rolls to learn, after which 
 
 Depending on the setting and culture, admittance to such grimoires may be difficult. Whilst membership of some sorcery cults or schools may allow study of their grimoire free of charge; others might require gifts paid, quests performed or attaining a specific membership rank before granting access.
 
-### _Spell Traits and Descriptions_
+### Spell Traits and Descriptions
 
 Every Sorcery spell is defined by several traits defining the spell and how it is used in the game. A description then follows describing the spell's precise effects. The traits used by Sorcery spells are detailed here.
 
@@ -170,27 +170,29 @@ By default all Sorcery spells are binary in effect rather than progressive: they
 
 Autonomous
 
-There are many Abjure spells; for instance, Abjure Air, Abjure Food, Abjure Water and so on. Each discrete Abjure spell permits a sorcerer to forgo a single specific substance or process necessary for life, such as air, water, food, sleep and so forth. The sorcerer can affect a living target of up to three points of SIZ for every 10% of his Sorcery (Grimoire) skill, utterly removing the need for that particular requirement until the spell ends. Thus an Abjure (Air) spell could allow a sorcerer to move underwater without needing to breath.
+There are many Abjure spells; for instance, Abjure Air, Abjure Food, Abjure Water and so on. Each discrete Abjure spell permits a sorcerer to forgo a single specific substance or process necessary for life, such as air, water, food, sleep and so forth. The sorcerer can affect a living target of up to three points of SIZ for every 10% of his Sorcery (Grimoire) skill, utterly removing the need for that particular requirement until the spell ends. Thus an Abjure (Air) spell could allow a sorcerer to move underwater without needing to breathe.
 
 Many exotic versions of this spell exist, which affect dreams, pain or even aging.
 
 ## Animate (Substance)
 
-Concentration, Resist (Special)*
+Concentration, Resist (Special)\*
 
-This spell animates a specific type of substance as indicated by the particular spell; thus there are many variants of Animate available. The sorcerer animates three points of SIZ or a cubic metre of insubstantial material for every 10% of his Sorcery (Grimoire) skill, causing it to move about and interact clumsily with its surroundings. The substance moves at a rate of one metre by default,   although points of SIZ or ENC may be substituted for extra movement on a three for one basis; and cubic metres on a one for one basis.
+This spell animates a specific type of substance as indicated by the particular spell; thus there are many variants of Animate available. The sorcerer animates three points of SIZ or a cubic metre of insubstantial material for every 10% of his Sorcery (Grimoire) skill, causing it to move about and interact clumsily with its surroundings. The substance moves at a rate of one metre by default, although points of SIZ or ENC may be substituted for extra movement on a three for one basis; and cubic metres on a one for one basis.
 
 Jedekiah knows the Animate (Wind) spell and has increased his Sorcery (Seventh Jade Grimoire) to 73%. He is sailing a small skiff across the sea when he sees a warship bearing down on him. In desperation he tries to escape and invokes the wind to his aid. The Games Master decides that the skiff's sails hold two cubic metres of air, so the remaining six cubic metres Jedekiah can normally control may be used instead to increase the wind's speed. Converting them over and adding to the base one metre speed provided by the spell, allows the skiff to be blown at an additional seven metres per round. More than enough to outdistance the warship.
 
 The sorcerer's chance to have the animated object perform any complex physical skill is equal to his own chance to perform that action halved (before any modifiers). If combined with the appropriate Form/Set spell (through application of the Combine Manipulation), the caster can perform much finer manoeuvring of the target. In this case, the animated object will use the caster's full skill scores for physical activities.
 
-_*The myriad versions of this spell normally only affect inanimate matter, such as clay, steel, dead flesh and so on; or ethereal substances such as air, fire, darkness. If the substance is already under magical control or is a living elemental, then the target gains a Resistance roll of some form, such as an opposed magical skill or Persistence. Darker versions of this spell are rumoured which allow sorcerers to animate living creatures and control them like puppets._ 
+_\*The myriad versions of this spell normally only affect inanimate matter, such as clay, steel, dead flesh and so on; or ethereal substances such as air, fire, darkness. If the substance is already under magical control or is a living elemental, then the target gains a Resistance roll of some form, such as an opposed magical skill or Persistence. Darker versions of this spell are rumoured which allow sorcerers to animate living creatures and control them like puppets._
 
 ## Attract (Harm)
 
 Autonomous, Resist (Persistence)
 
-This spell steers attacks of a singular type _within its range_ , so they strike the recipient instead. It works differently according to the type of harm affected by the spell variant. This can even cause a spell or missile attack to turn back upon its own caster!  **Magic** – Draws offensive spells of up to 1 Magnitude per 10% known in the Sorcery (Grimoire) skill.
+This spell steers attacks of a singular type _within its range_, so they strike the recipient instead. It works differently according to the type of harm affected by the spell variant. This can even cause a spell or missile attack to turn back upon its own caster!
+
+**Magic** – Draws offensive spells of up to 1 Magnitude per 10% known in the Sorcery (Grimoire) skill.
 
 **Missiles** – Attracts all missile attacks which inflict up to a maximum (including magical augments) of 1 Hit Point per 10% known in the Sorcery (Grimoire) skill.
 
@@ -202,7 +204,7 @@ This spell steers attacks of a singular type _within its range_ , so they strike
 
 Autonomous, Resist (Persistence)
 
-Allows a sorcerer to dismiss spiritual or demonic entities of up to 3 POW per 10% of his Sorcery (Grimoire) skill. If the spell overcomes the Persistence of the targeted entity it is sent back to the Plane from whence it originally came. The spell does not work against otherworldly beings which are bound within a material object or fetish. However, if the entity is temporarily freed from its binding to perform a service, then the spell breaks whatever magical hold linking it to its owner/master. Likewise the spell cannot cast forth a spirit or demon possessing a victim, only one that is first tricked into abandoning the host.
+Allows a sorcerer to dismiss spiritual or demonic entities of up to 3 POW per 10% of his Sorcery (Grimoire) skill. If the spell overcomes the Persistence of the targeted entity it is sent back to the Plane from whence it originally came. The spell does not work against otherworldly beings which are bound within a material object or fetish. However, if the entity is temporarily freed from its binding to perform a service, then the spell breaks whatever magical hold links it to its owner/master. Likewise the spell cannot cast forth a spirit or demon possessing a victim, only one that is first tricked into abandoning the host.
 
 ## Castback
 
@@ -216,7 +218,7 @@ Autonomous
 
 This spell can be cast upon anything capable of inflicting physical damage; weapons, traps, unarmed attacks or even other offensive spells. Attacks and weapons, where maximum damage does not exceed two Hit Points per 10% of the caster's Sorcery (Grimoire) skill, will always do the maximum amount of damage without needing to roll.
 
-Thus a sorcerer with Damage Boosting 43% could cast the spell on a War Sword, which normally does 1D8 damage. If successful, the sword would then automatically inflict eight points of damage every hit until the spell ended.
+Thus a sorcerer with Damage Enhancement 43% could cast the spell on a War Sword, which normally does 1D8 damage. If successful, the sword would then automatically inflict eight points of damage every hit until the spell ended.
 
 ## Damage Resistance
 
@@ -334,7 +336,7 @@ Neutralise Magic can be used defensively, as if parrying or evading to neutralis
 
 Autonomous, Resist (Resilience)
 
-This spell paralyses one random Hit Location on the target. The sorcerer can affect locations of up to ome Hit Point per 10% of his Sorcery (Grimoire) skill. The effect of the spell depends on the location struck. A limb stops working; the abdomen causes both legs to collapse and the head or chest results in unconsciousness.
+This spell paralyses one random Hit Location on the target. The sorcerer can affect locations of up to one Hit Point per 10% of his Sorcery (Grimoire) skill. The effect of the spell depends on the location struck. A limb stops working; the abdomen causes both legs to collapse and the head or chest results in unconsciousness.
 
 ## Phantom (Sense)
 
@@ -360,7 +362,7 @@ This illusion creates or hides _any_ single taste for consumables, substances or
 
 ### Sight
 
-Creates a visual illusion of anything the caster can imagine. The vision is completely non- corporeal, so physical interaction passes straight through. If used subtly, it can augment or modify the appearance of an already existing target; granting outlandish clothing or changing colour for example. Creating a complete fabrication out of context with the setting, or physically interacting with it, allows the viewer an opposed roll of their Perception against the caster's Sorcery (Grimoire). Animate creatures produced by this spell, which _appear_ to perform complex physical actions, use the relevant skills of the sorcerer. For example, an illusionary giant ant sent to attack the recipient would use the caster's own Unarmed combat skill to fight.
+Creates a visual illusion of anything the caster can imagine. The vision is completely non-corporeal, so physical interaction passes straight through. If used subtly, it can augment or modify the appearance of an already existing target; granting outlandish clothing or changing colour for example. Creating a complete fabrication out of context with the setting, or physically interacting with it, allows the viewer an opposed roll of their Perception against the caster's Sorcery (Grimoire). Animate creatures produced by this spell, which _appear_ to perform complex physical actions, use the relevant skills of the sorcerer. For example, an illusionary giant ant sent to attack the recipient would use the caster's own Unarmed combat skill to fight.
 
 ### Sound
 
@@ -368,7 +370,7 @@ This spell creates an audible illusion, anything from a whisper to a clap of thu
 
 ### Touch
 
-This spell creates an illusion of tactility, which can be Combined with other illusions to give them a greater sense of reality. It can simulate any type of tactual sensation from feathery to prickly, soft to hard and even hot and cold. Since the spell simply produces an illusionary sensation in the nerves of those who touch the phantasm, it cannot inflict and is itself, immune to damage. However, victims of the spell may still believe they have been wounded and must succeed in opposed rolls of Resilience versus the caster's Sorcery (Grimoire) in order to avoid the (psychosomatic) effects of receiving a Serious or Major Wound, even though they have not suffered any actual harm.
+This spell creates an illusion of tactility, which can be Combined with other illusions to give them a greater sense of reality. It can simulate any type of tactual sensation from feathery to prickly, soft to hard and even hot and cold. Since the spell simply produces an illusionary sensation in the nerves of those who touch the phantasm, it cannot inflict, and is itself immune to, damage. However, victims of the spell may still believe they have been wounded and must succeed in opposed rolls of Resilience versus the caster's Sorcery (Grimoire) in order to avoid the (psychosomatic) effects of receiving a Serious or Major Wound, even though they have not suffered any actual harm.
 
 ## Protective Ward
 
@@ -376,7 +378,7 @@ Autonomous
 
 This spell requires the use of the Combine manipulation. It must be coupled with Damage Resistance, Spell Resistance, Spirit Resistance or any combination of these three spells. When completed, the Protective Ward creates an area of protection of up to one metre radius per 10% of the caster's Sorcery (Grimoire) skill. Casting the spell requires that the ward be inscribed into a solid surface, such as hard packed earth, stone flagstones or even a wooden deck of a ship. Once cast it cannot be moved, although the surface it is inscribed upon can be.
 
-The Protective Ward's perimeter contains the benefits of its combined Resistance spell(s). It only inhibits spells or attacks entering the circle from the outside – attacks or spells originating within the circle are unaffected. Thus a Protective Circle against spirits would block out external spirits   but have no effect on those already inside its perimeter. A Protective Circle against damage or spells would block out incoming attacks/spells but have no effect on those attacks made within the sphere (including attacks targeting those outside the sphere).
+The Protective Ward's perimeter contains the benefits of its combined Resistance spell(s). It only inhibits spells or attacks entering the circle from the outside – attacks or spells originating within the circle are unaffected. Thus a Protective Circle against spirits would block out external spirits but have no effect on those already inside its perimeter. A Protective Circle against damage or spells would block out incoming attacks/spells but have no effect on those attacks made within the sphere (including attacks targeting those outside the sphere).
 
 Diverse versions of this spell are known which rely upon different geometries (circles, triangles and so on) or runes.
 
@@ -396,7 +398,7 @@ Project (Sense) can be detected by those using magical perception and, if desire
 
 Concentration
 
-This spell functions much like the Divine Magic spells of Heal Wound and Regrow Limb, in that it will repair Serious or Major Wounds, even allowing a severed or maimed limb to be reattached or grow anew. The sorcerer may rejuvenate locations with a maximum of one Hit Point per 10% of the caster's Sorcery (Grimoire) skill. This spell cannot raise an Adventurer from death.
+This spell functions much like the Divine Magic spells of Heal Wound and Regenerate Limb, in that it will repair Serious or Major Wounds, even allowing a severed or maimed limb to be reattached or grow anew. The sorcerer may rejuvenate locations with a maximum of one Hit Point per 10% of the caster's Sorcery (Grimoire) skill. This spell cannot raise an Adventurer from death.
 
 Regenerate heals a damaged location back to one Hit Point (and no more), requiring the sorcerer to concentrate for a period of one entire round per HP recovered. Locations which have been severed and cannot be reattached take one minute per HP healed to regenerate.
 
@@ -410,7 +412,7 @@ One of the few methods known of healing Characteristic damage, such as that caus
 
 Concentration
 
-Eminently useful for finding valuables, lost possessions or hidden objects from afar, this spell has a variant for every substance imaginable. Sense (Substance) causes all sources of that substance within range of the spell to resonate to the caster's dominant sense. For example, diamonds may visibly gleam like ice; amber could taste like cinnamon; water tinkle with a crystalline chime and so on. Whilst the spell can be cast over extreme ranges, it has difficulty detecting substances concealed or blanketed behind significant layers of solid material. The spell can penetrate a combined thickness of up to one metre of wood/ earth/rock/water, or one centimetre of metal per 10% of the caster's Sorcery (Grimoire) skill. For example, if a sorcerer is seeking a hidden hoard of gold in a castle, his Sorcery skill's value must be able to penetrate the _combined_ thicknesses of all the walls between him and the treasure.
+Eminently useful for finding valuables, lost possessions or hidden objects from afar, this spell has a variant for every substance imaginable. Sense (Substance) causes all sources of that substance within range of the spell to resonate to the caster's dominant sense. For example, diamonds may visibly gleam like ice; amber could taste like cinnamon; water tinkle with a crystalline chime and so on. Whilst the spell can be cast over extreme ranges, it has difficulty detecting substances concealed or blanketed behind significant layers of solid material. The spell can penetrate a combined thickness of up to one metre of wood/earth/rock/water, or one centimetre of metal per 10% of the caster's Sorcery (Grimoire) skill. For example, if a sorcerer is seeking a hidden hoard of gold in a castle, his Sorcery skill's value must be able to penetrate the _combined_ thicknesses of all the walls between him and the treasure.
 
 Although each Sense spell is specific to particular objects or substances, the categories can be quite broad. For instance: gems, flesh and bones, metals, weapons, cult specific artefacts or even chaos.
 
@@ -418,7 +420,7 @@ Although each Sense spell is specific to particular objects or substances, the c
 
 Autonomous, Resist (Resilience)
 
-Shapechange morphs the shape and form of a target from one species to another. A sorcerer can affect, in total, up to three points of SIZ per 10% of his Sorcery (Grimoire). The SIZ of the original form, added to the _difference_ in SIZ between the original and modified form, must be within this range. The target acquires the average physical (STR, CON, SIZ and DEX) Characteristics of the creature assumed, plus whatever natural attacks and modes of locomotion it possesses. If the caster has a superior skill than the new form, he may substitute his own in preference.
+Shapechange morphs the shape and form of a target from one species to another. A sorcerer can affect, in total, up to three points of SIZ per 10% of his Sorcery (Grimoire). The SIZ of the original form, added to the _difference_ in SIZ between the original and modified form, must be within this range. The target acquires the average physical (STR, CON, SIZ and DEX) Characteristics of the creature assumed, plus whatever natural attacks and modes of locomotion it possesses. If the caster has a superior skill to the new form, he may substitute his own in preference.
 
 For example, a sorcerer of SIZ 10 who wishes to change into a brown bear (average SIZ 25), requires a minimum Sorcery (Grimoire) of 81%. Whereas if the same sorcerer wished to turn into a dog (average SIZ 3), he would only need a Sorcery (Grimoire) skill of 51%.
 
@@ -438,7 +440,7 @@ Autonomous
 
 A magical ward that blocks any incoming spell of up to 1 Magnitude per 10% of the caster's Sorcery (Grimoire) skill.
 
-Spell Resistance remains in place for the entirety of its duration – spells that successfully breach the Spell Resistance do not dispel it. However, it does not discriminate between incoming spells  - a comrade attempting to magically heal the recipient of Spell Resistance must overcome it in order to successfully use a healing spell.
+Spell Resistance remains in place for the entirety of its duration – spells that successfully breach the Spell Resistance do not dispel it. However, it does not discriminate between incoming spells – a comrade attempting to magically heal the recipient of Spell Resistance must overcome it in order to successfully use a healing spell.
 
 ## Spirit Resistance
 
@@ -458,7 +460,7 @@ A Characteristic may be tapped for up to one point per 10% of the sorcerer's Sor
 
 Note that creatures affected by Tap (SIZ) become wasted and skeletal, rather than shrinking as they do with the Diminish spell.
 
-There are reputed to be exotic and very rare versions of the Tap spell that consume other aspects of a victim, such as Tap (Youth), Tap (Emotion), Tap (Memory) and so forth. Without exception, these are regarded with even more loathing and hatred than the more common Tap spell!  
+There are reputed to be exotic and very rare versions of the Tap spell that consume other aspects of a victim, such as Tap (Youth), Tap (Emotion), Tap (Memory) and so forth. Without exception, these are regarded with even more loathing and hatred than the more common Tap spell!
 
 ## Treat Wounds
 

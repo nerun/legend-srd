@@ -10,28 +10,26 @@ The casting of any Common Magic spell requires a successful Common Magic roll. T
 
 Whenever a Common Magic spell is cast there is always a sight and sound that nearby creatures can detect, be it a flash of light, a crack of thunder or a shimmering in the air. The exact effects are up to the Games Master and player to decide for any given spell but will automatically be detected by any creatures within 10 metres times the Magnitude of the spell. Example effects are included with each spell description.
 
-# Common Magic
-
 > #### Alaric's Tale
 > 
-> _Being part of an barbarian clan living in the enchanted Gloamwood, Alaric experiences magic every day. As part of his clan education, and interest in the heavenly wars of the Thunderer, Alaric has learned Bladesharp 2, Thunder's Voice 1, Heal 2 and Vigor 1. He casts all four spells with his Common Magic skill of 34% and the number following the spell's name is the maximum magnitude at which Alaric can cast the spell._
+> _Being part of a barbarian clan living in the enchanted Gloamwood, Alaric experiences magic every day. As part of his clan education, and interest in the heavenly wars of the Thunderer, Alaric has learned Bladesharp 2, Thunder's Voice 1, Heal 2 and Vigour 1. He casts all four spells with his Common Magic skill of 34% and the number following the spell's name is the maximum magnitude at which Alaric can cast the spell._
 > 
 > _It is likely that, given time, Alaric will learn more Common Magic – either new spells, or by developing the Magnitude for existing ones._
 
-## Situational Modifiers for Common Magic
+### Situational Modifiers for Common Magic
 
 Like any skill, Common Magic is subject to circumstances which may inhibit a spell's chance of success. The Common Magic skill modifiers are as follows:
 
 ##### Casting Modifiers Situational Modifiers
 
-| Situation                         | Skill Modifier [^1] |
+| Situation                         | Skill Modifier[^1] |
 |-----------------------------------|---------------------|
 | Spellcaster is gagged or silenced | Automatic Failure   |
 | Spellcaster is restrained         | –30%                |
 | Spellcaster is prone              | –20%                |
 | Spellcaster is on unstable ground | –20%                |
-| Partially obscured target         | –20% [^2]           |
-| Heavily obscured target           | -40% [^2]           |
+| Partially obscured target         | –20%[^2]           |
+| Heavily obscured target           | –40%[^2]           |
 | Totally obscured target           | Automatic Failure   |
 
 [^1]: These modifiers are cumulative – a prone spellcaster casting at a partially obscured target decreases his Common Magic skill by –40%.
@@ -62,9 +60,7 @@ As a single Combat Action, a caster can dismiss any spell he has cast. Ceasing t
 
 In order to learn a spell, an Adventurer must locate a teacher who already knows it and is willing to teach it in exchange for money, services or even undertaking a quest to prove themselves worthy. An Adventurer with connections to a religious cult or sorcerous order will have an easier time finding teachers for more powerful spells. Beginning Adventurers may already have a selection of Common Magic spells at the start of their adventuring career, depending on their Cultural Background.
 
-Every Common Magic spell is graded by its Magnitude, a score that indicates its relative power.
-
-Magnitude 1 spells are the weakest and easiest to learn. Learning a new spell takes one day per point of Magnitude and costs the equivalent number of Improvement Rolls.
+Every Common Magic spell is graded by its Magnitude, a score that indicates its relative power. Magnitude 1 spells are the weakest and easiest to learn. Learning a new spell takes one day per point of Magnitude and costs the equivalent number of Improvement Rolls.
 
 ##### Learning Common Magic Spells
 
@@ -79,7 +75,7 @@ Magnitude 1 spells are the weakest and easiest to learn. Learning a new spell ta
 |  7        | 7 Improvement Rolls | 7 days        |
 | +1        | +1 Improvement Roll | +1 day        |
 
-A spell's Magnitude also defines the intellect required by the individual to absorb, memorise and articulate its fabric. The maximum Magnitude of a Common Magic spell any Adventurer can learn is equal to his INT divided by three (rounding up). Thus Alaric, with INT 16 can learn any Common Magic spell up to a maximum Magnitude of 6. If Alaric wanted to learn the Dragon Breath spell, it would cost him two Improvement Rolls and two days of study.
+A spell's Magnitude also defines the intellect required by the individual to absorb, memorise and articulate its fabric. The maximum Magnitude of a Common Magic spell any Adventurer can learn is equal to his INT divided by three (rounding up). Thus Alaric, with INT 16 can learn any Common Magic spell up to a maximum Magnitude of 6. If Alaric wanted to learn the Dragon's Breath spell, it would cost him two Improvement Rolls and two days of study.
 
 Increasing the Magnitude of a known spell is similar to learning the spell at that Magnitude from scratch. Thus, if Alaric wanted to increase from Bladesharp 2 to Bladesharp 3 he would need to find a teacher who knows Bladesharp 3 and spend three days in study of the spell. However, the number of Improvement Rolls required to learn a higher Magnitude version of a spell, is equal to the difference in their Magnitudes, i.e. learning Bladesharp 4, when you already know Bladesharp 2, only costs a further two Improvement Rolls.
 
@@ -87,37 +83,27 @@ Learning a spell at a higher Magnitude means that the Adventurer can still cast 
 
 ## Spell Traits and Descriptions
 
-Every Common Magic spell is defined by a series of traits that tells you what kind of spell it is and how it is used in the game. A description then follows describing the spell's precise effects.
-
-The traits used by spells are detailed here.
+Every Common Magic spell is defined by a series of traits that tells you what kind of spell it is and how it is used in the game. A description then follows describing the spell's precise effects. The traits used by spells are detailed here.
 
 **Area (X):** The spell affects all targets within a radius specified in metres.
 
-**Concentration:** The spell's effects remain in place as long as the Adventurer concentrates on it.
-
-Concentrating on a spell is functionally identical to casting the spell, requiring the spellcaster to continue to chant and ignore distractions.
+**Concentration:** The spell's effects remain in place as long as the Adventurer concentrates on it. Concentrating on a spell is functionally identical to casting the spell, requiring the spellcaster to continue to chant and ignore distractions.
 
 **Duration (X):** The spell's effects will stay in place for the number of minutes indicated.
 
 **Instant:** The spell's effects take place instantly. The spell itself then disappears.
 
-**Magnitude (X)** : The strength and power of the spell. Also the minimum number of Magic Points required to cast it. If two identical spells are cast on the same target, only the spell with the greater Magnitude takes effect – their Magnitudes do not stack.
+**Magnitude (X):** The strength and power of the spell. Also the minimum number of Magic Points required to cast it. If two identical spells are cast on the same target, only the spell with the greater Magnitude takes effect – their Magnitudes do not stack.
 
-**Progressive:** This indicates that the spell can be learnt and cast at greater levels of Magnitude.
-
-The spell can also be cast at a lower Magnitude if the caster desires.
+**Progressive:** This indicates that the spell can be learnt and cast at greater levels of Magnitude. The spell can also be cast at a lower Magnitude if the caster desires.
 
 **Ranged:** Ranged spells may be cast upon targets up to a maximum distance of the Adventurer's POW x 5 in metres.
 
 **Resist (Evade/Persistence/Resilience):** The spell's effects do not occur automatically. The target may make an Opposed Test of their Evade, Persistence or Resilience (as specified by the spell) against the casting roll, in order to avoid the effect of the spell entirely. Note that Resist (Evade) spells require the target to be able to use a Combat Action in order to Evade.
 
-**Touch:** Touch spells require the Adventurer to actually touch his target for the spell to take effect.
+**Touch:** Touch spells require the Adventurer to actually touch his target for the spell to take effect. The spellcaster must remain in physical contact with the target for the entire casting.
 
-The spellcaster must remain in physical contact with the target for the entire casting.
-
-**Trigger:** The spell temporarily lies dormant until an event stated in the description takes place.
-
-The spell then takes effect and is expended. If the triggering event does not occur within five minutes, the spell fades.
+**Trigger:** The spell temporarily lies dormant until an event stated in the description takes place. The spell then takes effect and is expended. If the triggering event does not occur within five minutes, the spell fades.
 
 ## Common Magic Spells
 
@@ -187,17 +173,13 @@ This spell can be cast on any weapon capable of cutting and/or thrusting. For ev
 
 Duration 5, Magnitude 1, Progressive, Touch
 
-This spell can be cast on any crushing or smashing weapon, such as a warhammer, club or mace.
-
-For every point of Magnitude, it increases the attack chance with the weapon by +5% and deals one point of extra damage. This extra damage is magical and will affect creatures that can only be hurt by magic. The weapon's base damage remains non-magical.
+This spell can be cast on any crushing or smashing weapon, such as a warhammer, club or mace. For every point of Magnitude, it increases the attack chance with the weapon by +5% and deals one point of extra damage. This extra damage is magical and will affect creatures that can only be hurt by magic. The weapon's base damage remains non-magical.
 
 ### Boon of Lasting Night
 
 Area Special, Duration 5, Magnitude 1, Progressive
 
-If successful, the spell turns the area of effect into a sphere of darkness equal to a moonless night.
-
-All non-magical light (including sunlight) passing or present within the boundary is reduced to the equivalent of a candle. This radius of the area is equal to the Magnitude of the spell.
+If successful, the spell turns the area of effect into a sphere of darkness equal to a moonless night. All non-magical light (including sunlight) passing or present within the boundary is reduced to the equivalent of a candle. The radius of the area is equal to the Magnitude of the spell.
 
 ### Cauterise
 
@@ -221,9 +203,7 @@ This spell allows the caster to move through even the most tangled, thorny brush
 
 Duration 5, Magnitude 1, Progressive
 
-For every point of Magnitude of this spell, the caster's DEX score increases by two. This may have an additional effect on his skills and Attributes, such as Combat Actions and Strike Rank.
-
-The caster cannot increase his DEX in this way to more than twice its original value.
+For every point of Magnitude of this spell, the caster's DEX score increases by two. This may have an additional effect on his skills and Attributes, such as Combat Actions and Strike Rank. The caster cannot increase his DEX in this way to more than twice its original value.
 
 ### Countermagic
 
@@ -231,9 +211,7 @@ Instant, Magnitude 1, Progressive, Ranged
 
 Countermagic is used to dismiss another spell within range. The targeted spell is nullified if the Magnitude of the Countermagic equals or exceeds its own. Countermagic can be cast _reactively_ to neutralise offensive spells, by using the _Cast Spell_ Combat Action.
 
-Exploring an ancient tomb, Lilina encounters her dreaded enemy, Rhazil the Vivisectionist.
-
-On his first Combat Action Rhazil casts a Befuddle spell. Lilina immediately declares that she is using the Cast Spell Combat Action to defend herself. She casts Countermagic 2, which fortunately dismisses Rhazil's spell before it can hit her.
+Exploring an ancient tomb, Lilina encounters her dreaded enemy, Rhazil the Vivisectionist. On his first Combat Action Rhazil casts a Befuddle spell. Lilina immediately declares that she is using the Cast Spell Combat Action to defend herself. She casts Countermagic 2, which fortunately dismisses Rhazil's spell before it can hit her.
 
 ### Countermagic Shield
 
@@ -246,38 +224,34 @@ This spell actively disrupts offensive spells aimed at the caster or his equipme
 | Incoming Spell's Magnitude is... | Effect                       |
 |----------------------------------|------------------------------|
 | 1 or more points weaker than Countermagic Shield's Magnitude.   | Incoming spell eliminated and Countermagic Shield remains. |
-| Equal to the Countermagic Shield's Magnitude.                   | Both incoming spell and Countermagic Shield are eliminated.
+| Equal to the Countermagic Shield's Magnitude.                   | Both incoming spell and Countermagic Shield are eliminated. |
 | 1 or more points stronger than Countermagic Shield's Magnitude. | Countermagic Shield eliminated and incoming spell takes effect. |
 
 ### Darkwall
 
 Area Special, Duration 5, Magnitude 2, Ranged
 
-By casting this spell, the Adventurer creates a patch of pitch blackness that fills the target area.
-
-Light sources within this area shed no illumination and normal sight ceases to function. Other senses such as a bat's sonar function normally. The radius of the area is equal to the Magnitude of the spell.
+By casting this spell, the Adventurer creates a patch of pitch blackness that fills the target area. Light sources within this area shed no illumination and normal sight ceases to function. Other senses such as a bat's sonar function normally. The radius of the area is equal to the Magnitude of the spell.
 
 ### Demoralise
 
 Duration 5, Magnitude 2, Ranged, Resist (Persistence)
 
-The target of this spell will become demoralised, losing all hope of victory and losing faith in its own abilities. When _attacking_ , the target's weapon skills are halved (before modifiers) and it may not cast offensive spells. However, the target continues to defend at its full skill. If this spell takes effect before combat begins, the target will try to avoid fighting and will either run or surrender. The effects of this spell are automatically cancelled by the Fanaticism spell and vice versa.
+The target of this spell will become demoralised, losing all hope of victory and losing faith in its own abilities. When _attacking_, the target's weapon skills are halved (before modifiers) and it may not cast offensive spells. However, the target continues to defend at its full skill. If this spell takes effect before combat begins, the target will try to avoid fighting and will either run or surrender. The effects of this spell are automatically cancelled by the Fanaticism spell and vice versa.
 
 ### Detect X
 
 Concentration, Magnitude 1, Ranged, Resist (Special)
 
-Detect is several spells, which allow the caster to locate the targets of the spell within its range.
+Detect is several spells, which allow the caster to locate the targets of the spell within its range. This effect is stopped by dense or thick materials such as metal, or earth and stone at least one metre thick. It is also blocked by Countermagic Shield (or equivalent spells) of a greater Magnitude. The separate Detect spells are listed here.
 
-This effect is stopped by dense or thick materials such as metal, or earth and stone at least one metre thick. It is also blocked by Countermagic Shield (or equivalent spells) of a greater Magnitude. The separate Detect spells are listed here.
+_Detect Enemy_: Gives the location of creatures who intend to harm the caster. Targets attempting to keep their motivations hidden may resist with Persistence.
 
-_Detect Enemy:_ Gives the location of creatures who intend to harm the caster. Targets attempting to keep their motivations hidden may resist with Persistence.
+_Detect Magic_: Gives the location of enchanted items, magical creatures or active spells.
 
-_Detect Magic_ : Gives the location of enchanted items, magical creatures or active spells.
+_Detect Species_: Each unique Detect Species spell will give the location of members of the specified species. Examples of this spell include Detect Duck, Detect Rhino or Detect Trollkin.
 
-_Detect Species_ : Each unique Detect Species spell will give the location of members of the specified species. Examples of this spell include Detect Duck, Detect Rhino or Detect Trollkin.
-
-_Detect Substance_ : Each unique Detect Substance spell will give the location of substances of the specified type. Examples of this spell include Detect Coal, Detect Gold or Detect Wood.
+_Detect Substance_: Each unique Detect Substance spell will give the location of substances of the specified type. Examples of this spell include Detect Coal, Detect Gold or Detect Wood.
 
 The Games Master should provide the rough power of the detected subject ('weak magic' or 'rich gold lode') and require further Common Magic tests for more detailed information.
 
@@ -297,9 +271,7 @@ With this spell, the caster spits a stream of fire at his target. If the fire is
 
 Duration 5, Magnitude 1, Progressive, Ranged
 
-This spell can be cast on any weapon but will not affect unarmed attacks or natural weaponry.
-
-For every point of Magnitude, it reduces the damage dealt by the targeted weapon by two.
+This spell can be cast on any weapon but will not affect unarmed attacks or natural weaponry. For every point of Magnitude, it reduces the damage dealt by the targeted weapon by two.
 
 ### Endurance
 
@@ -317,7 +289,7 @@ This spell grants the caster a +10% bonus per point of Magnitude to the target's
 
 Instant, Magnitude 1, Progressive, Ranged
 
-This spell instantly puts out fires. At Magnitude 1, it can extinguish a Flame, Magnitude 2 a Small Fire, Magnitude 3 a Large Fire and Magnitude 4 will put out an Inferno (see page 83 for sizes of fire).
+This spell instantly puts out fires. At Magnitude 1, it can extinguish a Flame, Magnitude 2 a Small Fire, Magnitude 3 a Large Fire and Magnitude 4 will put out an Inferno (see the Fire/Cold section in the Game System chapter for sizes of fire).
 
 ### Fanaticism
 
@@ -329,27 +301,25 @@ The target of this spell becomes fanatical, believing he can defeat any foe and 
 
 Instant, Magnitude 1, Progressive, Touch, Resist (Persistence)
 
-This spell allows the caster to influence fate, either for the good or ill of the target. The caster can increase or decrease the target's next Skill Test by 10% for each point of the spell's Magnitude.
-
-The caster must choose at the time of the casting whether to increase or decrease the target's chances – allowing him to give his friends an advantage or hobble his enemies. Only the next Skill Test made after (resisting) the spell's casting is affected.
+This spell allows the caster to influence fate, either for the good or ill of the target. The caster can increase or decrease the target's next Skill Test by 10% for each point of the spell's Magnitude. The caster must choose at the time of the casting whether to increase or decrease the target's chances – allowing him to give his friends an advantage or hobble his enemies. Only the next Skill Test made after (resisting) the spell's casting is affected.
 
 ### Firearrow
 
-Instant 1, Magnitude 1, Touch, Trigger
+Instant, Magnitude 1, Touch, Trigger
 
-Casting this spell on a missile weapon (such as an arrow, bolt, rock or dart) will cause it to burst into flame when it is fired or thrown. When it hits a target, the missile will deal an extra 1D points of magical fire atop its normal damage. A missile under the effects of Firearrow cannot benefit from Multimissile or Speedart.
+Casting this spell on a missile weapon (such as an arrow, bolt, rock or dart) will cause it to burst into flame when it is fired or thrown. When it hits a target, the missile will deal an extra 1D6 points of magical fire atop its normal damage. A missile under the effects of Firearrow cannot benefit from Multimissile or Speedart.
 
 ### Fireblade
 
 Duration 5, Magnitude 3, Touch
 
-By touching a cutting or impaling weapon, the caster causes its blade to burst into flame. For the duration of the spell, this weapon will deal an extra 1D6 points of magical fire damage atop of its normal damage. A weapon under the effects of Fireblade cannot benefit from other damage enhancing spells such as Bladesharp or Pierce.
+By touching a cutting or impaling weapon, the caster causes its blade to burst into flame. For the duration of the spell, this weapon will deal an extra 1D6 points of magical fire damage atop its normal damage. A weapon under the effects of Fireblade cannot benefit from other damage enhancing spells such as Bladesharp or Pierce.
 
 ### Frostbite
 
 Instant, Magnitude 2, Ranged, Resist (Resilience)
 
-This attack spell allows the caster to freeze his opponent, dealing 1d3 points of damage (rolled once) to all Hit Locations, ignoring any Armour Points. Magical effects that protect against cold damage can block this effect but mundane items (such as cold weather gear) are ineffective.
+This attack spell allows the caster to freeze his opponent, dealing 1D3 points of damage (rolled once) to all Hit Locations, ignoring any Armour Points. Magical effects that protect against cold damage can block this effect but mundane items (such as cold weather gear) are ineffective.
 
 ### Glamour
 
@@ -367,7 +337,7 @@ The caster gains a bonus to any Commerce, Evaluate or Influence test equal to +5
 
 Instant, Magnitude 4, Resist (Resilience), Touch, Trigger
 
-This fearsome spell allows the caster to deal an awful wound with the merest touch. Casting the Hand of Death, charges his body with the spell. Touching an unsuspecting target, or succeeding at an Unarmed attack against a wary target, releases the spell's effect. If the Resilience test to resist the effect is failed, the Hit Location touched immediately suffers enough damage to cause a Major Wound. If the Resilience test is a success, the target only loses 1d3 Hit Points. Armour does not protect against this damage.
+This fearsome spell allows the caster to deal an awful wound with the merest touch. Casting the Hand of Death charges his body with the spell. Touching an unsuspecting target, or succeeding at an Unarmed attack against a wary target, releases the spell's effect. If the Resilience test to resist the effect is failed, the Hit Location touched immediately suffers enough damage to cause a Major Wound. If the Resilience test is a success, the target only loses 1D3 Hit Points. Armour does not protect against this damage.
 
 ### Heal
 
@@ -381,7 +351,7 @@ This spell cannot re-attach a severed limb, or heal a maimed one. Such wounds re
 
 Instant, Magnitude 1, Ranged, Resist (Resilience)
 
-Ignite sets fire to anything flammable within range, creating a Flame (see page 88). Living creatures _cannot_ be ignited and if the target is worn or held by a living being (such as clothing) then the wearer/wielder may resist.
+Ignite sets fire to anything flammable within range, creating a Flame (see the Fire/Cold section in the Game System chapter). Living creatures _cannot_ be ignited and if the target is worn or held by a living being (such as clothing) then the wearer/wielder may resist.
 
 ### Light
 
@@ -461,9 +431,7 @@ Second Sight also reveals invisible entities, such as spirits or ethereal undead
 
 Instant, Magnitude 3, Ranged, Resist (Evade)
 
-The caster summons a lightning bolt from the heavens regardless of the weather. The target must be outdoors in plain view. Skybolt inflicts 2D6 points of damage to a single chosen location.
-
-Only _magical_ Armour Points offer protection against this damage.
+The caster summons a lightning bolt from the heavens regardless of the weather. The target must be outdoors in plain view. Skybolt inflicts 2D6 points of damage to a single chosen location. Only _magical_ Armour Points offer protection against this damage.
 
 ### Slow
 
@@ -479,7 +447,9 @@ Cast on a missile weapon (such as a knife, arrow, javelin or rock), this spell i
 
 ### Spirit Bane
 
-Area Special, Duration 5, Magnitude 1, Progressive, Resist (Persistence)  This spell creates a zone with a radius of one metre per point of Magnitude, which spirits find exceptionally hard to enter. Any spirit with a POW less than the caster's attempting to enter the protected area must resist the spell in order to do so. Spirits within the zone at the time of its creation must resist it or be compelled to leave as quickly as possible.
+Area Special, Duration 5, Magnitude 1, Progressive, Resist (Persistence)
+
+This spell creates a zone with a radius of one metre per point of Magnitude, which spirits find exceptionally hard to enter. Any spirit with a POW less than the caster's attempting to enter the protected area must resist the spell in order to do so. Spirits within the zone at the time of its creation must resist it or be compelled to leave as quickly as possible.
 
 ### Strength
 
@@ -513,7 +483,6 @@ This spell keeps the caster warm and comfortable in a bitter cold environment. H
 
 ### Water Breath
 
-Duration 5, Magnitude 2,
+Duration 5, Magnitude 2
 
 This spell allows the caster to breathe water for the duration of the effect. Water Breath has no effect on the target's ability to breathe air.
-

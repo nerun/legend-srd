@@ -223,13 +223,19 @@ The standard costs for training are based on the Adventurer's current level in t
 
 ##### Training Costs Table
 
-| Skill Type     | Learning a New Advanced Skill to Base Score | Current Skill up to 50% | Current Skill 51%–70% | Current Skill 71%–100% | Current Skill 101%+ |
-| -------------- | ------------------------------------------- | :---------------------: | :-------------------: | :--------------------: | :-----------------: |
-| Magic Skill    | 500 SP                                      | 500 SP                  | 600 SP                | 800 SP                 | 1,000 SP            |
-| Lore Skill     | 400 SP                                      | 400 SP                  | 500 SP                | 700 SP                 | 900 SP              |
-| Common Skill   | —                                           | 0 SP                    | 50 SP                 | 100 SP                 | 300 SP              |
-| Advanced Skill | 300 SP                                      | 150 SP                  | 200 SP                | 400 SP                 | 700 SP              |
-| Combat Skill   | 150 SP                                      | 150 SP                  | 300 SP                | 600 SP                 | 900 SP              |
+<table>
+  <thead>
+    <tr><th rowspan="2">Skill Type</th><th rowspan="2">Learning a New Advanced Skill to Base Score</th><th colspan="4">Adventurer's Current Skill %</th></tr>
+    <tr><th>Up to 50%</th><th>51%–70%</th><th>71%–100%</th><th>101%+</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Magic Skill</td><td>500 SP</td><td>500 SP</td><td>600 SP</td><td>800 SP</td><td>1,000 SP</td></tr>
+    <tr><td>Lore Skill</td><td>400 SP</td><td>400 SP</td><td>500 SP</td><td>700 SP</td><td>900 SP</td></tr>
+    <tr><td>Common Skill</td><td>—</td><td>0 SP</td><td>50 SP</td><td>100 SP</td><td>300 SP</td></tr>
+    <tr><td>Advanced Skill</td><td>300 SP</td><td>150 SP</td><td>200 SP</td><td>400 SP</td><td>700 SP</td></tr>
+    <tr><td>Combat Skill</td><td>150 SP</td><td>150 SP</td><td>300 SP</td><td>600 SP</td><td>900 SP</td></tr>
+  </tbody>
+</table>
 
 Therefore, an Adventurer wanting to train in his Sorcery (Grimoire) skill, currently at 74%, with a teacher who has Teach 85%, would spend 885 Silver Pieces for a week's training.
 

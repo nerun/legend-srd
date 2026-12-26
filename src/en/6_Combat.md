@@ -265,12 +265,18 @@ Gaining a level of success over an opponent allows the combatant to perform an o
 
 ##### Levels of Success
 
-| Defender's Roll    | Attacker: Critical | Attacker: Success | Attacker: Failure | Attacker: Fumble |
-| ------------------ | :----------------: | :---------------: | :---------------: | :--------------: |
-| Defender: Critical | —                  | Defender gets 1   | Defender gets 2   | Defender gets 3  |
-| Defender: Success  | Attacker gets 1    | —                 | Defender gets 1   | Defender gets 2  |
-| Defender: Failure  | Attacker gets 2    | Attacker gets 1   | —                 | —                |
-| Defender: Fumble   | Attacker gets 3    | Attacker gets 2   | —                 | —                |
+<table>
+  <thead>
+    <tr><th colspan="2" rowspan="2"></th><th colspan="4">Attacker's Roll</th></tr>
+    <tr><th>Critical</th><th>Success</th><th>Failure</th><th>Fumble</th></tr>
+  </thead>
+  <tbody>
+    <tr><th rowspan="4">Defender's Roll</th><th>Critical</th><td>—</td><td>Defender gets 1</td><td>Defender gets 2</td><td>Defender gets 3</td></tr>
+    <tr><th>Success</th><td>Attacker gets 1</td><td>—</td><td>Defender gets 1</td><td>Defender gets 2</td></tr>
+    <tr><th>Failure</th><td>Attacker gets 2</td><td>Attacker gets 1</td><td>—</td><td>—</td></tr>
+    <tr><th>Fumble</th><td>Attacker gets 3</td><td>Attacker gets 2</td><td>—</td><td>—</td></tr>
+  </tbody>
+</table>
 
 _For example, an attacker rolling a critical success against the defender's success gives the attacker a level of success and therefore 1 Combat Manoeuvre._
 
@@ -301,7 +307,7 @@ Some manoeuvres can be stacked. For instance, a successful attacker with two lev
 | Maximise Damage[^2][^3] | Slip Free               |
 | Stun Location           | Stand Fast              |
 | Sunder                  | Take Weapon             |
-| Tangle                  | Trip Opponent[^1]       |
+| Entangle                | Trip Opponent[^1]       |
 | Trip Opponent[^1]       | —                       |
 
 [^1]: Both an Offensive and Defensive Manoeuvre.
@@ -527,35 +533,40 @@ When a ranged weapon is readied, it is either in hand (for throwing weapons) or 
 
 ##### Ranged Attack Situational Modifiers
 
-| Situation                                                        | Skill Modifier             |
-| ---------------------------------------------------------------- | :------------------------: |
-| **_Wind_**[^4]                                                   |                            |
-| Light wind                                                       | –5%                        |
-| Moderate wind                                                    | –10%                       |
-| Strong wind                                                      | –50%                       |
-| Gale force and above                                             | Attack automatically fails |
-| **_Target Movement_**[^4]                                        |                            |
-| Target has moved 10m or more since attacker's last Combat Action | –10%                       |
-| Target has moved 30m or more since attacker's last Combat Action | –20%                       |
-| **_Target Visibility_**[^4]                                      |                            |
-| Target obscured by smoke, mist or is in partial darkness         | –20%                       |
-| Target obscured by thick smoke, fog or is in darkness            | –40%                       |
-| **_Target Size_**[^4]                                            |                            |
-| Per 1 SIZ target is under SIZ 5                                  | –10%                       |
-| Per 10 SIZ target is above SIZ 20                                | +10%                       |
-| **_Target Condition_**[^4]                                       |                            |
-| Target is helpless                                               | +10%                       |
-| Target is completely obscured                                    | Automatic Failure          |
-| Target prone                                                     | –20%                       |
-| **_Attacker Condition_**[^5]                                     |                            |
-| Attacker is prone                                                | –20%                       |
-| Attacker is underwater                                           | –40%                       |
-| Attacker is on unstable ground                                   | –20%                       |
-| Attacker is blinded                                              | Automatic Failure          |
+<table>
+  <thead>
+    <tr><th>Situation</th><th>Skill Modifier</th></tr>
+  </thead>
+  <tbody>
+    <tr><th colspan="2"><em>Wind</em><sup>1</sup></th></tr>
+    <tr><td>Light wind</td><td>–5%</td></tr>
+    <tr><td>Moderate wind</td><td>–10%</td></tr>
+    <tr><td>Strong wind</td><td>–50%</td></tr>
+    <tr><td>Gale force and above</td><td>Attack automatically fails</td></tr>
+    <tr><th colspan="2"><em>Target Movement</em><sup>1</sup></th></tr>
+    <tr><td>Target has moved 10m or more since attacker's last Combat Action</td><td>–10%</td></tr>
+    <tr><td>Target has moved 30m or more since attacker's last Combat Action</td><td>–20%</td></tr>
+    <tr><th colspan="2"><em>Target Visibility</em><sup>1</sup></th></tr>
+    <tr><td>Target obscured by smoke, mist or is in partial darkness</td><td>–20%</td></tr>
+    <tr><td>Target obscured by thick smoke, fog or is in darkness</td><td>–40%</td></tr>
+    <tr><th colspan="2"><em>Target Size</em><sup>1</sup></th></tr>
+    <tr><td>Per 1 SIZ target is under SIZ 5</td><td>–10%</td></tr>
+    <tr><td>Per 10 SIZ target is above SIZ 20</td><td>+10%</td></tr>
+    <tr><th colspan="2"><em>Target Condition</em><sup>1</sup></th></tr>
+    <tr><td>Target is helpless</td><td>+10%</td></tr>
+    <tr><td>Target is completely obscured</td><td>Automatic Failure</td></tr>
+    <tr><td>Target prone</td><td>–20%</td></tr>
+    <tr><th colspan="2"><em>Attacker Condition</em><sup>2</sup></th></tr>
+    <tr><td>Attacker is prone</td><td>–20%</td></tr>
+    <tr><td>Attacker is underwater</td><td>–40%</td></tr>
+    <tr><td>Attacker is on unstable ground</td><td>–20%</td></tr>
+    <tr><td>Attacker is blinded</td><td>Automatic Failure</td></tr>
+  </tbody>
+</table>
 
-[^4]: Modifiers within these sections are not cumulative. However, modifiers from different sections are cumulative. Therefore, shooting at a target within a mist that has moved more than 10m since the Attacker's last Combat Action imparts a –30% penalty.
+<sup>1</sup> Modifiers within these sections are not cumulative. However, modifiers from different sections are cumulative. Therefore, shooting at a target within a mist that has moved more than 10m since the Attacker's last Combat Action imparts a –30% penalty.
 
-[^5]: Attacker condition modifiers are cumulative.
+<sup>2</sup> Attacker condition modifiers are cumulative.
 
 ### Damage Modifier
 

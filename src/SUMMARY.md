@@ -22,6 +22,7 @@
   * [✅ Heroic Abilities](en/12_Heroic_Abilities.md)
   * [✅ Gamemastering Legend](en/13_Gamemastering_Legend.md)
   * [✅ License](en/14_License.md)
+  * [✅ Errata](en/15_Errata.md)
 
 ---
 

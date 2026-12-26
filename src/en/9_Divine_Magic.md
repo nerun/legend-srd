@@ -6,13 +6,13 @@ Whereas Common Magic is available directly to Adventurers, Divine Magic is not. 
 
 Divine Magic has a number of essential Characteristics separating it from other types of magic:
 
-Spells offered reflect the god. –Unlike other forms of magic, where the Adventurer may seek out any spells he wishes, Divine Magic is inextricably linked to the god it springs from. No matter how great her faith, a priestess of the Moon Queen will never be able to hurl a blast of fire, as her divine patron has no authority over fire.
+Spells offered reflect the god. Unlike other forms of magic, where the Adventurer may seek out any spells he wishes, Divine Magic is inextricably linked to the god it springs from. No matter how great her faith, a priestess of the Moon Queen will never be able to hurl a blast of fire, as her divine patron has no authority over fire.
 
 Divine spells are significantly more powerful than Common Magic spells in that no Magic Points are needed to cast them; instead they are channelled directly from the god. However, the amount and strength of Divine Magic any Adventurer can use is dependent on how deep a relationship that Adventurer has cultivated with his god, through the dedication of POW and increasing the pact with the deity.
 
 Divine Magic relies on two skills: the Pact skill, which reflects the strength and depth of the divine relationship and is used to both gain and regain spells; and Lore (Specific Theology) to cast the spell.
 
-## Pact (CHA+Dedicated POW)
+### Pact (CHA+Dedicated POW)
 
 Essentially a Pact is a commitment to serve a god through devoting one's soul through worship. The making of a Pact is represented by _dedicating_ one or more points of POW to the god. The Adventurer still possesses the POW for calculating skills but it is the god that harvests the Magic Points from the dedicated POW.
 
@@ -34,7 +34,7 @@ Adventurers may join more than one cult, thereby establishing more than one Pact
 
 | Circumstance                                                | Pact Improvement |
 |----------------------------------------------------------------|---------------|
-| Undertaking and completing a great quest for your god or cult. | 1D10+         |
+| Undertaking and completing a great quest for your god or cult. | 1D10+1        |
 | Undertaking an unsuccessful great quest.                       | 1D6           |
 | Undertaking a successful lesser quest for your god or cult.    | 1D4+1         |
 | Undertaking an unsuccessful lesser quest for your god or cult. | 1D2           |
@@ -55,13 +55,13 @@ By contrast, every great quest is unique and extremely perilous. Great quests do
 
 #### Limits to Dedicated POW
 
-The amount of POW that can be dedicated to any particular Pact is dependent on the rank and the cult itself. Some cults will have a minimum dedication but all cults have a maximum dedication, based on the rank. The Cults section of this chapter provides more detail on the different ranks.
+The amount of POW that can be dedicated to any particular Pact is dependent on the rank and the cult itself. Some cults will have a minimum dedication but all cults have a maximum dedication, based on the rank. The Guilds, Factions and Cults chapter provides more detail on the different ranks.
 
-Lay Member (Level 0) — No Dedicated POW
-Initiate (Level 1) — ¼ of POW
-Acolyte (Level 2) — ½ of POW
-Priest (Level 3) — ¾ of POW
-High Priest (Level 4) — All POW
+  - Lay Member (Level 0) — No Dedicated POW
+  - Initiate (Level 1) — ¼ of POW
+  - Acolyte (Level 2) — ½ of POW
+  - Priest (Level 3) — ¾ of POW
+  - High Priest (Level 4) — All POW
 
 ### Lore (Specific Theology) (INT x2)
 
@@ -79,7 +79,7 @@ Divine Magic spells are prayed for by the worshipper before they can be called u
 >
 > _In becoming an Initiate Alaric has dedicated 4 POW to the Pact, giving him a Pact (The Thunderer) 14%. His POW, for the purposes of available Magic Points, is lowered from 14 to 10 but it also means that Alaric has four points that can be dedicated towards the Thunder God's Divine Magic._
 >
-> _Alaric also has Lore (The Thunderer) 52%. The skill means that any Divine Magic spells Alaric gains as an initiate of the cult are cast at 52%. It also means that Alaric knows the lore of the associated cult, the Runefather, at 26% because the Thunderer and the Runefather are father and son in the same pantheon. However Alaric cannot cast any Runefather Divine spells unless they are taught to him as part of allied cult rituals. If he gains any allied cult spells then they will operate at 52%, his Lore (The Thunderer percentage._
+> _Alaric also has Lore (The Thunderer) 52%. The skill means that any Divine Magic spells Alaric gains as an initiate of the cult are cast at 52%. It also means that Alaric knows the lore of the associated cult, the Runefather, at 26% because the Thunderer and the Runefather are father and son in the same pantheon. However Alaric cannot cast any Runefather Divine spells unless they are taught to him as part of allied cult rituals. If he gains any allied cult spells then they will operate at 52%, his Lore (The Thunderer) percentage._
 >
 > _So at this point in his life Alaric's understanding of the Thunderer is reasonably strong as he has spent most of his life exposed to its rituals and practices. However his direct relationship with the Thunderer, represented by his Pact, is still very weak. Alaric has only just embarked on the road of devotion to his god and will need to strengthen and deepen his Pact over time._
 
@@ -91,11 +91,11 @@ To cast the spell the Adventurer must successfully roll against his Lore (Specif
 
 **Critical Success:** The spell is cast and may be cast again. It is not placed beyond use.
 
-**Success:** The spell is cast successfully and is then placed beyond use until the Adventurer can regain it as per his rank in the cult (see the Regaining Divine Spells).
+**Success:** The spell is cast successfully and is then placed beyond use until the Adventurer can regain it as per his rank in the cult (see the Regaining Divine Spells section).
 
 **Failure:** The spell does not work but the Adventurer can attempt to cast it again later.
 
-**Fumble:** The spell does not work and is also placed beyond use until the Adventurer can regain it as per his rank in the cult (see the Regaining Divine Spells).
+**Fumble:** The spell does not work and is also placed beyond use until the Adventurer can regain it as per his rank in the cult (see the Regaining Divine Spells section).
 
 When a spell is placed beyond use it is not forgotten; it is merely the case that the Adventurer cannot channel his god's power via that spell again, until he has successfully regained the god's ongoing trust in their relationship.
 
@@ -107,7 +107,7 @@ Depending on their rank within the cult, a spell can be regained upon a successf
 >
 > _As a Thunderer initiate, Alaric learns Lightning Strike, Blessing (Spear and Shield), Shield and Channel Strength. This takes all of his 4 points of Dedicated POW to store. The spells are cast at Alaric's Lore (the Thunderer) of 52%. His Pact (the Thunderer) of 14% governs the Magnitude of all the Divine Spells he can cast: at a tenth of his Pact, rounded up, each of his four Divine Spells can be cast at Magnitude 2 (14/10 = 1.4, rounded to 2)._
 > 
-> _During an adventure Alaric successfully casts Shield. As the spell was a standard success he cannot use it again until he has returned to a shrine of the Thunderer and succeeded in a Pact roll of 16% or less._
+> _During an adventure Alaric successfully casts Shield. As the spell was a standard success he cannot use it again until he has returned to a shrine of the Thunderer and succeeded in a Pact roll of 14% or less._
 >
 > _Later in the same adventure Alaric critically succeeds in casting Channel Strength. This means he can use Channel Strength again without having to attempt a Pact roll to re-establish his relationship with the Thunderer. He is forced to cast Channel Strength once more but this time fumbles in the attempt; not only does the spell fail to work but this level of failure places the spell beyond Alaric's use until he can return to a shrine and attempt a Pact roll to recover it._
 
@@ -117,7 +117,7 @@ Depending on their rank within the cult, a spell can be regained upon a successf
 
 **Acolytes** — May test to regain a Divine spell the day after it was used; however, if the test fails they must return to a shrine or temple and recover the spell there.
 
-- Priests — Lords — May test to regain a Divine spell an hour after it was used; however, if the test fails they must return to a shrine or temple and recover the spell there.
+**Priests/Lords** — May test to regain a Divine spell an hour after it was used; however, if the test fails they must return to a shrine or temple and recover the spell there.
 
 **High Priests** — May test to regain Divine spells an hour after they have been used; failing the roll simply incurs a delay of another hour before they can try again, whereas a fumble means the spell must be recovered at a temple.
 
@@ -192,7 +192,7 @@ The caster of this spell has the ability to re-direct ranged attacks away from t
 
 Duration 15, Rank Initiate, Touch
 
-The caster requests that his god boosts the magical abilities of the recipient. While the spell is in effect all castings of Common Magic with the Progressive trait have their Magnitude boosted by the Magnitude of this spell. No Common Magic spell can have its Magnitude boosted beyond  10. This increase in Magnitude does not cost the recipient any more Magic Points than normal.
+The caster requests that his god boosts the magical abilities of the recipient. While the spell is in effect all castings of Common Magic with the Progressive trait have their Magnitude boosted by the Magnitude of this spell. No Common Magic spell can have its Magnitude boosted beyond 10. This increase in Magnitude does not cost the recipient any more Magic Points than normal.
 
 _For example, Thrace casts a Magnitude 3 Bladesharp, spending the required 3 Magic Points and makes the Common Magic Skill Test. Since he is currently under the effects of a Magnitude 5 Amplify cast by Lilina a few minutes before, the Bladesharp counts as having been cast with Magnitude 8 for all purposes._ 
 
@@ -240,13 +240,13 @@ This spell grants a bonus to a cult skill. The target receives a bonus of +5% pe
 
 Duration Special, Rank Initiate, Touch
 
-Breath Water allows an air-breathing creature to breathe water (the subject will still be able to breathe air as well), for up to one hour per point of Magnitude. This spell cannot be recovered or released, until the spell ends.
+Breathe Water allows an air-breathing creature to breathe water (the subject will still be able to breathe air as well), for up to one hour per point of Magnitude. This spell cannot be recovered or released, until the spell ends.
 
 ### Call Winds
 
 Area Special, Duration 15, Rank Acolyte
 
-Allows the caster to summon or bend the winds to his will, in an area whose diameter is equal to the Magnitude of the spell in kilometres. The maximum strength of winds the caster can control or invoke depends on their Cult Rank. Acolytes can summon up to Moderate Winds, Priests up to Gales and High Priests up to Hurricanes (see Wind Strength page 232). If the caster can control the wind he may reduce it to Calm or change its direction if desired. This spell cannot alter magically-created weather effects of greater Magnitude.
+Allows the caster to summon or bend the winds to his will, in an area whose diameter is equal to the Magnitude of the spell in kilometres. The maximum strength of winds the caster can control or invoke depends on their Cult Rank. Acolytes can summon up to Moderate Winds, Priests up to Gales and High Priests up to Hurricanes (see the Wind Strength table in the Gamemastering Legend chapter). If the caster can control the wind he may reduce it to Calm or change its direction if desired. This spell cannot alter magically-created weather effects of greater Magnitude.
 
 ### Channel Strength
 
@@ -282,7 +282,7 @@ Instant, Rank Acolyte, Touch
 
 This spell lifts the effects of any mundane disease or poison afflicting the target; or magical ones whose potency is less than the Pact % of the caster.
 
-If the disease is the result of a Disease Spirit and therefore magical in nature, the spell exorcises the Spirit as long its POW is within three times the spell's Magnitude. _For example, a Magnitude 5 Cure Disease/Poison will exorcise any Disease Spirit of POW 15 or less_.
+If the disease is the result of a Disease Spirit and therefore magical in nature, the spell exorcises the Spirit as long as its POW is within three times the spell's Magnitude. _For example, a Magnitude 5 Cure Disease/Poison will exorcise any Disease Spirit of POW 15 or less_.
 
 ### Disarm
 
@@ -320,7 +320,7 @@ This spell turns day into night for a short period of time. Animals flee in conf
 
 Duration 15, Rank Initiate, Touch
 
-This spell summons forth an elemental associated with the god's portfolio. For example cults associated with an Earth god would summon Gnomes. The caster summons an elemental of one cubic metre per point of Magnitude in 1D3 Combat Rounds and remains in the area for the entire spell duration. For obvious reasons, the caster must have access to the same volume of the element's material to cast this spell successfully. If less volume is available, then the caster can animate the material with a smaller elemental if desired. The elemental follows the directions of the caster for the duration of the spell but disperses once the spell expires.
+This spell summons forth an elemental associated with the god's portfolio. For example cults associated with an Earth god would summon Gnomes. The caster summons an elemental of one cubic metre per point of Magnitude in 1D3 Combat Rounds and it remains in the area for the entire spell duration. For obvious reasons, the caster must have access to the same volume of the element's material to cast this spell successfully. If less volume is available, then the caster can animate the material with a smaller elemental if desired. The elemental follows the directions of the caster for the duration of the spell but disperses once the spell expires.
 
 ### Evergreen
 
@@ -376,7 +376,7 @@ This Spell enchants a single weapon with a speck of bright light that dances alo
 
 Instant, Rank Acolyte, Touch
 
-This powerful spell instantly heals a number of Hit Locations equal to its Magnitude. Each Hit Location thus healed is restored to its maximum Hit Points. The caster may choose which Hit Locations are healed. Heal Body will even heal maimed, or reattach severed, locations if cast within an hour of receiving the Major Wound. Beyond this period the Regrow Limb spell is required.
+This powerful spell instantly heals a number of Hit Locations equal to its Magnitude. Each Hit Location thus healed is restored to its maximum Hit Points. The caster may choose which Hit Locations are healed. Heal Body will even heal maimed, or reattach severed, locations if cast within an hour of receiving the Major Wound. Beyond this period the Regenerate Limb spell is required.
 
 ### Heal Mind
 
@@ -404,7 +404,7 @@ If the spell is cast directly upon an unwilling living target, it may resist wit
 
 Duration 15, Ranged, Rank Initiate, Resist (Persistence)
 
-This spell infects the caster's foes with laughter, making common activity difficult and exhausting. The caster picks a number of targets equal to the Magnitude of the spell, who all must resist the spell individually. Those who fail are subject to gut-wrenching laughter for the duration of the spell, suffering a — 20% penalty to all DEX-related Skill Tests and a level of Fatigue when the spell expires.
+This spell infects the caster's foes with laughter, making common activity difficult and exhausting. The caster picks a number of targets equal to the Magnitude of the spell, who all must resist the spell individually. Those who fail are subject to gut-wrenching laughter for the duration of the spell, suffering a –20% penalty to all DEX-related Skill Tests and a level of Fatigue when the spell expires.
 
 ### Lightning Strike
 
@@ -440,7 +440,7 @@ This spell allows the transmission of conscious thoughts, spell knowledge and Ma
 
 Mindlink must be cast upon all participants at the same time and it is limited to consenting participants. Those participating in a Mindlink may use the spells and Magic Points of others they are linked to without consent but only if they have the appropriate skill to cast it, i.e. to use one of Alaric's Divine spells, Lilina must possess the Lore (the Thunderer) skill. Divine spells used in this way must be recovered normally by the original owner.
 
-Participants in a Mindlink have a special vulnerability to INT, POW, CHA and morale-effecting spells. Such a spell cast against any member of a Mindlink will affect all those connected, though all participants are entitled to resist individually.
+Participants in a Mindlink have a special vulnerability to INT, POW, CHA and morale-affecting spells. Such a spell cast against any member of a Mindlink will affect all those connected, though all participants are entitled to resist individually.
 
 Although participants in a Mindlink share Magic Points and conscious thought, they remain their own entity. Mindlink does not include hidden thoughts, memories, unconscious urges, skills or permanent spell knowledge. Any participant may sever their connection to the Mindlink as a Combat Action, or by leaving the spell's range.
 

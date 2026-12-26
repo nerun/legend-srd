@@ -8,7 +8,7 @@ As with any amount of guidance, the material found in this chapter is here to su
 
 One of the hallmarks of _Legend_ is the way in which certain themes are handled, both as part of the rules and during game play. The mechanics of the system engender a certain style of play that emphasises Adventurer development, skill-use and an approach to the wider community above simply killing monsters, avoiding traps and accumulating treasure. Not that these things are unimportant or wrong; more that _Legend_ places a different emphasis on adventuring. This section examines themes Games Masters may wish to keep in mind when developing scenarios for play and then running them with players.
 
-## Community
+### Community
 
 Community and relationships are integral to _Legend_. Adventurers do not exist in isolation; they have pasts, families, social and cultural groups they belong to or have belonged to and the rules encourage ongoing community interaction through the joining of cults.
 
@@ -48,7 +48,7 @@ Whatever the basis, _Legend_ is not a game that is littered with magical items t
 
 ### Factions
 
-Guilds, factions and cults are an important part of Legend. Aside from the obvious advantages of access to magic, training and information, factions offer several benefits for Games Masters:
+Guilds, factions and cults are an important part of _Legend_. Aside from the obvious advantages of access to magic, training and information, factions offer several benefits for Games Masters:
 
 Faction membership offers a ready excuse for adventuring. Factions frequently need to defend themselves against enemy or rival groups and frequently engage in quests of many kinds to advance their knowledge, power and status. Even low-level faction members can be engaged on important faction business.
 
@@ -56,17 +56,15 @@ Factions provide an additional layer of community for Adventurers. Usually this 
 
 Through factions, the gods and other foci of cult veneration become real and visceral things, driving and shaping behaviour and destinies. Factions lend purpose and drive to Adventurers and adventures. Simply joining a faction and being initiated into its ways can form the focus of several sessions of storytelling.
 
-Of course factions need not play such a large part in a _Legend_ game but their unique place in the central heart of _Legend_ makes them a natural – and very important – mechanism for developing adventures that can break away from the usual tropes of fantasy fiction and roleplaying games.
-
-Factions have their own agendas and beliefs which, when explored, lend a satisfying depth to both character and social development.
+Of course factions need not play such a large part in a _Legend_ game but their unique place in the central heart of _Legend_ makes them a natural – and very important – mechanism for developing adventures that can break away from the usual tropes of fantasy fiction and roleplaying games. Factions have their own agendas and beliefs which, when explored, lend a satisfying depth to both character and social development.
 
 Future _Legend_ supplements will develop the factions available – both for specific settings and generically – allowing Games Masters to take full advantage of the diversity of factions.
 
 ## A Good Story, Well Told
 
-_Legend_ is concerned very much with both storytelling and Adventurer development. The game mechanics for _Legend_ , whilst being comprehensive and sophisticated, are intuitive enough to fade into the background of the game, intruding only when necessary to resolve a particular outcome. Indeed, _Legend's_ mechanics should be part of the background as much as possible. Everything, mechanically, that is needed for _Legend_ , is contained on the Adventurer sheet: skill values, Hit Points, weapon statistics and so forth. Whilst the Games Master will inevitably need to refer to the rules during play, most questions can be resolved by consulting the Adventurer sheet and rolling 1D100 or 1D20.
+_Legend_ is concerned very much with both storytelling and Adventurer development. The game mechanics for _Legend_, whilst being comprehensive and sophisticated, are intuitive enough to fade into the background of the game, intruding only when necessary to resolve a particular outcome. Indeed, _Legend's_ mechanics should be part of the background as much as possible. Everything, mechanically, that is needed for _Legend_, is contained on the Adventurer sheet: skill values, Hit Points, weapon statistics and so forth. Whilst the Games Master will inevitably need to refer to the rules during play, most questions can be resolved by consulting the Adventurer sheet and rolling 1D100 or 1D20.
 
-What this means is that the game session can focus on developing a Good Story, Well Told. The game mechanics do not drive the story: the Adventurers do – and the bulk of the rules found in _Legend_ are geared towards investment in the Adventurer: Characteristics, Attributes, Skills, Combat Styles, Magic and Cult details, each element is designed to invest in the Adventurer  - not the player, Games Master or even the concepts of the game – and enable Adventurers to shine through as individuals, supported by elements that develop them as part of a group or team (community, once again). How well Adventurers develop along with the investments the game   system makes depends very much on the players but in _Legend_ the rules are designed to work _with_ and _for_ the Adventurers, aiding imagination, providing opportunity and diversity, rather than reducing either to a series of available or not available, on/off abilities and options.
+What this means is that the game session can focus on developing a Good Story, Well Told. The game mechanics do not drive the story: the Adventurers do – and the bulk of the rules found in _Legend_ are geared towards investment in the Adventurer: Characteristics, Attributes, Skills, Combat Styles, Magic and Cult details, each element is designed to invest in the Adventurer – not the player, Games Master or even the concepts of the game – and enable Adventurers to shine through as individuals, supported by elements that develop them as part of a group or team (community, once again). How well Adventurers develop along with the investments the game   system makes depends very much on the players but in _Legend_ the rules are designed to work _with_ and _for_ the Adventurers, aiding imagination, providing opportunity and diversity, rather than reducing either to a series of available or not available, on/off abilities and options.
 
 For the Games Master this theme of storytelling and Adventurer focus means that it is worthwhile spending time with the players and taking an interest in how their Adventurers are created. Some tips to consider are:
 
@@ -78,15 +76,13 @@ For the Games Master this theme of storytelling and Adventurer focus means that 
 
 A scenario is a story, played through in one or several sessions of play. A campaign is a linked set of stories that may or may not have a definite conclusion. One way to differentiate between the two is to consider scenarios as short stories or chapters of a novel and a campaign as an anthology of short stories or as the novel itself (or trilogy of novels, if the campaign is of a grand scale). Campaigns may take months or years to complete – and some are ongoing sagas, reflecting the lives of the Adventurers.
 
-The Games Master is responsible for presenting the scenario and campaign to the players.
-
-Scenarios tend to fall into one of the following categories:
+The Games Master is responsible for presenting the scenario and campaign to the players. Scenarios tend to fall into one of the following categories:
 
 **Published** – A pre-written _Legend_ scenario offered for sale or download, either as a one-off adventure or a complete campaign. Published scenarios take a great deal of the preparatory work out of the Games Master's workload allowing play to begin swiftly. However, Games Masters still need to be familiar with the scenario's content, structure, themes and goals and it may be that the Games Master needs to adapt certain elements to fit with his existing campaign, play-style and so forth. If using a published scenario be prepared to adapt and change elements – perhaps substantial ones!
 
 **Home-Written** – Here, the Games Master writes the scenario, developing the plot, the Adventurers and creatures involved, events, encounters and so forth. Writing scenarios can be time-consuming but allows for the best fit of themes, play-style and plotting to fit with a campaign. The restrictions come in two forms: the amount of detail and time needed to be invested in the scenario and the likelihood that the players will want to make choices that fall outside of what the Games Master has planned. Even the most meticulously planned scenario can be sidelined by players who choose option C when the Games Master had only planned for options A and B. However, such diversions can often be the most entertaining (or frustrating) as the Games Master, forced to improvise, develops new and interesting plots that may complement or even replace those of the planned scenario. It is therefore quite often better to keep the details of a home-written scenario as loose and flexible as possible, making it easier to deal with the unexpected actions and decisions of the players.
 
-**Scenario Seeds** – A kernel of an idea, often perhaps no longer than a paragraph or a sentence, is used as the basis of the adventure with the Games Master improvising the action and using stock, pre-generated or typical creature statistics, to support encounters. Handling a scenario seed is always a challenge since it requires the Games Master to think on his feet; however, the investment both players and Games Master make in the overall story may well turn out to be far more rewarding than if using a home-written or published scenario. This is improvisational story-telling at its best  - although the Games Master's level of experience is often the key to its success.
+**Scenario Seeds** – A kernel of an idea, often perhaps no longer than a paragraph or a sentence, is used as the basis of the adventure with the Games Master improvising the action and using stock, pre-generated or typical creature statistics, to support encounters. Handling a scenario seed is always a challenge since it requires the Games Master to think on his feet; however, the investment both players and Games Master make in the overall story may well turn out to be far more rewarding than if using a home-written or published scenario. This is improvisational story-telling at its best – although the Games Master's level of experience is often the key to its success.
 
 However, irrespective of the nature of the scenario, there are some guidelines that benefit every Games Master and these follow.
 
@@ -98,7 +94,7 @@ Whatever the campaign's nature, it needs a style. The style is very much depende
 
 Published settings do a great deal of the background work for the Games Master but may not be to everyone's taste or style of play. Self-penned settings, whether historical or fantasy based, always require a great deal of work and research by the Games Master. Things to consider:
 
-- Historical or pure fantasy? If historical, then there is a wealth of material to draw upon, from encyclopaedias and text books through to historical settings from other game systems. The key thing will be to fit the Legend rules to the requirements of the setting, or be prepared to alter the historical context to accommodate the rules (magic is the prime consideration here: will your historical setting use magic and, if so, how is it rationalised and explained? How will it affect the nature of the world?
+- Historical or pure fantasy? If historical, then there is a wealth of material to draw upon, from encyclopaedias and text books through to historical settings from other game systems. The key thing will be to fit the _Legend_ rules to the requirements of the setting, or be prepared to alter the historical context to accommodate the rules (magic is the prime consideration here: will your historical setting use magic and, if so, how is it rationalised and explained? How will it affect the nature of the world?)
 - If you are creating your own fantasy world, then you have carte-blanche to create what you want but remember that most successful and convincing fantasy worlds function to a certain set of rules that help make them work and feel real. It is also tempting – and can be a great deal of fun – to mix lots of different fantasy elements into a single setting (magic, Industrial Revolution machinery, giant robots and so on). If you do this, consider how each element impacts on its fellows. Also try to resist throwing too much into the mix at the beginning: this can prove overwhelming for the players who may not grasp the nature and concepts of the setting as easily as the creator.
 
 Whatever the basis for the setting, be prepared to invest some time in its themes, coherence and the kinds of stories it will generate. Taking the time to prepare will help the campaign develop into something memorable rather than something that fizzles out after a few sessions of play.
@@ -107,16 +103,16 @@ Whatever the basis for the setting, be prepared to invest some time in its theme
 
 As Games Master it is your task to present the scenario to the players. How you handle this is a matter of personal style; some Games Masters like to have prepared notes concerning all the important things the Adventurers can see, hear and feel, whilst others prefer to focus on details concerning the story at hand. In time you will develop a style that is uniquely yours but, to assist in developing that style, some pointers for scenario presentation are as follows.
 
-**Preparation** : Some preparation is always necessary, although the degree of prep depends on the Games Master's confidence, the nature of the scenario and the campaign and, more often than not, time. If using a published scenario you should have read it at least once and made notes on changes you need to make, based on what you know of the players and Adventurers, including, where necessary, amendments to encounter statistics to make the scenario rewarding but neither   too easy or too hard. If using your own material then notes on the general flow of the story, encounters and so on will be necessary but need not be extensive. Bullet-points or one-line notes concerning the importance of a Non-Player Character, an event, encounter and so forth may be enough. It is common for the flow of play to determine which details need lengthy description and what can be summarised in a simple sentence: very often, the areas where lots of description has been lavished are those that least require it – usually because the action leading up to that point has helped create a strong enough mental image in the players' minds.
+**Preparation:** Some preparation is always necessary, although the degree of prep depends on the Games Master's confidence, the nature of the scenario and the campaign and, more often than not, time. If using a published scenario you should have read it at least once and made notes on changes you need to make, based on what you know of the players and Adventurers, including, where necessary, amendments to encounter statistics to make the scenario rewarding but neither too easy nor too hard. If using your own material then notes on the general flow of the story, encounters and so on will be necessary but need not be extensive. Bullet-points or one-line notes concerning the importance of a Non-Player Character, an event, encounter and so forth may be enough. It is common for the flow of play to determine which details need lengthy description and what can be summarised in a simple sentence: very often, the areas where lots of description has been lavished are those that least require it – usually because the action leading up to that point has helped create a strong enough mental image in the players' minds.
 
-**Statistics** : It is not necessary to create, from scratch, monsters, creatures and Non-Player Characters. Use samples from published adventures if you do not have time to create your own but even then, it is not always necessary to roll the Characteristics for every single trollkin in a group of 20 – use the average value given in a creature's description, instead. Even then, you may only need a handful of statistics: Magic Points, Combat Actions, Movement, Combat Skills, Persistence and Resilience and a couple of major skills, such as Athletics and Evade. If you use General Hit Points for underlings and minor Adventurers, as outlined in the Combat chapter, then you may not even need to use the Hit Locations, either. The watchword is expedience: where statistics are concerned, note down only what you are certain to use. If other values are needed for some reason, then there is nothing wrong with a little improvisation as long as percentages you use reflect that nature of the creature and fit the general risk of the scenario. All creatures are different – just like Adventurers! 
+**Statistics:** It is not necessary to create, from scratch, monsters, creatures and Non-Player Characters. Use samples from published adventures if you do not have time to create your own but even then, it is not always necessary to roll the Characteristics for every single trollkin in a group of 20 – use the average value given in a creature's description, instead. Even then, you may only need a handful of statistics: Magic Points, Combat Actions, Movement, Combat Skills, Persistence and Resilience and a couple of major skills, such as Athletics and Evade. If you use General Hit Points for underlings and minor Adventurers, as outlined in the Combat chapter, then you may not even need to use the Hit Locations, either. The watchword is expedience: where statistics are concerned, note down only what you are certain to use. If other values are needed for some reason, then there is nothing wrong with a little improvisation as long as the percentages you use reflect the nature of the creature and fit the general risk of the scenario. All creatures are different – just like Adventurers!
 
 ### Book Keeping
 
-Keeping track of how Adventurers develop and progress is as important for the Games Master as the players. By keeping a note of Adventurer's key skills, their levels, magic and magnitudes and so forth, scenarios can be more easily tailored to the capabilities of the Adventurers, thus keeping them challenged and rewarded. Things Games Masters should note, in some form:
+Keeping track of how Adventurers develop and progress is as important for the Games Master as the players. By keeping a note of Adventurers' key skills, their levels, magic and magnitudes and so forth, scenarios can be more easily tailored to the capabilities of the Adventurers, thus keeping them challenged and rewarded. Things Games Masters should note, in some form:
 
 - Gains or losses of possessions and equipment.
-- Community – parents, siblings, uncles and aunts: how many, where they live and who they are. Use this information for scenario inspiration and background colour. Rescuing a family member from peril is often far more emotionally rewarding than a random Non-Player Character invented for the sake for the scenario.
+- Community – parents, siblings, uncles and aunts: how many, where they live and who they are. Use this information for scenario inspiration and background colour. Rescuing a family member from peril is often far more emotionally rewarding than a random Non-Player Character invented for the sake of the scenario.
 - Training and mentoring – what have the Adventurers trained in recently? How was the relationship with the trainer? Does training come at something more than a financial cost? Do Adventurers need to prove what they have learned before more training is available?
 - Magic – how was magic improved or more spells learned? As with training, there may be an onus on the Adventurers to do something in return.
 - Major foes, rivals and enemies. Having recurring villains and antagonists helps bring a scenario to life and mirrors popular fiction and drama. Note also how the relationship with these antagonists changes with circumstances – a deadly foe might need to become an ally for a while, in certain circumstances.
@@ -166,8 +162,8 @@ Rain scales of Very Heavy and above may cause local flooding, landslides and so 
 | Percentage of Cover | Scale of Cover      | Rain Duration | Scale of Rain              |
 |---------------------|---------------------|---------------|----------------------------|
 | 10 or less          | None                | —             |  —                         |
-| 11 – 20             | Scant cloud         | 1D20          | minutes Very light (0–10mm)|
-| 21 – 30             | Scattered cloud     | 10+1D20       | minutes Light (11–20mm)    |
+| 11 – 20             | Scant cloud         | 1D20 minutes | Very light (0–10mm) |
+| 21 – 30             | Scattered cloud     | 10+1D20 minutes | Light (11–20mm)    |
 | 31 – 40             | Slightly Overcast   | 1D2 hours     | Moderate (21–30mm)         |
 | 41 – 50             | Moderately Overcast | 1D3 hours     | Heavy (31–40mm)            |
 | 51 – 65             | Mostly Overcast     | 1D6 hours     | Very Heavy (41–50mm)       |
@@ -179,12 +175,12 @@ Rain scales of Very Heavy and above may cause local flooding, landslides and so 
 | Wind STR | Wind Type | Effect on Ranged Attacks |
 |----------|-----------|--------------------------|
 | 01 – 03  | Calm, with little air movement. | 0% |
-| 04 – 07  | Light air movement; leaves rustle and candles gutter but are no extinguished. | 0% |
+| 04 – 07  | Light air movement; leaves rustle and candles gutter but are not extinguished. | 0% |
 | 08 – 12  | Breeze; candles are extinguished. | 0% |
 | 13 – 18  | Light Wind. The lower limit for good sailing in a sail-powered boat. | –5% |
 | 19 – 24  | Moderate Wind. Dangerous to flying creatures; many take shelter or roost. | –10% |
 | 25 – 30  | Strong Wind. Humans may be knocked down. The wind's STR has a value of 3D6 which is applied as though using Knockback from the Combat chapter. | –50% |
-| 31 – 36  | Gale. As previous but the wind's STR imparts 2D6+ Knockback. | Impossible |
+| 31 – 36  | Gale. As previous but the wind's STR imparts 2D6+12 Knockback. | Impossible |
 | 37 – 45  | Strong Gale. Humans cannot remain standing. Nothing less than SIZ 21 can remain standing upright. All SIZ less than this are knocked-back 2D6 metres. | Impossible |
 | 46 – 50  | Hurricane. Anything less than SIZ 50 is hurled into the air and suffers 1D6+6 damage to 1D6 locations. | Impossible |
 
@@ -252,11 +248,12 @@ Use these encounters as random events to spice-up a period of travel, or as the 
 | 01    | 1D6 travelling nobles, each with an entourage of a further 1D6+1 servants, advisers and so on. |
 | 02    | Solitary nobleman with his servant or squire.                                    |
 | 03    | As for previous but travelling incognito or in disguise.                         |
-| 04–05 | 2D10 servants of a noble but without the noble in question. Is he lost? Have they killed him? 06 Priest of a cult with an entourage of 1D6 servants, students or disciples. |
+| 04–05 | 2D10 servants of a noble but _without_ the noble in question. Is he lost? Have they killed him? |
+| 06 | Priest of a cult with an entourage of 1D6 servants, students or disciples. |
 | 07    | Solitary priest of a cult engaged on cult activity or business.                  |
 | 08    | Lone scholar, bard or minstrel, travelling to the next settlement.               |
 | 09–10 | Sorcerer, priest or reasonably skilled magician with 1D4 disciples or students.  |
-| 11–14 | 1D4+1Warriors of some form; soldiers, militia, guard patrol and so on.           |
+| 11–14 | 1D4+1 Warriors of some form; soldiers, militia, guard patrol and so on.           |
 | 15    | As for previous but actively stopping and questioning travellers.                |
 | 16–17 | Large (1D10+10) carts or wagons travelling as a merchant caravan.                |
 | 18–19 | Small (2D10) carts or wagons travelling as a merchant caravan.                   |
@@ -264,7 +261,7 @@ Use these encounters as random events to spice-up a period of travel, or as the 
 | 26–27 | Crafter travelling by cart to sell his wares at a market.                        |
 | 28–29 | Drover taking 1D6 x10 herd animals to market.                                    |
 | 30–35 | Lone merchant or trader bearing his goods on his back.                           |
-| 36–40 | 1D6+1Farmers on foot, going to or from their fields.                             |
+| 36–40 | 1D6+1 Farmers on foot, going to or from their fields.                             |
 | 41–55 | As for previous but travelling by cart or wagon.                                 |
 | 56–65 | 1D8+2 pilgrims travelling to a shrine, temple or church, fervent in their views. |
 | 66–90 | A general sway of locals travelling to and from their business.                  |
@@ -282,11 +279,11 @@ Use these encounters as random events to spice-up a period of travel, or as the 
 | 09    | Townspeople travelling on local business.              |
 | 10    | A town of 1D8 x1,000 people.                           |
 | 11    | Thief, pickpocket or bandit.                           |
-| 12–14 | 1D6+1Farmers on foot, going to or from their fields.   |
+| 12–14 | 1D6+1 Farmers on foot, going to or from their fields.   |
 | 15–16 | A trail that proves promising but leads to the Adventurers getting lost. See result for 01–05. |
 | 17–26 | Fields filled with crops – useful for food.            |
 | 27–29 | A village of 1D10 x20 people.                          |
-| 30    | A manor house or manse, surrounded by a small, peasant community of 1D10 x people. |
+| 30    | A manor house or manse, surrounded by a small, peasant community of 1D10 x20 people. |
 | 31–50 | Open fields with grazing animals.                      |
 | 51–55 | As for previous but being tended by 1D4 herdsmen who may or may not appreciate the intrusion. |
 | 56–59 | A large, wild herbivore.                               |
@@ -294,7 +291,7 @@ Use these encounters as random events to spice-up a period of travel, or as the 
 | 61–65 | 1D6 hunters, either hunting a herbivore or a predator. |
 | 66–70 | 2D4 Local roughs out to cause mischief.                |
 | 71–75 | 1D6+1 Bandits or 1D4 highwaymen, lying in ambush – robbery their aim. |
-| 76–80 | A roaming band of 1D8+1 cut-throats and murders – robbery and murder their aim. |
+| 76–80 | A roaming band of 1D8+1 cut-throats and murderers – robbery and murder their aim. |
 | 81–00 | Lost – roll on the Wilderness Encounters.              |
 
 #### Wilderness Encounters
