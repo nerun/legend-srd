@@ -1,0 +1,723 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>✅ Equipamento - Legend SRD</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="shortcut icon" href="../favicon-ff59890b.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../custom-a18d898f.css">
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "rust";
+            window.path_to_searchindex_js = "../searchindex-ed8b9a60.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-9120b06c.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Legend SRD</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/nerun/legend-srd" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="5-equipamento"><a class="header" href="#5-equipamento">5. Equipamento</a></h1>
+<p>Aventurar-se é uma profissão como qualquer outra, e isso significa que o sucesso muitas vezes depende de um bom equipamento – não apenas do que o Aventureiro sabe ou já viveu. Este capítulo cobre uma gama abrangente de equipamentos para Aventureiros, incluindo armas e armaduras, e também itens que podem, à primeira vista, oferecer pouco valor prático mas que, no lugar certo e na hora certa, se mostram verdadeiros salva-vidas.</p>
+<p>Os Mestres devem ler este capítulo e decidir que itens estarão disponíveis para os Aventureiros com base em seu Antecedente Cultural. As tabelas que listam preços e afins oferecem orientação sobre a disponibilidade, mas é perfeitamente possível que uma aldeia bárbara tenha negociado com mercadores civilizados e, portanto, tenha obtido bens que normalmente não se encontrariam em uma comunidade bárbara. Da mesma forma, tabus culturais podem proibir ou restringir a venda de certos bens, ou a escassez de uma ou outra mercadoria pode significar que a disponibilidade é muito limitada.</p>
+<p>Em essência, os Mestres são os árbitros finais sobre que equipamento os Aventureiros podem comprar depois que seus Aventureiros foram criados e toda aquela prata está queimando em suas bolsas. Só porque este capítulo lista algo não significa que esteja disponível.</p>
+<h2 id="moeda"><a class="header" href="#moeda">Moeda</a></h2>
+<p>Como moeda padrão, este jogo usa moedas cunhadas em chumbo, cobre, prata e ouro. As moedas comuns do dia a dia são as de cobre e prata, sendo o ouro reservado aos muito ricos. Os nomes das moedas variam de lugar para lugar mas, para facilitar a economia, elas mantêm valor e padrão semelhantes, como segue:</p>
+<p>5 Lascas de Chumbo (LC) = 1 Peça de Cobre (PC)<br>10 Peças de Cobre = 1 Peça de Prata (PP)<br>20 Peças de Prata = 1 Coroa de Ouro (CO)</p>
+<h2 id="armadura"><a class="header" href="#armadura">Armadura</a></h2>
+<p>A armadura absorve o dano das armas. Qualquer ataque bem-sucedido deve primeiro penetrar a armadura de um Aventureiro antes de começar a reduzir seus Pontos de Vida. Esse simples fato já torna a armadura essencial para qualquer Aventureiro que pretenda enfrentar grandes perigos ou buscar deliberadamente desafios perigosos. No entanto, a armadura não é infalível: toda peça de armadura tem certas limitações e pontos fracos, e um golpe bem mirado ou no momento certo pode contornar a armadura completamente. Assim, confiar totalmente na armadura – mesmo em uma boa armadura de metal – talvez seja um equívoco. Por conforto, e como parte de sua proteção, considera-se que toda armadura é forrada ou acolchoada.</p>
+<p>Cada peça de armadura é caracterizada pelas seguintes qualidades:</p>
+<p><strong>PA:</strong> Quantos Pontos de Armadura são dados a cada local coberto por este tipo de armadura. Se um Aventureiro estiver usando várias peças de armadura em um local, apenas o maior valor de Pontos de Armadura é usado.</p>
+<p><strong>CAG:</strong> O peso e o volume da armadura. Veja a seção Carga no capítulo Sistema de Jogo para mais detalhes sobre seus efeitos nos Aventureiros.</p>
+<p><strong>Locais:</strong> Que Locais de Acerto este tipo de armadura protege.</p>
+<p><strong>Custo:</strong> O custo médio, em Peças de Prata, para comprar esta armadura.</p>
+<h3 id="efeitos-da-armadura-na-categoria-de-ataque-e-no-movimento"><a class="header" href="#efeitos-da-armadura-na-categoria-de-ataque-e-no-movimento">Efeitos da Armadura na Categoria de Ataque e no Movimento</a></h3>
+<p>Quanto mais armadura se veste, e quanto mais pesada ela é, mais restrito e lento um Aventureiro provavelmente será em combate. Some os PA de cada local protegido e divida o resultado por cinco, arredondando para cima. O resultado é a Penalidade de Armadura aplicada à Categoria de Ataque do Aventureiro.</p>
+<p><em>Por exemplo, uma camisa de cota de malha cobre três locais com 5 PA por local. Isso dá um total de 15 PA que, divididos por cinco, dão uma Penalidade de Armadura de –3. Uma armadura de placas completa, cobrindo sete locais com 6 PA, tem um total de 42 PA que, divididos por 5 e arredondados para cima, dão uma Penalidade de Armadura de –9. Em combate, essas penalidades reduziriam a Categoria de Ataque de quem as usa.</em></p>
+<p>A mesma Penalidade de Armadura é aplicada a vários tipos de Movimento, como nadar ou escalar. Se essas penalidades forem muito grandes, então o Aventureiro pode se ver incapaz de realizar tais ações (veja a seção Movimento no capítulo Sistema de Jogo).</p>
+<h3 id="efeitos-do-tam-na-armadura"><a class="header" href="#efeitos-do-tam-na-armadura">Efeitos do TAM na Armadura</a></h3>
+<p>Uma armadura feita para um Aventureiro de TAM 1 a 5 tem seu custo e sua CAG reduzidos à metade em relação aos mostrados na tabela de armaduras. Aventureiros de TAM 21 ou mais dobram o custo e a CAG das armaduras feitas para eles.</p>
+<h3 id="tipos-de-armadura"><a class="header" href="#tipos-de-armadura">Tipos de Armadura</a></h3>
+<p><strong>Couro Macio:</strong> Armadura feita de peles curtidas – a forma mais simples de armadura, geralmente encontrada entre culturas primitivas, mas também usada em estilos mais refinados, quando a proteção é importante, mas não necessariamente essencial.</p>
+<p><strong>Couro Rígido:</strong> Peles reforçadas e couro curtido, usados para escudos e armaduras corporais. O couro rígido tem a consistência do couro de sapato: resistente, porém flexível.</p>
+<p><strong>Couraça de Linho:</strong> Semelhante a uma couraça de couro pesado, mas feita de várias camadas de linho acolchoado. O tecido grosso e rígido oferece proteção decente por uma fração do peso de outros materiais.</p>
+<p><strong>Cota de Anéis:</strong> Anéis de bronze ou ferro costurados sobre uma base de couro. Mais pesada que o couro, mas oferece proteção muito melhor.</p>
+<p><strong>Cota de Escamas:</strong> Semelhante à Cota de Anéis, mas os anéis são substituídos por escamas de metal que se sobrepõem, como as escamas de um peixe ou de uma serpente.</p>
+<p><strong>Cota de Malha:</strong> Elos de metal entrelaçados que, embora pesados, são flexíveis e mais duráveis do que armaduras que dependem de uma base de couro.</p>
+<p><strong>Placas:</strong> Feita de placas de metal individuais moldadas, esta armadura oferece excelente proteção, mas é um estorvo e tem um preço elevado.</p>
+<h5 id="tipos-e-custos-de-armadura"><a class="header" href="#tipos-e-custos-de-armadura">Tipos e Custos de Armadura</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Armadura</th><th style="text-align: center">PA</th><th style="text-align: center">CAG</th><th style="text-align: center">Custo em Prata por Local de Acerto</th></tr>
+</thead>
+<tbody>
+<tr><td>Couro Macio</td><td style="text-align: center">1</td><td style="text-align: center">1</td><td style="text-align: center">50</td></tr>
+<tr><td>Couro Rígido</td><td style="text-align: center">2</td><td style="text-align: center">2</td><td style="text-align: center">100</td></tr>
+<tr><td>Linho</td><td style="text-align: center">2</td><td style="text-align: center">1</td><td style="text-align: center">75</td></tr>
+<tr><td>Cota de Anéis</td><td style="text-align: center">3</td><td style="text-align: center">2</td><td style="text-align: center">200</td></tr>
+<tr><td>Cota de Escamas</td><td style="text-align: center">4</td><td style="text-align: center">2</td><td style="text-align: center">250</td></tr>
+<tr><td>Cota de Malha</td><td style="text-align: center">5</td><td style="text-align: center">3</td><td style="text-align: center">400</td></tr>
+<tr><td>Placas</td><td style="text-align: center">6</td><td style="text-align: center">3</td><td style="text-align: center">1.200</td></tr>
+</tbody>
+</table>
+</div>
+<p>Assim, uma armadura de placas completa, cobrindo todos os sete Locais de Acerto, custaria 8.400 PP. Uma armadura completa de Couro Rígido custa 700.</p>
+<p>No entanto, a armadura não precisa ser comprada como um conjunto completo: peças diferentes podem ser misturadas e combinadas, embora os nobres, especialmente, adorem usar armaduras trabalhadas de um só tipo. A cobertura oferecida por diferentes tipos e estilos de armadura está resumida na Tabela de Peças de Armadura:</p>
+<h5 id="tabela-de-peças-de-armadura"><a class="header" href="#tabela-de-peças-de-armadura">Tabela de Peças de Armadura</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Nome</th><th>Locais de Acerto Cobertos</th><th>Tipo de Armadura</th></tr>
+</thead>
+<tbody>
+<tr><td>Grevas</td><td>Pernas</td><td>Todos</td></tr>
+<tr><td>Calças</td><td>Abdômen e Pernas</td><td>Couro Macio, Couro Rígido, Cota de Anéis, Cota de Escamas, Cota de Malha</td></tr>
+<tr><td>Saiote</td><td>Abdômen</td><td>Todos</td></tr>
+<tr><td>Loriga</td><td>Peito e Abdômen</td><td>Couro Macio, Couro Rígido, Cota de Anéis, Cota de Escamas, Cota de Malha</td></tr>
+<tr><td>Brunea/Couraça</td><td>Peito</td><td>Couro Macio, Linho, Cota de Anéis, Cota de Malha</td></tr>
+<tr><td>Peitoral</td><td>Peito</td><td>Placas</td></tr>
+<tr><td>Mangas/Avambraços</td><td>Braços</td><td>Todos</td></tr>
+<tr><td>Coifa/Capuz</td><td>Cabeça</td><td>Couro Macio e Rígido, Cota de Anéis, Cota de Malha</td></tr>
+<tr><td>Casaco</td><td>Peito, Braços e Abdômen</td><td>Couro Macio e Rígido, Cota de Anéis, Cota de Escamas, Cota de Malha</td></tr>
+<tr><td>Elmo</td><td>Cabeça</td><td>Couro Macio e Rígido, Cota de Escamas, Placas</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="vestuário"><a class="header" href="#vestuário">Vestuário</a></h2>
+<p>Esta seção é uma coleção de trajes e peças especiais de roupa disponíveis de lugar para lugar. Ao contrário dos bens comuns, muitos desses itens dispensam explicações. A maneira como alguém está vestido pode modificar os testes de Influência em certas situações. Estar bem vestido pode oferecer um bônus ao tentar convencer pessoas mais pobres, ou pode trazer uma penalidade ao negociar a passagem com bandidos.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Peça de Vestuário</th><th>Descrição</th><th>Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Avental de artesão</td><td>Um avental de couro pesado usado por ferreiros, sopradores de vidro e outros profissionais que precisam suportar calor direto e opressivo. Seu feitio especial o torna pesado (2 CAG), mas ele pode proteger o peito, o abdômen e a parte superior das pernas de quem o usa contra até 10 pontos de dano de calor por minuto. É desajeitado para se movimentar e impõe uma penalidade de –10% em Esquiva por causa de sua rigidez.</td><td>4 PP</td></tr>
+<tr><td>Boldrié</td><td>Um cinto ou faixa usado sobre um ombro, normalmente para carregar uma arma (geralmente uma espada) ou outro item, como um instrumento musical ou um tambor.</td><td>2 PP</td></tr>
+<tr><td>Botas altas</td><td>Normalmente na altura da coxa e feitas de um couro mais macio que o das botas comuns, para maior conforto.</td><td>8 PP</td></tr>
+<tr><td>Botas comuns</td><td>Normalmente na altura da panturrilha e feitas de couro resistente.</td><td>6 PP</td></tr>
+<tr><td>Botas de montaria</td><td>Normalmente na altura do joelho e feitas de couro resistente, com reforço na sola e na parte interna da panturrilha para suportar os rigores do estribo e da sela.</td><td>10 PP</td></tr>
+<tr><td>Calças comuns</td><td>Calças comuns, compridas ou três-quartos, em uma variedade de tecidos e cortes.</td><td>1 PP</td></tr>
+<tr><td>Calças elegantes</td><td>Iguais às calças comuns, mas cortadas ou decoradas segundo a última moda.</td><td>3 PP</td></tr>
+<tr><td>Camisa comum</td><td>Qualquer camisa ou blusa fina, de algodão ou linho, geralmente de mangas compridas.</td><td>2 PC</td></tr>
+<tr><td>Camisa elegante</td><td>Igual à camisa comum, mas com corte da moda e decorada com rufos, renda ou outros adornos.</td><td>2 PP</td></tr>
+<tr><td>Camisa nobre</td><td>Igual à camisa comum e à elegante, mas tingida e de seda fina ou musselina.</td><td>75 PP</td></tr>
+<tr><td>Capa</td><td>Uma peça sem mangas e sem capuz usada em torno dos ombros. Uma capa geralmente cobre apenas as costas de quem a usa.</td><td>3 PP</td></tr>
+<tr><td>Capuz</td><td>Usado por assassinos e bandidos, mas também por justiceiros e heróis anônimos, o capuz é uma peça de tecido que pode ser puxada sobre a cabeça para protegê-la da luz forte ou do mau tempo. A parte de baixo se estende sobre os ombros para escoar a chuva.</td><td>1 PP</td></tr>
+<tr><td>Casaco comum</td><td>Qualquer corte padrão de casaco usado para aquecer e em tempo inclemente. Pode ser feito de uma variedade de tecidos, mas o mais comum é a lã.</td><td>2 PP</td></tr>
+<tr><td>Casaco de inverno</td><td>Um casaco de lã forrado com pele. É grosso e quente, e repele os ventos fortes e cortantes das altas montanhas ou dos invernos frios. Qualquer um que use um casaco de inverno pode somar +10% a seus Testes de Perícia de Sobrevivência ou Resiliência para evitar os efeitos do frio natural.</td><td>10 PP</td></tr>
+<tr><td>Casaco elegante</td><td>Igual ao casaco comum, mas cortado segundo a última moda.</td><td>8 PP</td></tr>
+<tr><td>Chapéu de aba</td><td>Qualquer chapéu de aba larga.</td><td>8 PC</td></tr>
+<tr><td>Cinto de couro</td><td>Qualquer cinto de couro funcional e sem frescuras.</td><td>6 PC</td></tr>
+<tr><td>Cinto elegante</td><td>Igual ao cinto de couro, mas tingido, com uma fivela ornamentada ou padrões decorativos estampados no couro.</td><td>2 PP</td></tr>
+<tr><td>Faixa comum</td><td>Uma tira de tecido de cores vivas usada em torno da cintura e amarrada, ou presa com um fecho. Também pode ser usada para prender uma arma.</td><td>3 PC</td></tr>
+<tr><td>Faixa elegante</td><td>Igual à faixa comum, mas muito decorada ou estampada e feita de materiais finos, como samito ou seda.</td><td>2 PP</td></tr>
+<tr><td>Luvas comuns</td><td>Um par de luvas de couro, bem ajustadas.</td><td>5 PC</td></tr>
+<tr><td>Luvas elegantes</td><td>Iguais às luvas comuns, mas com decoração na moda e muitas vezes feitas de seda, em vez de couro.</td><td>2 PP</td></tr>
+<tr><td>Manto comum</td><td>Geralmente com capuz e chegando aos joelhos ou aos tornozelos, um manto é uma peça mais substancial que uma capa. Protege contra a chuva e o vento.</td><td>2 PP</td></tr>
+<tr><td>Manto de inverno</td><td>Um grande manto de pele e couro com uma aba extra para fechar completamente em torno do corpo, um manto de inverno é pesado e grosso demais para ser usado o tempo todo, mas ajuda muito a afastar o vento e a neve nessas condições. Qualquer um que use um manto de inverno pode somar +10% a seus Testes de Perícia de Sobrevivência ou Resiliência para evitar os efeitos do frio natural. Um manto de inverno também pode ser usado como uma combinação de cobertor quente e saco de dormir.</td><td>12 PP</td></tr>
+<tr><td>Saia/kilt</td><td>Uma saia ou kilt resistente, geralmente de linho ou lã pregueados.</td><td>5 PP</td></tr>
+<tr><td>Sandálias</td><td>Calçado aberto, geralmente usado com tiras no tornozelo.</td><td>1 PP</td></tr>
+<tr><td>Sapatos comuns</td><td>Sapatos na altura do tornozelo, presos com uma tira e um botão alongado.</td><td>2 PP</td></tr>
+<tr><td>Sapatos elegantes</td><td>Iguais aos sapatos comuns, mas decorados ou tingidos.</td><td>6 PP</td></tr>
+<tr><td>Tabardo brasonado</td><td>De feitio semelhante ao do tabardo comum, mas normalmente feito com linho e tinturas de melhor qualidade, o tabardo brasonado traz a insígnia ou o brasão, colorido e facilmente reconhecível, de uma guilda, casa nobre ou grupo semelhante. Usar um tabardo assim faz com que automaticamente se presuma que quem o veste é membro ou empregado do grupo representado.</td><td>10 PP</td></tr>
+<tr><td>Tabardo comum</td><td>Um pedaço de pano com um buraco ou fenda para a cabeça, preso na cintura com um cordão ou cinto. Tradicionalmente um traje camponês, usado no lugar de um casaco.</td><td>7 PC</td></tr>
+<tr><td>Tanga</td><td>Um pedaço de couro usado em torno da cintura, destinado a proteger o pudor, e não a oferecer calor ou proteção de verdade.</td><td>1 PC</td></tr>
+<tr><td>Toga comum</td><td>Um pedaço de algodão de boa qualidade, usado enrolado e drapeado. Confortável e elegante o bastante tanto para ocasiões oficiais como para o uso casual.</td><td>5 PC</td></tr>
+<tr><td>Toga elegante</td><td>Igual à toga comum, mas decorada com bom gosto na bainha e em pontos estratégicos ao longo do pano, para que o padrão apareça no drapeado.</td><td>2 PP</td></tr>
+<tr><td>Toga nobre</td><td>Igual à toga comum e à elegante, mas feita do melhor linho e decorada com bom gosto.</td><td>100 PP</td></tr>
+<tr><td>Túnica comum</td><td>Um casaco sem mangas de pele de carneiro, lã ou couro fino, fechado com botões, alamares ou laços.</td><td>6 PC</td></tr>
+<tr><td>Túnica elegante</td><td>Igual à túnica comum, mas cortada e decorada segundo a moda do momento.</td><td>2 PP</td></tr>
+<tr><td>Túnica longa de lã</td><td>Túnicas longas de lã, funcionais, muitas vezes usadas por sacerdotes ou monges quando não estão em funções oficiais ou cerimoniais.</td><td>2 PP</td></tr>
+<tr><td>Túnica longa religiosa</td><td>Igual à túnica longa de lã, mas decorada de modo a dar a quem a usa um bônus de +10% em sua perícia Influência ao lidar com qualquer membro da fé representada pela túnica.</td><td>25 PP</td></tr>
+<tr><td>Vestido comum</td><td>Uma peça feminina, geralmente até os tornozelos.</td><td>2 PP</td></tr>
+<tr><td>Vestido elegante</td><td>Igual ao vestido comum, mas cortado e decorado segundo a moda do momento.</td><td>5 PP</td></tr>
+<tr><td>Vestido nobre</td><td>Trajes cerimoniais ou simbólicos usados por nobres e dignitários oficiais quando em missão oficial.</td><td>150 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="armamento"><a class="header" href="#armamento">Armamento</a></h2>
+<p>Seria impensável para um Aventureiro partir rumo ao perigo sem os meios para se proteger. Para muitos Aventureiros, uma espada ou adaga basta, mas muitos soldados, hábeis em várias armas, sabem que armas diferentes têm aplicações diferentes e que uma espada, embora boa contra um tipo de inimigo, é completamente inútil contra outro.</p>
+<p>A variedade de armas – de Combate Corpo a Corpo e de Combate à Distância – é ampla. Cada arma é descrita, e a descrição informa quaisquer efeitos adicionais que uma arma possa ter em uma situação específica.</p>
+<h3 id="armas-de-combate-corpo-a-corpo"><a class="header" href="#armas-de-combate-corpo-a-corpo">Armas de Combate Corpo a Corpo</a></h3>
+<p>Cada arma de Combate Corpo a Corpo é caracterizada pelas seguintes qualidades:</p>
+<p><strong>Categoria:</strong> O tipo de arma.</p>
+<p><strong>Dados de Dano:</strong> O dano que a arma causa em um ataque bem-sucedido.</p>
+<p><strong>FOR/DES:</strong> Os valores mínimos de FOR e DES necessários para empunhar esta arma com facilidade. Para cada ponto que uma Característica estiver abaixo desses mínimos, uma penalidade de –5% é aplicada à perícia do Aventureiro ao atacar e aparar com esta arma.</p>
+<p><strong>Tamanho:</strong> Cada arma tem uma classificação de tamanho, relacionada à sua massa, alavanca e estabilidade. O valor é usado para determinar a capacidade da arma tanto de infligir quanto de aparar dano. As categorias de tamanho são Pequeno (P), Médio (M), Grande (G), Enorme (E) e Colossal (C).</p>
+<p><strong>Alcance:</strong> O comprimento da arma, até onde ela pode chegar em combate (veja a seção Alcance da Arma – Aproximação e Afastamento no capítulo Combate). As categorias são Toque (T), Curto (C), Médio (M), Longo (L) e Muito Longo (ML).</p>
+<p><strong>Manobras de Combate:</strong> As Manobras de Combate (veja o capítulo Combate) que uma arma pode infligir – como Desequilibrar, Empalar e assim por diante.</p>
+<p><strong>CAG:</strong> O peso e o volume da arma. Veja a seção Carga no capítulo Sistema de Jogo para mais detalhes sobre seus efeitos nos Aventureiros.</p>
+<p><strong>PA/PV:</strong> Os Pontos de Armadura e os Pontos de Vida da arma. Quando os Pontos de Vida chegam a 0, a arma está quebrada e inutilizada.</p>
+<p><strong>Custo:</strong> O custo médio, em Peças de Prata, para comprar esta arma.</p>
+<h4 id="descrições-das-armas-de-combate-corpo-a-corpo"><a class="header" href="#descrições-das-armas-de-combate-corpo-a-corpo">Descrições das Armas de Combate Corpo a Corpo</a></h4>
+<p><strong>Acha de Armas:</strong> Uma arma de haste com cerca da altura de um homem, tem uma cabeça de martelo com um cravo de metal na parte de trás e uma ponta de lança para estocar. Este estilo de martelo de guerra de duas mãos é muito popular contra tipos pesados de armadura.</p>
+<p><strong>Adaga:</strong> Essencialmente uma faca grande presa a um cabo curto, a adaga é muitas vezes levada como arma reserva ou de aparar. Ladrões, assassinos e bandidos costumam gostar de usar adagas porque elas podem ser escondidas e sacadas com facilidade. As adagas geralmente são equilibradas o bastante para serem arremessadas com eficácia.</p>
+<p><strong>Adaga Longa:</strong> Esta é uma arma de cabo curto e lâmina larga, com cerca de uma vez e meia o tamanho de uma adaga. É comumente usada como arma secundária, embora prometa dano suficiente sempre que sua lâmina morde a carne. Aparar com uma adaga longa aumenta o dano bloqueado em um nível (ou seja, ela é tratada como uma arma de tamanho Médio ao aparar).</p>
+<p><strong>Alabarda:</strong> Uma cabeça de machado combinada com uma ponta de estocada e um gancho, montada em uma haste de lança, a alabarda é uma arma de múltiplos usos. Alabardeiros são oponentes versáteis, que podem usar qualquer versão do ataque da arma em um instante.</p>
+<p><strong>Alfanje:</strong> Uma espada de um só gume, semelhante a um cutelo, que desfere golpes pesados e cortantes.</p>
+<p><strong>Bola e Corrente:</strong> Esta pesada bola de metal presa a um pequeno pedaço de corrente é notoriamente difícil de aparar. Um oponente que tente aparar esta arma trata sua arma ou escudo de aparar como um nível menor para fins de bloquear dano. No entanto, quem a empunha também sofre a mesma penalidade ao tentar Aparar com a bola e corrente.</p>
+<p><strong>Bordão:</strong> Um bastão simples, às vezes com cintas de metal nas duas pontas. Nas mãos de um usuário hábil, é uma arma rápida e eficaz tanto no ataque quanto na defesa e pode ser escondida à vista de todos, como um cajado de pastor ou o simples cajado de caminhada de um viajante.</p>
+<p><strong>Broquel:</strong> Este escudo pequeno e redondo é segurado na mão e usado para bloquear golpes com um ‘soco’. Broquéis são muito usados para atacar com a mão inábil quando a arma principal está ocupada. Seu tamanho pequeno, no entanto, oferece pouca proteção contra armas maiores ou projéteis.</p>
+<p><strong>Cimitarra:</strong> Uma espada de lâmina larga, a cimitarra tem um fio acentuadamente curvo, projetado para cortar e talhar. Às vezes é mais larga do que uma bainha normal comporta e costuma ser pendurada em tiras ou em algum tipo de rede.</p>
+<p><strong>Clava:</strong> Talvez a mais simples de todas as armas e quase certamente a mais antiga, a clava é simplesmente um pedaço de madeira comprido e robusto usado para golpear os outros. No entanto, há várias culturas que esculpem clavas de pedra ou osso – e todas elas podem ser entalhadas ou decoradas de acordo com a preferência de quem as empunha.</p>
+<p><strong>Clava Grande:</strong> Pouco mais que um enorme galho de madeira com cintas de metal, a clava grande é bem mais uma arma improvisada do que uma arma projetada. Algumas culturas podem criar suas próprias variedades com outros materiais mas, no geral, a clava grande é a arma preferida de seres de pouca inteligência, poucos recursos e força e tamanho imensos.</p>
+<p><strong>Corrente:</strong> Este pedaço de corrente de dois metros está um nível acima de uma arma improvisada. É muito difícil de aparar: qualquer arma interposta contra uma corrente é tratada como um nível menor para fins de bloquear dano. No entanto, quem a empunha também sofre a mesma penalidade ao aparar com esta arma. Se um oponente for pego de surpresa, ela também pode ser usada como garrote.</p>
+<p><strong>Escudo em Gota:</strong> Escudos em gota são escudos grandes com o formato de uma gota invertida. Este escudo serve tanto à infantaria quanto ao uso montado e é extremamente popular entre quem passa tempo nos dois tipos de combate. Escudos em gota também são eficazes contra armas de longa distância.</p>
+<p><strong>Escudo Hoplita:</strong> Grandes escudos circulares projetados para combate a pé, com bordas e às vezes a face de metal. Este escudo é uma excelente defesa até contra armas de duas mãos e oferece uma cobertura decente contra ataques de projéteis.</p>
+<p><strong>Escudo Triangular:</strong> Um escudo de tamanho médio, projetado para uso montado e a pé. A maioria é reforçada com bordas de metal e comumente tem algum símbolo ou insígnia pintado na face externa. Escudos triangulares podem aparar armas de longa distância.</p>
+<p><strong>Espada Curta:</strong> A espada curta é uma espada reta, de lâmina larga, projetada para estocar. Ela tem fio nos lados, mas o uso do fio é sempre secundário em relação à ponta.</p>
+<p><strong>Espada de Guerra:</strong> O tipo de espada mais comum disponível, a espada de guerra geralmente tem um pouco menos de um metro de comprimento e uma ponta afiada para estocar. É a onipresente arma preferida de muitos Aventureiros.</p>
+<p><strong>Espada Grande:</strong> Este nome de grupo se refere a várias lâminas enormes que podem ter até dois metros de comprimento. Elas são usadas por guerreiros que querem o inimigo a mais de um braço de distância, ou partido sob a força cortante do golpe da arma. Em muitas espadas grandes, parte da lâmina não é afiada e é envolta em couro, permitindo que quem a empunha a segure ali para aparar com mais eficácia.</p>
+<p><strong>Espada Longa:</strong> A espada longa é uma espada versátil com um punho alongado, que permite empunhá-la com uma ou duas mãos. Seu comprimento extra aumenta o alcance e, usada com as duas mãos, ela inflige mais dano.</p>
+<p><strong>Faca:</strong> Facas podem ser feitas de um pedaço afiado de metal, pedra, osso ou até vidro. Quase sempre têm um cabo curto entalhado em madeira. Mais ferramenta do que arma, a faca é um item de múltiplos usos que deveria ser encontrado na mochila de todo Aventureiro.</p>
+<p><strong>Garrote:</strong> Uma arma de assassino, o garrote é uma corda, corrente ou fio de metal fino trançado, usado para envolver o pescoço de um alvo e estrangulá-lo. Só pode ser usado durante um agarrão ou por trás de uma vítima desprevenida, e inflige seu dano a cada Ação de Combate em que quem o empunha continuar ativamente a esmagar a garganta da vítima. Enquanto está sendo estrangulada, a vítima pode tentar se soltar, ou ferir seu oponente com tanta gravidade que ele seja forçado a largá-la – mas age com uma penalidade, porque o estrangulador está bem atrás dela.</p>
+<p><strong>Lança Curta:</strong> Mais robusta que uma azagaia e equipada com uma cabeça mais larga feita para estocar, a lança curta é comumente usada em conjunto com um escudo. A lança curta é uma arma popular e onipresente, barata de fabricar e com vantagem de alcance sobre a maioria das outras armas de uma mão.</p>
+<p><strong>Lança de Cavalaria:</strong> Uma lança de tamanho avantajado, projetada para ser usada do lombo de uma montaria, a lança de cavalaria pode ser uma arma devastadora em uma carga. Um personagem montado que use uma lança de cavalaria durante uma carga pode somar ao dano o Modificador de Dano de sua montaria, em vez do seu próprio.</p>
+<p><strong>Lança Longa:</strong> A lança longa é uma arma comprida de perfuração, com uma cabeça de lâmina larga, muitas vezes usada em unidades em formação para derrotar cargas de cavalaria.</p>
+<p><strong>Maça:</strong> A maça consiste em um grande peso com flanges ou saliências montado em uma das pontas de um cabo, muitas vezes reforçado com metal. Sua capacidade de incapacitar até oponentes com armadura pesada faz dela uma arma popular em culturas civilizadas.</p>
+<p><strong>Maça-Estrela:</strong> Entalhada em um pedaço de madeira de quase um metro de comprimento, a maça-estrela é um porrete com lâminas ou cravos.</p>
+<p><strong>Machadinha:</strong> Uma ferramenta de corte simples e barata, de uma mão, a machadinha é essencialmente uma versão menor de um machado. Pode ser usada para cortar objetos inanimados de madeira sem risco para o fio. Uma machadinha geralmente é equilibrada o bastante para ser arremessada com eficácia, e muitos usuários preferem chamar esses itens de ‘machados de arremesso’.</p>
+<p><strong>Machado de Batalha:</strong> Uma arma de lâmina única com um cabo robusto, o machado de batalha pode ser usado com uma ou duas mãos, dependendo da preferência de quem o empunha. Um machado de batalha pode ser usado para arrombar portas e obstáculos com bastante rapidez. Ele não sofre dano ao atacar objetos inanimados de madeira.</p>
+<p><strong>Machado Grande:</strong> Com até dois metros de comprimento, muito maior que o machado de batalha, o machado grande pode ter lâmina simples ou dupla e deve ser usado com as duas mãos. Ele também não sofre dano quando usado para quebrar objetos inanimados de madeira.</p>
+<p><strong>Main Gauche:</strong> Também chamada de ‘adaga de aparar’, a main gauche é uma adaga de lâmina longa com dois guarda-mãos extremamente longos e fortes. É normalmente usada na mão inábil em conjunto com uma espada longa, rapieira ou sabre. Aparar com uma main gauche aumenta o dano bloqueado em um nível (ou seja, ela é tratada como uma arma de tamanho Médio ao aparar).</p>
+<p><strong>Mangual Militar:</strong> Uma pesada bola ou barra de metal, geralmente eriçada de cravos ou flanges afiadas, presa a um cabo de madeira por um pequeno pedaço de corrente. Por causa de sua construção flexível, um oponente que se defenda desta arma trata sua arma ou escudo de aparar como um nível menor para fins de bloquear dano. No entanto, quem a empunha também sofre a mesma penalidade ao tentar Aparar com o mangual.</p>
+<p><strong>Martelo Grande:</strong> O martelo grande, ou malho, é uma arma enorme que causa um impressionante dano de impacto. É tanto uma ferramenta quanto uma arma e às vezes pode ser encontrado com uma ponta semelhante à de uma picareta na parte de trás da cabeça. Martelos grandes podem ser usados em objetos inanimados sem serem destruídos.</p>
+<p><strong>Picareta de Guerra:</strong> Também conhecida como martelo de guerra, a picareta de guerra é uma arma de haste curta que tem uma cabeça de metal com uma face de martelo de um lado e um bico curvo do outro. A picareta de guerra é projetada para perfurar armaduras pesadas, mas também pode ser usada em objetos inanimados sem ser destruída.</p>
+<p><strong>Punhal:</strong> Esta arma de duelista é uma adaga longa e fina, projetada para ser cravada em um alvo.</p>
+<p><strong>Rapieira:</strong> Rápida e leve, a rapieira depende mais da estocada que do corte. É uma arma particularmente eficaz, especialmente considerando seu alcance.</p>
+<p><strong>Rede:</strong> Usada por gladiadores, caçadores e guardas, a rede é mais que uma simples rede de pesca a ser jogada sobre um alvo. A rede de um lutador é feita de cordas grossas e couro, guarnecida com numerosos ganchos e pesos. Pode ser girada como um mangual, com os pesos golpeando o oponente e infligindo o dano listado.</p>
+<p><strong>Rodela:</strong> Um escudo redondo de tamanho médio, feito de madeira e coberto de couro. A rodela tem um longo cravo em seu umbo central, o que faz do escudo uma arma perigosa, além de capaz de aparar armas de longa distância.</p>
+<p><strong>Sabre:</strong> O sabre é uma espada levemente curva, projetada para cortar ou estocar quando montado. Tem um guarda-mão em cesto, que acrescenta um Ponto de Armadura ao membro usado para empunhá-lo.</p>
+<p><strong>Tridente:</strong> Outra ferramenta transformada em arma, o tridente é uma lança de três pontas ou lâminas que já foi usada para apanhar peixes, da mesma forma que um arpão. Se um tridente empala, suas pontas farpadas causam um ponto extra de dano ao serem arrancadas.</p>
+<h5 id="armas-de-combate-corpo-a-corpo-1"><a class="header" href="#armas-de-combate-corpo-a-corpo-1">Armas de Combate Corpo a Corpo</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Arma</th><th>Dados de Dano</th><th>FOR/DES</th><th>Tamanho</th><th>Alcance</th><th>Manobras de Combate</th><th>CAG</th><th>PA/PV</th><th>Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Acha de armas</td><td>1D8+2</td><td>11/9</td><td>G</td><td>L</td><td>Atordoar Local, Empalar, Fender</td><td>2</td><td>6/10</td><td>150 PP</td></tr>
+<tr><td>Adaga<sup class="footnote-reference" id="fr-2-1"><a href="#footnote-2">1</a></sup></td><td>1D4+1</td><td>–/–</td><td>P</td><td>C</td><td>Empalar, Sangrar</td><td>—</td><td>6/8</td><td>30 PP</td></tr>
+<tr><td>Adaga longa</td><td>1D3+2</td><td>–/–</td><td>P</td><td>C</td><td>Empalar, Sangrar</td><td>—</td><td>6/6</td><td>50 PP</td></tr>
+<tr><td>Alabarda<sup class="footnote-reference" id="fr-1-1"><a href="#footnote-1">2</a></sup></td><td>1D8+2</td><td>7/7</td><td>G</td><td>ML</td><td>Empalar, Enredar, Fender</td><td>4</td><td>4/10</td><td>250 PP</td></tr>
+<tr><td>Alfanje</td><td>1D6+2</td><td>7/9</td><td>M</td><td>M</td><td>Sangrar</td><td>1</td><td>6/10</td><td>200 PP</td></tr>
+<tr><td>Bola e corrente</td><td>1D6+1</td><td>9/11</td><td>M</td><td>M</td><td>Atordoar Local, Enredar</td><td>2</td><td>6/8</td><td>250 PP</td></tr>
+<tr><td>Bordão</td><td>1D8</td><td>7/7</td><td>M</td><td>L</td><td>Atordoar Local</td><td>2</td><td>4/8</td><td>20 PP</td></tr>
+<tr><td>Broquel</td><td>1D3</td><td>–/5</td><td>M</td><td>C</td><td>—</td><td>1</td><td>6/8</td><td>50 PP</td></tr>
+<tr><td>Cimitarra</td><td>1D8</td><td>7/11</td><td>M</td><td>M</td><td>Sangrar</td><td>2</td><td>6/10</td><td>200 PP</td></tr>
+<tr><td>Clava</td><td>1D6</td><td>7/–</td><td>M</td><td>C</td><td>Atordoar Local</td><td>1</td><td>4/4</td><td>5 PP</td></tr>
+<tr><td>Clava grande</td><td>2D6</td><td>12/9</td><td>E</td><td>L</td><td>Atordoar Local</td><td>3</td><td>4/10</td><td>50 PP</td></tr>
+<tr><td>Corrente</td><td>1D4</td><td>7/12</td><td>M</td><td>M</td><td>Enredar</td><td>1</td><td>8/6</td><td>10 PP</td></tr>
+<tr><td>Escudo em gota<sup class="footnote-reference" id="fr-3-1"><a href="#footnote-3">3</a></sup></td><td>1D4</td><td>13/–</td><td>E</td><td>C</td><td>—</td><td>3</td><td>4/18</td><td>300 PP</td></tr>
+<tr><td>Escudo hoplita<sup class="footnote-reference" id="fr-3-2"><a href="#footnote-3">3</a></sup></td><td>1D4</td><td>11/–</td><td>E</td><td>C</td><td>—</td><td>3</td><td>6/18</td><td>300 PP</td></tr>
+<tr><td>Escudo triangular<sup class="footnote-reference" id="fr-3-3"><a href="#footnote-3">3</a></sup></td><td>1D4</td><td>9/–</td><td>G</td><td>C</td><td>—</td><td>2</td><td>6/12</td><td>150 PP</td></tr>
+<tr><td>Espada curta</td><td>1D6</td><td>5/7</td><td>M</td><td>C</td><td>Empalar, Sangrar</td><td>1</td><td>6/8</td><td>100 PP</td></tr>
+<tr><td>Espada de guerra</td><td>1D8</td><td>9/7</td><td>M</td><td>M</td><td>Empalar, Sangrar</td><td>2</td><td>6/10</td><td>175 PP</td></tr>
+<tr><td>Espada grande</td><td>2D8</td><td>13/11</td><td>E</td><td>L</td><td>Empalar, Fender, Sangrar</td><td>4</td><td>6/12</td><td>300 PP</td></tr>
+<tr><td>Espada longa</td><td>1D8 / 1D10</td><td>13/9 / 9/9</td><td>M / G</td><td>L / L</td><td>Empalar, Fender (só 2M), Sangrar</td><td>2</td><td>6/12</td><td>250 PP</td></tr>
+<tr><td>Faca<sup class="footnote-reference" id="fr-2-2"><a href="#footnote-2">1</a></sup></td><td>1D3</td><td>–/–</td><td>P</td><td>C</td><td>Empalar, Sangrar</td><td>—</td><td>5/4</td><td>10 PP</td></tr>
+<tr><td>Garrote</td><td>1D2</td><td>–/9</td><td>P</td><td>T</td><td>—</td><td>—</td><td>1/2</td><td>15 PP</td></tr>
+<tr><td>Lança curta<sup class="footnote-reference" id="fr-1-2"><a href="#footnote-1">2</a></sup> <sup class="footnote-reference" id="fr-2-3"><a href="#footnote-2">1</a></sup></td><td>1D8+1</td><td>5/5</td><td>M</td><td>L</td><td>Empalar</td><td>2</td><td>4/5</td><td>20 PP</td></tr>
+<tr><td>Lança de cavalaria<sup class="footnote-reference" id="fr-1-3"><a href="#footnote-1">2</a></sup></td><td>1D10+2</td><td>9/9</td><td>E</td><td>ML</td><td>Empalar, Fender</td><td>3</td><td>4/10</td><td>150 PP</td></tr>
+<tr><td>Lança longa<sup class="footnote-reference" id="fr-1-4"><a href="#footnote-1">2</a></sup></td><td>1D10+1</td><td>5/5</td><td>G</td><td>ML</td><td>Empalar</td><td>2</td><td>4/10</td><td>30 PP</td></tr>
+<tr><td>Maça</td><td>1D8</td><td>7/7</td><td>M</td><td>C</td><td>Atordoar Local</td><td>1</td><td>6/6</td><td>100 PP</td></tr>
+<tr><td>Maça-estrela</td><td>2D4</td><td>9/9</td><td>M</td><td>C</td><td>Atordoar Local</td><td>2</td><td>4/10</td><td>150 PP</td></tr>
+<tr><td>Machadinha<sup class="footnote-reference" id="fr-2-4"><a href="#footnote-2">1</a></sup></td><td>1D6</td><td>–/9</td><td>P</td><td>C</td><td>Sangrar</td><td>1</td><td>3/6</td><td>25 PP</td></tr>
+<tr><td>Machado de batalha</td><td>1D6+1 / 1D8+1</td><td>11/9 / 9/9</td><td>M</td><td>M</td><td>Fender (só 2M), Sangrar</td><td>1</td><td>4/8</td><td>100 PP</td></tr>
+<tr><td>Machado grande</td><td>1D12+2</td><td>13/9</td><td>E</td><td>L</td><td>Fender, Sangrar</td><td>2</td><td>4/10</td><td>125 PP</td></tr>
+<tr><td>Main gauche</td><td>1D4</td><td>–/11</td><td>P</td><td>C</td><td>Sangrar</td><td>—</td><td>6/7</td><td>180 PP</td></tr>
+<tr><td>Mangual militar</td><td>1D10</td><td>13/11</td><td>G</td><td>L</td><td>Atordoar Local</td><td>3</td><td>4/10</td><td>250 PP</td></tr>
+<tr><td>Martelo grande</td><td>1D10+3</td><td>11/9</td><td>E</td><td>L</td><td>Atordoar Local, Fender</td><td>3</td><td>4/10</td><td>250 PP</td></tr>
+<tr><td>Picareta de guerra</td><td>1D6+1</td><td>11/5</td><td>M</td><td>M</td><td>Atordoar Local, Fender</td><td>3</td><td>6/10</td><td>180 PP</td></tr>
+<tr><td>Punhal<sup class="footnote-reference" id="fr-2-5"><a href="#footnote-2">1</a></sup></td><td>1D4</td><td>–/7</td><td>P</td><td>C</td><td>Empalar, Sangrar</td><td>—</td><td>4/5</td><td>60 PP</td></tr>
+<tr><td>Rapieira</td><td>1D8</td><td>7/13</td><td>M</td><td>L</td><td>Empalar</td><td>1</td><td>5/8</td><td>100 PP</td></tr>
+<tr><td>Rede<sup class="footnote-reference" id="fr-2-6"><a href="#footnote-2">1</a></sup></td><td>1D4</td><td>10/11</td><td>P</td><td>L</td><td>Enredar</td><td>3</td><td>2/20</td><td>200 PP</td></tr>
+<tr><td>Rodela<sup class="footnote-reference" id="fr-3-4"><a href="#footnote-3">3</a></sup></td><td>1D6</td><td>9/–</td><td>G</td><td>C</td><td>Empalar</td><td>2</td><td>4/12</td><td>150 PP</td></tr>
+<tr><td>Sabre</td><td>1D6+1</td><td>7/7</td><td>M</td><td>M</td><td>Empalar, Sangrar</td><td>1</td><td>6/8</td><td>225 PP</td></tr>
+<tr><td>Tridente<sup class="footnote-reference" id="fr-2-7"><a href="#footnote-2">1</a></sup></td><td>1D8</td><td>10/7</td><td>M</td><td>L</td><td>Empalar</td><td>2</td><td>4/10</td><td>155 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="armas-de-combate-à-distância"><a class="header" href="#armas-de-combate-à-distância">Armas de Combate à Distância</a></h3>
+<p>Assim como as armas de Combate Corpo a Corpo são definidas por certas qualidades, as armas de Combate à Distância também são.</p>
+<p><strong>Categoria:</strong> O tipo de arma. Serve de base para os Estilos de Combate.</p>
+<p><strong>Dados de Dano:</strong> O dano que a arma causa em um ataque bem-sucedido.</p>
+<p><strong>Distância:</strong> Esta é a distância efetiva da arma. A distância máxima em que uma arma pode ser disparada ou arremessada é o dobro desse valor.</p>
+<p><strong>Recarga:</strong> Mostra quantas Ações de Combate são necessárias para carregar ou recarregar a arma.</p>
+<p><strong>FOR/DES:</strong> Os valores mínimos de FOR e DES necessários para empunhar esta arma com facilidade. Para cada ponto que uma Característica estiver abaixo desses mínimos, uma penalidade de –5% é aplicada à perícia do Aventureiro ao atacar com esta arma.</p>
+<p><strong>Tamanho:</strong> Cada arma de longa distância tem uma classificação de tamanho. No caso das armas de projétil, ela não se refere à arma que dispara, mas a quão ‘potente’ é sua munição. O valor é usado para determinar se a arma consegue superar um escudo que possa apará-la. As categorias de tamanho são Pequeno (P), Médio (M), Grande (G), Enorme (E) e Colossal (C).</p>
+<p><strong>Manobras de Combate:</strong> Quaisquer Manobras de Combate específicas aplicáveis à arma ou à sua munição.</p>
+<p><strong>CAG:</strong> O peso e o volume da arma. Veja a seção Carga no capítulo Sistema de Jogo para mais detalhes sobre seus efeitos nos Aventureiros.</p>
+<p><strong>PA/PV:</strong> Os Pontos de Armadura e os Pontos de Vida da arma. Quando os Pontos de Vida chegam a zero, a arma está quebrada e inutilizada.</p>
+<p><strong>Custo:</strong> O custo médio, em Peças de Prata, para comprar esta arma.</p>
+<h4 id="descrições-das-armas-de-combate-à-distância"><a class="header" href="#descrições-das-armas-de-combate-à-distância">Descrições das Armas de Combate à Distância</a></h4>
+<p><strong>Arbalesta:</strong> Esta é uma besta de arco de metal que, quando posta de pé, tem a altura de um homem. Ela dispara virotes de arbalesta especialmente feitos, reforçados para suportar a enorme força com que sua corda trançada os impulsiona. Capaz de cravar um virote da grossura de um dedo a um palmo de profundidade em um carvalho, a arbalesta atinge com força suficiente para atravessar uma armadura como se fosse pano fino, mas exige o uso de um sarilho para ser rearmada. O Modificador de Dano de um Aventureiro nunca é aplicado quando ele está usando uma arbalesta.</p>
+<p><strong>Arco Curto:</strong> Projetado para ser disparado a cavalo, o arco curto é igualmente útil como arma de um soldado a pé. É uma boa ferramenta de caça, além de uma arma de guerra e, quando usado para caçar cervos e animais menores, pode fazer toda a diferença.</p>
+<p><strong>Arco Longo:</strong> Um arco longo tem uma haste de até dois metros de comprimento e é projetado para ser disparado a pé. Um arco longo não pode ser usado a cavalo.</p>
+<p><strong>Arco Recurvo:</strong> Um arco recurvo, ou composto, é feito de uma combinação laminada de madeira, tendão, chifre e às vezes até osso. Quando encordoado, os braços do arco, inclinados para a frente, lhe dão um formato característico, permitindo que seja tão forte quanto um arco longo, mas sem o comprimento. Arcos recurvos são usados principalmente por arqueiros montados e nômades, já que o tamanho reduzido significa que ele não se prende na montaria de onde é disparado.</p>
+<p><strong>Azagaia:</strong> A azagaia é uma arma semelhante a uma lança, com uma cabeça estreita e pontiaguda, projetada para ser arremessada a curtas distâncias. Quem arremessa uma azagaia pode usar <em>Prender Arma</em> como Manobra de Combate contra um escudo que a apare. Nessa circunstância, o escudo preso não pode ser usado até que a azagaia seja removida (o que leva uma rodada).</p>
+<p><strong>Besta Leve:</strong> Um arco mecânico simples, a besta leve muitas vezes é usada em pequenos exércitos que não têm treinamento em outros tipos de armas de longa distância. Ela pode ser segurada com uma mão e recarregada com a outra, o que faz dela uma boa arma para a infantaria. O Modificador de Dano de um Aventureiro nunca é aplicado quando ele está usando uma besta leve.</p>
+<p><strong>Besta Pesada:</strong> Semelhante em conceito à besta leve, esta versão é maior e reforçada com cintas de metal para suportar a imensa tração da corda. Muitas bestas pesadas vêm com um estribo de metal, para que o atirador possa usar o pé como alavanca, ou com uma manivela para puxar a corda grossa. O Modificador de Dano de um Aventureiro nunca é aplicado quando ele está usando uma besta pesada.</p>
+<p><strong>Boleadeira:</strong> Uma arma de arremesso composta de dois ou mais pesos amarrados entre si com pedaços de corda. Girada e solta, a boleadeira funciona enredando seu alvo nas cordas e inflige dano com os pesos que se enrolam. Ao contrário de outras armas de longa distância, a boleadeira não pode ser aparada por escudos. Só é possível esquivar-se dela.</p>
+<p><strong>Dardo:</strong> Um dardo se parece com uma flecha de cabeça mais longa e haste mais curta (geralmente com um pouco menos de meio metro de comprimento). Dardos raramente são a arma de um guerreiro e são encontrados nas mãos de caçadores de animais pequenos e de Aventureiros malandros.</p>
+<p><strong>Disco:</strong> Um disco é um disco achatado de pedra ou metal. Lançar o disco é um esporte antigo e uma demonstração de proeza física. No entanto, alguém que seja bom o bastante com um disco poderia facilmente rasgar a pele e despedaçar ossos com um arremesso forte.</p>
+<p><strong>Funda:</strong> Uma funda é uma longa tira de pano ou couro usada para lançar uma pedra ou projétil contra um alvo. É tão letal quanto um arco, capaz de ferir ou matar quem usa armadura pesada. Muitas fundas também têm uma bolsa ou almofada de couro costurada para segurar o projétil enquanto ganha velocidade. A distância de uma funda a torna útil contra arqueiros.</p>
+<p><strong>Funda de Haste:</strong> Uma funda simples montada na ponta de um cabo de madeira, a funda de haste é usada chicoteando a haste acima da cabeça para lançar sua carga. Embora não se iguale à funda em distância, pode ser usada para lançar pedras mais pesadas ou potes de óleo em chamas (ou outras substâncias nocivas) em arcos altos sobre muros e fortificações. Quando não está sendo usada como funda, a bolsa de couro e a corda podem ser enroladas no cabo e amarradas, transformando efetivamente a funda de haste em um bordão.</p>
+<p><strong>Rede:</strong> Uma rede pode ser lançada contra um oponente a até cinco metros. Por causa de seu tamanho envolvente, só é possível esquivar-se de uma rede arremessada, não apará-la.</p>
+<p><strong>Tridente:</strong> Veja o verbete em Armas de Combate Corpo a Corpo.</p>
+<p><strong>Zarabatana:</strong> Este é um tubo oco, geralmente feito de madeira ou osso, que expele um dardo minúsculo quando seu usuário sopra em uma das pontas. Como o dardo em si causa um dano desprezível, zarabatanas raramente são usadas sem algum tipo de veneno. O Modificador de Dano de um Aventureiro nunca é aplicado quando ele está usando uma zarabatana. Se for disparada contra alguém que use mais proteção do que roupas normais, ela exige a Manobra de Combate Contornar Armadura ou Escolher Local para atingir a carne.</p>
+<h5 id="armas-de-longa-distância"><a class="header" href="#armas-de-longa-distância">Armas de Longa Distância</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Arma</th><th>Dano</th><th>Modificador de Dano</th><th>Distância</th><th>Recarga</th><th>FOR/DES</th><th>Tamanho</th><th>Manobras de Combate</th><th>CAG</th><th>PA/PV</th><th>Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Adaga</td><td>1D4</td><td>S</td><td>10m</td><td>—</td><td>–/9</td><td>P</td><td>Empalar</td><td>—</td><td>4/6</td><td>30 PP</td></tr>
+<tr><td>Arbalesta</td><td>1D12</td><td>N</td><td>180m</td><td>4</td><td>10/9</td><td>C</td><td>Empalar, Fender</td><td>3</td><td>6/10</td><td>500 PP</td></tr>
+<tr><td>Arco curto</td><td>1D6</td><td>S</td><td>80m</td><td>1</td><td>9/11</td><td>G</td><td>Empalar</td><td>1</td><td>4/4</td><td>75 PP</td></tr>
+<tr><td>Arco longo</td><td>1D8</td><td>S</td><td>175m</td><td>1</td><td>13/11</td><td>E</td><td>Empalar</td><td>1</td><td>4/7</td><td>200 PP</td></tr>
+<tr><td>Arco recurvo</td><td>1D8</td><td>S</td><td>175m</td><td>1</td><td>13/11</td><td>E</td><td>Empalar</td><td>1</td><td>4/8</td><td>225 PP</td></tr>
+<tr><td>Azagaia</td><td>1D8</td><td>S</td><td>30m</td><td>—</td><td>5/9</td><td>E</td><td>Empalar, Prender Arma (Escudo)</td><td>1</td><td>3/8</td><td>20 PP</td></tr>
+<tr><td>Besta leve</td><td>1D8</td><td>N</td><td>100m</td><td>2</td><td>5/9</td><td>G</td><td>Empalar</td><td>1</td><td>4/5</td><td>150 PP</td></tr>
+<tr><td>Besta pesada</td><td>1D10</td><td>N</td><td>150m</td><td>3</td><td>7/9</td><td>E</td><td>Empalar, Fender</td><td>2</td><td>4/8</td><td>350 PP</td></tr>
+<tr><td>Boleadeira</td><td>1D4</td><td>S</td><td>15m</td><td>—</td><td>–/9</td><td>—</td><td>Enredar</td><td>—</td><td>2/2</td><td>10 PP</td></tr>
+<tr><td>Dardo</td><td>1D4</td><td>S</td><td>20m</td><td>—</td><td>–/9</td><td>P</td><td>Empalar</td><td>—</td><td>2/1</td><td>10 PP</td></tr>
+<tr><td>Disco</td><td>1D4+1</td><td>S</td><td>50m</td><td>—</td><td>–/9</td><td>G</td><td>Atordoar Local</td><td>—</td><td>2/3</td><td>30 PP</td></tr>
+<tr><td>Funda</td><td>1D8</td><td>S</td><td>200m</td><td>1</td><td>–/11</td><td>G</td><td>Atordoar Local</td><td>—</td><td>1/2</td><td>5 PP</td></tr>
+<tr><td>Funda de haste</td><td>2D6</td><td>S</td><td>100m</td><td>3</td><td>–/11</td><td>E</td><td>Atordoar Local</td><td>2</td><td>3/6</td><td>20 PP</td></tr>
+<tr><td>Machadinha</td><td>1D6</td><td>S</td><td>10m</td><td>—</td><td>7/11</td><td>P</td><td>Sangrar</td><td>1</td><td>3/6</td><td>25 PP</td></tr>
+<tr><td>Rede</td><td>—</td><td>N</td><td>2,5m</td><td>—</td><td>10/11</td><td>—</td><td>Enredar</td><td>3</td><td>2/20</td><td>200 PP</td></tr>
+<tr><td>Tridente</td><td>1D8</td><td>S</td><td>10m</td><td>—</td><td>10/7</td><td>G</td><td>Empalar</td><td>2</td><td>4/10</td><td>155 PP</td></tr>
+<tr><td>Zarabatana</td><td>—</td><td>N</td><td>15m</td><td>1</td><td>–/9</td><td>—</td><td>Empalar</td><td>—</td><td>1/4</td><td>30 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="munição-para-armas-de-longa-distância"><a class="header" href="#munição-para-armas-de-longa-distância">Munição para Armas de Longa Distância</a></h4>
+<p>A tabela a seguir lista tipos específicos de munição, quão resistentes eles podem ser, se pesam o bastante para ter um valor de CAG e seu custo. Observe que, a menos que um item tenha um (número) depois do nome, o preço listado é para uma única unidade.</p>
+<p><strong>Dardos de Zarabatana:</strong> Dardos de zarabatana são agulhas pequenas e finas ou pontas de flecha curtas em miniatura, que muitas vezes têm um tufo de penugem ou algodão na extremidade para aproveitar o sopro de ar em uma zarabatana. Não são projetados para causar dano, mas podem levar uma única dose de veneno a um alvo com bastante facilidade – se o atirador conseguir contornar a armadura dele, é claro.</p>
+<p><strong>Flecha de Pesca:</strong> Mais ferramenta do que arma, a flecha de pesca é uma flecha de cabeça fina com um conjunto de três pequenas farpas voltadas para trás, para fisgar e segurar um peixe que se debate. Ela também quase não tem empenagem (que atrapalha a propulsão debaixo d’água), mas sim um pequeno anel de metal no qual se pode amarrar uma corda ou barbante para recolher um peixe atingido. Usar flechas de pesca para apanhar peixes concede um bônus de +10% em Testes de Perícia de Sobrevivência.</p>
+<p><strong>Flecha de Ponta Larga:</strong> Embora uma flecha normal possa causar um belo ferimento, estas flechas têm superfícies de corte largas que infligem mais dano, à custa da distância. Usar uma flecha de ponta larga reduz em 25% a distância em que ela pode ser disparada, mas inflige dois pontos extras de dano em oponentes <strong><em>sem armadura</em></strong>.</p>
+<p><strong>Flecha de Sinalização:</strong> Nada feitas para o combate, as flechas de sinalização têm uma cabeça oca perfurada como um apito estridente. Quando disparada (de preferência para o alto), a flecha gira em espiral e emite um uivo distinto e penetrante que pode ser ouvido em um dia claro a até cinco quilômetros. Se for realmente disparada contra um alvo, a flecha tem uma penalidade de –20% para acertar e causa metade do dano se for bem-sucedida.</p>
+<p><strong>Flechas Perfurantes:</strong> Estas flechas são a munição mais usada no jogo. Têm pontas estreitas em forma de cravo. Embora não sejam tão simples de fazer quanto projéteis de funda, são muito mais populares por suas múltiplas utilidades.</p>
+<p><strong>Projéteis de Funda:</strong> Peças ovais de pedra ou chumbo que podem alcançar velocidade e precisão surpreendentes quando lançadas por um usuário hábil. Os projéteis podem ser recuperados com bastante facilidade, e a maioria pode até ser martelada ou rolada de volta a uma forma utilizável com pouco esforço (já que o chumbo amolece quando levemente aquecido).</p>
+<p><strong>Virotes de Arbalesta:</strong> Feitos de madeira de lei revestida de metal, mais ou menos da grossura do polegar de um homem, os virotes de arbalesta têm pesadas pontas de metal que lembram um estilete ou uma adaga. Usam uma pequena empenagem de aves de penas cerosas e são notavelmente precisos, ainda que apenas por causa da enorme força com que são disparados.</p>
+<p><strong>Virotes de Besta:</strong> Simples e robustos, os virotes são flechas em miniatura com empenagem menor, projetada para conduzir o virote com a força existente em vez de mantê-lo no ar. Eles tendem a ter cabeças de metal mais finas e compactas, para penetrar mais fundo com o impacto, mas alguns têm as cabeças de caça mais largas comumente vistas em flechas. Os virotes tendem a ser mais grossos que as flechas e são comprados para um tipo específico de besta – de pulso, leve, média ou pesada.</p>
+<h5 id="munição-para-armas-de-longa-distância-1"><a class="header" href="#munição-para-armas-de-longa-distância-1">Munição para Armas de Longa Distância</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Munição</th><th>PA/PV</th><th>CAG</th><th>Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Dardos de zarabatana (10)</td><td>1/1</td><td>—</td><td>2 PP</td></tr>
+<tr><td>Flecha com ponta de madeira</td><td>1/1</td><td>—</td><td>2 PC</td></tr>
+<tr><td>Flecha de pesca</td><td>1/2</td><td>—</td><td>2 PC</td></tr>
+<tr><td>Flecha de ponta larga (10)</td><td>1/1</td><td>—</td><td>2 PP</td></tr>
+<tr><td>Flecha de sinalização</td><td>1/1</td><td>—</td><td>3 PC</td></tr>
+<tr><td>Flecha perfurante (10)</td><td>1/1</td><td>—</td><td>1 PP</td></tr>
+<tr><td>Projéteis de funda (10)</td><td>1/1</td><td>—</td><td>5 PC</td></tr>
+<tr><td>Virotes de arbalesta (10)</td><td>1/2</td><td>1</td><td>5 PP</td></tr>
+<tr><td>Virotes de besta (10)</td><td>1/1</td><td>—</td><td>2 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="usando-armas-de-longa-distância-em-combate-corpo-a-corpo"><a class="header" href="#usando-armas-de-longa-distância-em-combate-corpo-a-corpo">Usando Armas de Longa Distância em Combate Corpo a Corpo</a></h4>
+<p>Assim como as armas de Combate Corpo a Corpo não são projetadas para serem arremessadas, a maioria das armas de longa distância geralmente não é projetada para ser usada em Combate Corpo a Corpo. Às vezes, porém, os Aventureiros ficarão sem opção a não ser golpear alguém com a coronha de uma besta ou apunhalar um inimigo com uma flecha…</p>
+<p>Se usada em Combate Corpo a Corpo, uma arma de projétil ou sua munição geralmente é tratada como uma arma improvisada. Use a perícia de combate mais aplicável que o Aventureiro tiver, mas aplique um modificador de –2 a qualquer dano obtido, refletindo o uso inadequado da arma.</p>
+<h2 id="comida-e-hospedagem"><a class="header" href="#comida-e-hospedagem">Comida e Hospedagem</a></h2>
+<p>Mercadores, exploradores e Aventureiros raramente podem esperar dormir em suas próprias camas todas as noites, isso se tiverem casa. Os itens a seguir, portanto, ilustram o custo de vida para quem está sempre na estrada.</p>
+<h5 id="comida-e-hospedagem-1"><a class="header" href="#comida-e-hospedagem-1">Comida e Hospedagem</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th style="text-align: center">Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Hospedagem, ruim</td><td style="text-align: center">2 PC</td></tr>
+<tr><td>Hospedagem, média</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Hospedagem, superior</td><td style="text-align: center">5 PP</td></tr>
+<tr><td>Comida e bebida, ruim, 1 dia</td><td style="text-align: center">1 PC</td></tr>
+<tr><td>Comida e bebida, média, 1 dia</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Comida e bebida, superior, 1 dia</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Rações de viagem, 1 dia</td><td style="text-align: center">5 PC</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="itens-gerais"><a class="header" href="#itens-gerais">Itens Gerais</a></h2>
+<p>Os itens a seguir, embora anunciados como gerais, cobrem uma variedade de coisas específicas, além das necessidades do dia a dia de aventuras. Alguns são mais úteis que outros, mas Aventureiros engenhosos conseguirão encontrar um uso para praticamente qualquer um dos itens listados na tabela Itens Gerais a seguir.</p>
+<p>Cada item tem uma descrição que indica quaisquer detalhes ou efeitos de jogo. A coluna Culturas indica que Antecedentes Culturais têm <em>maior probabilidade</em> de ter acesso ao item – embora isso seja oferecido apenas como orientação. Se um item não tem valor de CAG, ele é leve o bastante para ser desprezível quando carregado.</p>
+<h5 id="itens-gerais-1"><a class="header" href="#itens-gerais-1">Itens Gerais</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>Descrição</th><th style="text-align: center">Culturas</th><th style="text-align: center">CAG</th><th style="text-align: center">Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Aljava</td><td>Aljavas geralmente podem conter até 30 flechas ou virotes de besta.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Ampulheta</td><td>Este tubo de vidro curvo, especialmente soprado e montado em uma armação de madeira ou latão, é cheio de areia fina que leva exatamente uma hora para passar. Frágil e facilmente perturbada, a ampulheta é um equipamento importante para alquimistas e magos, que precisam acompanhar os tempos de reação e aplicação para anotações futuras e possíveis ajustes.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">20 PP</td></tr>
+<tr><td>Anzol</td><td>Um pequeno gancho de metal usado para apanhar peixes. Este item permite que um Aventureiro use sua perícia Sobrevivência para apanhar um peixe sem sofrer uma penalidade no teste.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">2 LC</td></tr>
+<tr><td>Calço de porta</td><td>Esta cunha de metal serrilhado tem mais ou menos o comprimento da mão de um homem, com ranhuras muito ásperas ao longo de dois de seus lados. É usada sob uma porta de madeira para impedir que ela se abra. São necessárias duas Ações de Combate para posicionar e martelar um calço de porta mas, depois que ele morde a porta e se agarra ao chão, a porta fica imóvel, exceto com um teste de Musculatura para abri-la (com uma penalidade de –20%).</td><td style="text-align: center">Civilizado</td><td style="text-align: center">2</td><td style="text-align: center">5 PP</td></tr>
+<tr><td>Cera, bloco</td><td>Usada por várias razões em várias profissões, a cera de abelha é muito parecida com a corda, no sentido de que muitos Aventureiros encontram maneiras inventivas de usá-la. Ladrões prensam chaves nela para fazer falsificações eficazes, magos podem precisar dela para selar poções ou frascos de componentes, e assim por diante.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">2 PC</td></tr>
+<tr><td>Chamariz/apito para animais</td><td>Um pequeno apito ou instrumento de madeira, osso ou até metal, usado para produzir sons atraentes no estilo próprio de um animal. Comumente usados por caçadores para atrair presas, ou por batedores para trocar sinais de maneira não verbal, os chamarizes raramente são maiores que um palmo. Qualquer Aventureiro que use um chamariz para caçar pode somar +10% à sua perícia Sobrevivência para fins de caça.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Códice</td><td>Um volume encadernado de 100 folhas de papiro ou pergaminho. O preço é de um códice em branco; códices contendo o saber dos sábios são consideravelmente mais caros.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">60 PP</td></tr>
+<tr><td>Corda, 10m</td><td>Um equipamento essencial para um Aventureiro, uma corda padrão pode suportar o peso de 50 CAG ou 50 de TAM, ou qualquer combinação dos dois.</td><td style="text-align: center">Todas</td><td style="text-align: center">2</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Corda de seda</td><td>Mais leve, mais forte e menos abrasiva para a pele, a corda de seda é superior ao cânhamo trançado em quase tudo. Como sua prima mais comum, vem em comprimentos de 10 metros, mas pode suportar 60 CAG ou 60 de TAM, ou qualquer combinação dos dois. A corda de seda exige mais nós para poder ser usada em escaladas, o que a encurta em quatro metros.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">75 PP</td></tr>
+<tr><td>Corrente, 2m</td><td>Corrente de bronze ou ferro com elos tradicionais. Tem 8 PA e 8 PV por elo e aplica uma penalidade de –30% a qualquer teste de Musculatura para quebrá-la com força bruta. Se usada como arma, inflige 1D6 de dano.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">2</td><td style="text-align: center">40 PP</td></tr>
+<tr><td>Escada de corda, 3m</td><td>Feita de corda, com degraus de corda ou madeira (aumente a CAG para 5 com degraus de madeira), uma escada de corda fornece um bônus de +20% (+30% com degraus de madeira) a testes de Atletismo quando usada para escalar.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">4</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Ferramentas de ofício</td><td>Uma pequena bolsa contendo ferramentas portáteis apropriadas a um ofício específico. Essas ferramentas são o mínimo necessário para praticar o ofício sem uma penalidade na perícia. Um conjunto de ferramentas de ofício só é útil para um ofício – um Aventureiro deve comprar mais conjuntos de ferramentas para quaisquer ofícios adicionais.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">2</td><td style="text-align: center">75 PP</td></tr>
+<tr><td>Gadanha</td><td>Principalmente uma ferramenta para a colheita de grãos, uma gadanha pode ser posta a trabalhar como arma quando necessário. Se usada como arma, é considerada uma bisarma (empunhada com uma penalidade de –10%).</td><td style="text-align: center">Bárbaro, Civilizado</td><td style="text-align: center">2</td><td style="text-align: center">30 PP</td></tr>
+<tr><td>Gancho de escalada</td><td>Amarrado a uma corda, pode ser lançado a uma altura em metros de até metade da FOR de quem o lança, com um teste de Atletismo. Suporta o peso de 50 CAG ou 50 de TAM, ou qualquer combinação dos dois.</td><td style="text-align: center">Bárbaro, Civilizado</td><td style="text-align: center">—</td><td style="text-align: center">5 PP</td></tr>
+<tr><td>Garrafa de vidro</td><td>Capaz de conter um litro de líquido. O vidro pode ser transparente ou opaco, sem custo extra.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">—</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Gazuas</td><td>Um item que nenhum ladrão que se preze dispensaria, as gazuas permitem que um Aventureiro use sua perícia Mecanismos para arrombar uma fechadura. O Mestre pode atribuir penalidades ou bônus a esse teste com base nas circunstâncias específicas.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">—</td><td style="text-align: center">75 PP</td></tr>
+<tr><td>Instrumento musical</td><td>Qualquer instrumento musical de qualidade razoável custa cerca de 70 PP (uma flauta, um alaúde ou equivalente, por exemplo). Instrumentos maiores e de melhor qualidade custam múltiplos de 70 PP. Por exemplo, um alaúde de boa qualidade custaria 140 PP, e um violoncelo ou uma trompa baixa de qualidade razoável custaria o mesmo.</td><td style="text-align: center">Todas</td><td style="text-align: center">2</td><td style="text-align: center">70 PP</td></tr>
+<tr><td>Kit de curandeiro</td><td>Abastecido com ataduras, almofariz e pilão, cataplasmas, ferramentas de barbeiro, equipamento cirúrgico básico e tudo o mais de que um curandeiro precisa para praticar seu ofício na estrada, um kit de curandeiro é necessário para que um Aventureiro use a perícia Cura.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">150 PP</td></tr>
+<tr><td>Kit de escalada</td><td>Composto por um arnês de couro, vários pedaços curtos de corda, pítons e outras ferramentas diversas, um kit de escalada fornece um bônus de 20% a quaisquer Testes de Perícia de Atletismo feitos para escalar.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Kit de escrita</td><td>O kit de escrita básico contém vários frascos de tinta preta, além de pincéis, penas e canetas usados para caligrafia e cópia. A maior parte do kit é uma folha fina de madeira, com as mesmas dimensões de uma folha de papiro. Por um custo adicional, os kits de escrita também podem conter tintas de outras cores.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">45 PP</td></tr>
+<tr><td>Kit de pesca</td><td>Composto por vários anzóis, linha fina mas forte, uma vara desmontável e rolhas, o kit de pesca concede a um Aventureiro um bônus de +20% em seu teste de Sobrevivência para apanhar peixes.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">15 PP</td></tr>
+<tr><td>Kit de primeiros socorros</td><td>Um kit de primeiros socorros é composto principalmente de ataduras, torniquetes e compressas de ervas. Permite ao dono usar a perícia Primeiros Socorros sem penalidade. Um kit de primeiros socorros serve para cinco usos (quer o Teste de Perícia tenha sucesso, quer falhe) antes de se esgotar.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">—</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Laço/armadilha para animais</td><td>Usando uma mola espiral ou um peso e uma polia, o laço/armadilha para animais é projetado para apanhar animais pequenos, como lebres ou faisões, com força notável – possivelmente matando o animal com o puxão rápido do laço.</td><td style="text-align: center">Todas</td><td style="text-align: center">2</td><td style="text-align: center">7 PP</td></tr>
+<tr><td>Lanterna básica</td><td>A maioria das lanternas é feita de latão ou osso e usa uma aba de couro ou metal para proteger o pavio oleado ou encerado em seu interior. Uma lanterna básica fornece iluminação clara em um raio de três metros. Ela queima por duas horas com um frasco de óleo.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Lanterna com capuz</td><td>Uma lanterna com capuz é uma lanterna menor, sempre feita de bronze e latão, com um capuz de couro rígido que se abre em sua única abertura principal. Dentro dela há um anel de espelhos polidos que refletem a luz do óleo em chamas em um feixe concentrado que sai pela abertura quando o capuz é puxado para trás. O feixe de luz de uma lanterna com capuz se estende por 10 metros, mas tem apenas um metro de largura. Ela queima por uma hora com um frasco de óleo.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">12 PP</td></tr>
+<tr><td>Lanterna suspensa</td><td>Uma lanterna extremamente delicada e decorativa, feita de papel colorido e madeira fina, a lanterna suspensa é usada para lançar um brilho fraco, mas agradável, sobre uma área grande. A luz colorida de uma lanterna suspensa fornece iluminação difusa em um raio de até quatro metros. Ela queima por três horas com um frasco de óleo.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">14 PP</td></tr>
+<tr><td>Lente de aumento</td><td>Montada em um cabo ou em uma armação de arame para ser usada como óculos, esta peça de vidro polido de formato específico é usada para ampliar escritos, símbolos ou outras pistas minúsculas. Enquanto olha pela lente para qualquer coisa a até um metro de distância, o Aventureiro ganha um bônus de +25% em Percepção. No entanto, ele sofre uma penalidade de –15% em testes de Percepção relativos a todo o resto. Além disso, uma lente de aumento mantida imóvel e com luz suficiente do sol ou de outra fonte notável pode criar uma fonte de calor que inflama objetos inflamáveis.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">—</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Martelo</td><td>Útil de várias maneiras, o martelo é uma ferramenta que nenhum Aventureiro deveria dispensar. Se usado como arma, é tratado como uma clava (empunhada com uma penalidade de –10%). Martelos podem ser usados em objetos inanimados sem serem destruídos.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Mochila</td><td>Esta peça padrão do equipamento de aventura, presa às costas com duas alças, pode conter 20 CAG de equipamento. Há uma versão mais cara, com armação reforçada, que permite prender mais 5 CAG de equipamento nas laterais da mochila e custa 2 PP a mais.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">5/7 PP</td></tr>
+<tr><td>Navalha dobrável</td><td>O esteio das ferramentas de qualquer barbeiro, a navalha dobrável é o melhor instrumento para remover com esmero uma barba de três dias. Útil por várias razões, a navalha também pode ser usada para infligir ferimentos bem feios em carne exposta – infligindo 1D3 de dano ao acertar um Local de Acerto sem armadura. Uma armadura de qualquer tipo detém esse dano completamente e cega a lâmina consideravelmente. Fora o dano, uma navalha dobrável tem as mesmas estatísticas de uma adaga.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">—</td><td style="text-align: center">3 PP</td></tr>
+<tr><td>Odre</td><td>Uma bexiga forrada ou bolsa de couro costurada projetada para conter líquidos, com um bico de madeira ou osso em uma das pontas para servir. Um odre típico pode conter água suficiente para sustentar um Aventureiro por dois dias, mas também pode ser usado igualmente bem para conter vinho, veneno ou outros líquidos.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Óleo, frasco</td><td>Um único frasco de óleo é suficiente para abastecer uma lanterna básica por duas horas ou, se quebrado no chão e aceso, para manter um fogo pequeno por um minuto. O óleo é acondicionado em pequenas garrafas de cerâmica ou vidro, mas às vezes também pode ser encontrado em odres de couro encerado. Um odre não pode ser ‘quebrado’ como mencionado anteriormente – nem de propósito, nem por acidente.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Óleo gelatinoso</td><td>Misturar lentamente, ao longo de um período de tempo, serragem, giz ou raspas de casco ao óleo comum de lamparina pode acabar criando uma gelatina combustível muito útil para untar tochas e outros objetos que serão acesos mais tarde. Uma única faísca acende o óleo gelatinoso, que então queima como se fosse um frasco comum de óleo. Depois de untado em algo, o óleo gelatinoso permanece combustível por até uma semana antes de começar a perder sua potência.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">2</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Óleo para armas</td><td>Usado para manter a ferrugem e as manchas longe do precioso fio das armas de lâmina, o óleo para armas é extremamente fino e é feito principalmente da gordura derretida e dos óleos de peixes ou baleias. É relativamente inodoro e tem apenas um tom amarelado muito leve. É só um pouco mais inflamável que os óleos de cozinha, e uma única garrafa pode conservar dezenas de armas por semanas. Qualquer lâmina tratada com óleo para armas depois de ser usada em combate não sofrerá ferrugem ou manchas comuns por cerca de uma semana.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Pá</td><td>Uma pá pequena, às vezes com um cabo de madeira removível. Pode ser usada para cavar grandes quantidades de terra ou areia em relativamente pouco tempo, mas é quase inútil em pedra ou terra muito densa. Se usada como arma, é considerada uma clava (empunhada com uma penalidade de –20%).</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Papiro, folha</td><td>Uma folha de papiro é uma folha de papel fino e quebradiço útil para fazer anotações, desenhar mapas ou até decalcar uma superfície em relevo. É feita com muito trabalho a partir de juncos de papiro e é considerada um item de luxo pela maioria das pessoas comuns. Uma folha de papiro é quadrada, de meio metro por meio metro. Depois de escrita, uma folha de papiro pode ser ‘encerada’ para tornar a tinta resistente à água e à prova de borrões, embora isso também torne a folha mais inflamável, caso seja exposta a uma chama.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">—</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Pé de cabra</td><td>Acrescenta +10% a testes de Musculatura para forçar portas, tampas de caixão e coisas do tipo. Se usado como arma, é considerado uma clava (empunhada com uma penalidade de –10%).</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Pederneira e isca</td><td>A maneira mais rápida e fácil de acender uma fogueira: um Aventureiro com pederneira e isca pode acender uma fogueira em um minuto em condições normais, sem ter que fazer um teste de sua perícia Sobrevivência. Os Mestres podem querer impor penalidades se o Aventureiro estiver tentando acender uma fogueira sob vento forte ou chuva torrencial.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Pedra de moer</td><td>Um par de pedras de moer manuais que pode ser carregado com especiarias, grãos e minerais a serem transformados em pó. Pedras de moer são úteis para que alquimistas, curandeiros, xamãs e magos tenham uma fonte de seus variados ingredientes na estrada. O processo de moagem leva menos que alguns minutos para a maioria das substâncias, mas pode levar horas para pedras preciosas ou outros materiais extremamente densos.</td><td style="text-align: center">Todas</td><td style="text-align: center">2</td><td style="text-align: center">8 PP</td></tr>
+<tr><td>Picareta de mineração</td><td>Uma picareta de mineração permite que seu usuário abra caminho pela rocha (ainda que lentamente). Se usada como arma, é considerada uma clava (empunhada com uma penalidade de –20%). Picaretas de mineração podem ser usadas em objetos inanimados sem serem destruídas.</td><td style="text-align: center">Bárbaro, Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">35 PP</td></tr>
+<tr><td>Rede de pesca</td><td>Uma rede de fibras trançadas, com pesos, de dois metros por dois metros, projetada para ser jogada em água parada ou corrente para apanhar peixes, crustáceos e afins, para comer. São necessários 3D10 minutos para usar a rede corretamente, mas ela acrescenta um bônus de +25% à perícia Sobrevivência do Aventureiro para fins de apanhar comida dessa forma.</td><td style="text-align: center">Todas</td><td style="text-align: center">4</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Remo dobrável</td><td>Uma peça de metal articulada com uma extremidade larga de madeira que se abre até meio metro de comprimento, o remo dobrável dá +5% à perícia Remo graças ao seu projeto leve e habilmente elaborado. Quando usado em combate, o remo dobrável funciona como uma clava (com uma penalidade de –10%).</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">2</td><td style="text-align: center">5 PP</td></tr>
+<tr><td>Saco de dormir</td><td>Inclui um cobertor e um forro acolchoado, geralmente carregado bem enrolado e amarrado com um metro de cordão de couro.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Saco grande</td><td>Um saco largo de couro ou lona, capaz de conter 10 CAG de equipamento.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Saco pequeno</td><td>Um saco pequeno pode conter 5 CAG de equipamento.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">2 PC</td></tr>
+<tr><td>Serra de mão</td><td>Este pedaço comprido de metal martelado foi afiado para ter um fio denteado e serrilhado, perfeito para rasgar madeira, e é preso a um cabo envolto em couro. Com golpes suficientes para a frente e para trás, a serra de mão pode cortar madeira a uma taxa de 1D4 Pontos de Vida por rodada – ignorando os PA do objeto de madeira. Se usada como arma improvisada, pode servir como uma espada curta rústica (com uma penalidade de –15%), mas provavelmente nunca mais poderá ser usada como serra.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Sinete</td><td>Muitas vezes embutidos em joias, como um anel ou colar, os sinetes são gravados com um brasão ou marca que identifica o dono. São usados para prensar a cera que fecha cartas, rolos ou outros objetos semelhantes. Reconhecer o sinete de uma família, guilda ou culto específico exige um Teste de Perícia de Saber (Regional) (modificado como o Mestre achar adequado).</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">—</td><td style="text-align: center">100 PP</td></tr>
+<tr><td>Solas silenciosas</td><td>Pequenas camadas de pele e seda amarradas sob os sapatos ou botas do usuário, as solas silenciosas reduzem de forma notável o ruído dos passos. Embora sejam mais pesadas do que parecem, reduzindo o movimento de quem as usa em um metro por movimento, são excepcionalmente silenciosas e acrescentam +10% a Furtividade para fins de movimento silencioso.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">12 PP</td></tr>
+<tr><td>Talha de polias</td><td>Um mecanismo de polias e contrapesos útil para construir armadilhas, içar itens pesados e assim por diante. Acrescenta um bônus de +10% a testes de Mecanismos para fazer ou desarmar armadilhas grandes e é necessário para alguns testes de Engenharia.</td><td style="text-align: center">Civilizado</td><td style="text-align: center">1</td><td style="text-align: center">15 PP</td></tr>
+<tr><td>Tenda, 4 pessoas</td><td>Esta tenda dobrável de couro de animal ou tecido pode ser montada em poucos minutos e mantém secas até quatro pessoas de tamanho humano. Não é excepcionalmente confortável, e é por isso que tantos Aventureiros investem em bons sacos de dormir e roupas quentes para viagens longas.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">2</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Tenda, 8 pessoas</td><td>Sustentada por cinco estacas que devem ser cravadas firmemente no chão, esta tenda pode ser montada por dois homens em pouco menos de uma hora. Uma vez erguida corretamente, até oito indivíduos de tamanho humano podem dormir dentro dela sem temer a maioria das condições climáticas normais.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">5</td><td style="text-align: center">50 PP</td></tr>
+<tr><td>Tintura colorida</td><td>Usada para colorir temporariamente roupas, cabelos ou até a pele, a tintura vem em uma pasta grossa que deve ser colocada às colheradas em uma mistura de água e vinagre para se diluir corretamente. Qualquer objeto tingido adquire a nova cor, mas ela acaba desbotando ou saindo na lavagem depois de 1D6 semanas.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">1</td><td style="text-align: center">13 PP</td></tr>
+<tr><td>Tocha, 1 hora</td><td>Uma tocha tem uma das pontas envolta em pano e mergulhada em piche ou em uma substância inflamável semelhante. Pode ser acesa com pederneira e isca em uma rodada e queima por uma hora. Uma tocha ilumina um raio de três metros. Se usada como arma, é considerada uma clava (empunhada com uma penalidade de –10%), exceto que não inflige dano normal – em vez disso, inflige 1D4 de dano de fogo, e uma falha crítica ou um acerto crítico também apaga a tocha.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">4 PC</td></tr>
+<tr><td>Tocha, 6 horas</td><td>Igual à tocha de 1 hora, mas tratada com materiais de maior duração.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">8 PC</td></tr>
+<tr><td>Tocha à prova d’água</td><td>Igual à tocha de 1 hora, mas os materiais são tratados com produtos químicos inflamáveis e que repelem a água, de modo que, mesmo molhada, a tocha ainda acende. No entanto, ela não queima debaixo d’água.</td><td style="text-align: center">Bárbaro, Civilizado, Nômade</td><td style="text-align: center">—</td><td style="text-align: center">2 PP</td></tr>
+<tr><td>Vara, 3m</td><td>Uma vara comprida tem muitas utilidades para um Aventureiro, desde testar a firmeza do chão à sua frente até servir como uma canga rústica.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+<tr><td>Vela, 1 hora</td><td>Uma vela pequena e curta que queima por uma hora antes de esgotar seu combustível. Originalmente usada por mineradores para marcar a passagem do tempo enquanto estavam debaixo da terra, foi adotada por muitos Aventureiros para o mesmo fim. Uma vela ilumina um raio de um metro. Qualquer vento mais forte que uma leve brisa apaga uma vela.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">1 PC</td></tr>
+<tr><td>Vela, 2 horas</td><td>Igual à vela de 1 hora, mas de queima mais lenta.</td><td style="text-align: center">Todas</td><td style="text-align: center">—</td><td style="text-align: center">3 PC</td></tr>
+<tr><td>Vela, 6 horas</td><td>Igual à vela de 1 hora, mas de queima mais lenta.</td><td style="text-align: center">Todas</td><td style="text-align: center">1</td><td style="text-align: center">1 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="montarias-e-animais-de-carga"><a class="header" href="#montarias-e-animais-de-carga">Montarias e Animais de Carga</a></h2>
+<p>Um bom cavalo é um bem precioso; uma boa vaca ou um bom boi podem ser igualmente valiosos, dependendo de como o dono ganha a vida.</p>
+<h5 id="montarias-e-animais-de-carga-1"><a class="header" href="#montarias-e-animais-de-carga-1">Montarias e Animais de Carga</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Animal</th><th style="text-align: center">Custo</th><th style="text-align: center">CAG Carregada</th></tr>
+</thead>
+<tbody>
+<tr><td>Asno/Mula</td><td style="text-align: center">125 PP</td><td style="text-align: center">30</td></tr>
+<tr><td>Jumento</td><td style="text-align: center">200 PP</td><td style="text-align: center">40</td></tr>
+<tr><td>Cavalo de Carroça</td><td style="text-align: center">250 PP</td><td style="text-align: center">45</td></tr>
+<tr><td>Cavalo de Arado</td><td style="text-align: center">400 PP</td><td style="text-align: center">70</td></tr>
+<tr><td>Cavalo de Montaria de Qualidade Ruim</td><td style="text-align: center">350 PP</td><td style="text-align: center">40</td></tr>
+<tr><td>Cavalo de Montaria de Qualidade Razoável</td><td style="text-align: center">400 PP</td><td style="text-align: center">50</td></tr>
+<tr><td>Cavalo de Montaria de Boa Qualidade</td><td style="text-align: center">450 PP</td><td style="text-align: center">60</td></tr>
+<tr><td>Cavalo de Guerra</td><td style="text-align: center">500 PP</td><td style="text-align: center">80</td></tr>
+<tr><td>Boi/Bisão</td><td style="text-align: center">200 PP</td><td style="text-align: center">70</td></tr>
+<tr><td>Vaca</td><td style="text-align: center">150 PP</td><td style="text-align: center">50</td></tr>
+<tr><td>Galinhas (meia dúzia)</td><td style="text-align: center">6 PP</td><td style="text-align: center">—</td></tr>
+<tr><td>Patos (meia dúzia)</td><td style="text-align: center">10 PP</td><td style="text-align: center">—</td></tr>
+<tr><td>Gansos (meia dúzia)</td><td style="text-align: center">15 PP</td><td style="text-align: center">—</td></tr>
+<tr><td>Porco</td><td style="text-align: center">50 PP</td><td style="text-align: center">25</td></tr>
+<tr><td>Cabra</td><td style="text-align: center">50 PP</td><td style="text-align: center">25</td></tr>
+<tr><td>Falcão (ou ave de rapina treinada semelhante)</td><td style="text-align: center">400 PP</td><td style="text-align: center">—</td></tr>
+</tbody>
+</table>
+</div>
+<p>A quantidade normal que o animal pode carregar sem ficar sobrecarregado é dada na coluna CAG Carregada. Assim como os Aventureiros, montarias e animais de carga podem ficar sobrecarregados se esse número for excedido, sofrendo uma penalidade de –20% em testes de perícia e de Fadiga. Nenhum animal pode carregar mais que o dobro do valor de CAG Carregada.</p>
+<h2 id="transporte"><a class="header" href="#transporte">Transporte</a></h2>
+<p>Seja próprio ou alugado conforme a necessidade, o transporte básico (que não seja uma montaria ou um animal de carga) precisa ser considerado ao viajar longas distâncias.</p>
+<h5 id="transporte-1"><a class="header" href="#transporte-1">Transporte</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Transporte</th><th style="text-align: center">Custo de Compra ou Custo por Quilômetro</th></tr>
+</thead>
+<tbody>
+<tr><td>Biga</td><td style="text-align: center">600 PP</td></tr>
+<tr><td>Carreta</td><td style="text-align: center">75 PP</td></tr>
+<tr><td>Carroça</td><td style="text-align: center">300 PP</td></tr>
+<tr><td>Viagem (a cavalo de posta)</td><td style="text-align: center">20 PP por quilômetro</td></tr>
+<tr><td>Viagem (de carroça)</td><td style="text-align: center">5 PP por quilômetro</td></tr>
+<tr><td>Viagem (de carruagem)</td><td style="text-align: center">15 PP por quilômetro</td></tr>
+<tr><td>Viagem (de navio)</td><td style="text-align: center">10 PP por quilômetro</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="suprimentos-para-montaria-e-animais"><a class="header" href="#suprimentos-para-montaria-e-animais">Suprimentos para Montaria e Animais</a></h3>
+<p>A tabela Suprimentos para Montaria e Animais mostra vários itens e suprimentos que os Aventureiros podem achar muito úteis ao lidar com animais (como os encontrados no capítulo Feras e Seguidores deste livro), quanto eles pesam em CAG e seu custo geral de mercado.</p>
+<h5 id="suprimentos-para-montaria-e-animais-1"><a class="header" href="#suprimentos-para-montaria-e-animais-1">Suprimentos para Montaria e Animais</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Item</th><th>Descrição</th><th style="text-align: center">CAG</th><th style="text-align: center">Custo</th></tr>
+</thead>
+<tbody>
+<tr><td>Aguilhão</td><td>Uma peça de marfim, osso ou madeira de cabo grosso com um gancho arredondado e uma ponta de espetar, o aguilhão é como uma chibata para animais de pele mais grossa, como répteis, paquidermes, rinocerontes e afins.</td><td style="text-align: center">1</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Alforje</td><td>Um par de bolsas de lona, couro ou pano projetado para ser colocado sobre os ombros ou flancos de uma montaria, para que ela carregue mais equipamentos ou mercadorias para o dono. Um alforje pode carregar 15 CAG de peso.</td><td style="text-align: center">2</td><td style="text-align: center">20 PP</td></tr>
+<tr><td>Chibata</td><td>A chibata é uma peça de madeira, osso ou metal com uma tira de couro dobrada na ponta. É usada para forçar uma montaria a se esforçar mais. Estimular o movimento com o ‘estalo’ ardido e barulhento de uma chibata nos quartos traseiros de uma montaria às vezes pode trazer velocidades maiores. Em termos de jogo, isso permite que um cavaleiro faça um Teste de Perícia de Montaria adicional para aumentar a velocidade, embora só possa fazer isso por três turnos seguidos antes que a montaria fique insensível ou irritada.</td><td style="text-align: center">—</td><td style="text-align: center">15 PP</td></tr>
+<tr><td>Chicote de condutor</td><td>Uma vara de madeira fina e flexível com um pedaço longo e fino de corda revestida de resina ou couro trançado na ponta, o chicote de condutor é usado para fustigar os flancos dos animais de tração a partir do banco do condutor de uma carroça, carruagem ou carreta. É usado para obter velocidades maiores de toda a parelha. Em termos de jogo, isso permite que um condutor faça um Teste de Perícia de Condução adicional para aumentar a velocidade, mas ele só pode fazer isso por um número de turnos seguidos igual ao número de animais de tração atrelados ao veículo antes que a parelha se acostume.</td><td style="text-align: center">—</td><td style="text-align: center">25 PP</td></tr>
+<tr><td>Ferraduras</td><td>Peças de metal comuns pregadas na parte de baixo dos cascos dos animais, as ferraduras são projetadas para evitar que pedras afiadas e cascalho lasquem ou rachem um casco. Montarias com cascos que não tenham ferraduras precisam descansar com mais frequência para que os detritos sejam removidos, o que impõe uma penalidade de –10% aos tempos de viagem por qualquer tipo de terreno rochoso ou pedregoso.</td><td style="text-align: center">1</td><td style="text-align: center">10 PP</td></tr>
+<tr><td>Forragem/rações para montaria (por dia)</td><td>Seja um suprimento de papa de milho e aveia para um garanhão, sardinhas para um leão-marinho ou uma águia-pescadora, ou nacos de carne crua de cavalo para um grifo, esta categoria cobre as rações de estrada necessárias para manter uma montaria saudável e forte. Se não levarem forragem adicional, os Aventureiros precisarão fazer testes adicionais de Sobrevivência ou Rastreamento toda semana para evitar que suas montarias fiquem doentes ou rebeldes.</td><td style="text-align: center">1</td><td style="text-align: center">5 PC</td></tr>
+<tr><td>Freio e cabresto</td><td>Uma peça curta de couro ou metal colocada na boca de uma montaria e presa a um par de rédeas de couro ou corrente, para permitir que o cavaleiro ou condutor guie o animal. Embora não ofereça nenhum bônus a testes de Montaria ou Condução, <em>não</em> ter freio e cabresto em uma montaria quando um Aventureiro obtém uma Falha Crítica em um desses testes pode ser catastrófico (a critério do Mestre).</td><td style="text-align: center">1</td><td style="text-align: center">15 PP</td></tr>
+<tr><td>Kit de falcoeiro</td><td>Este kit inclui uma grossa luva ou manopla de couro com uma corda costurada, para prender um falcão ou gavião de caça quando em repouso. Inclui também um capuz de couro ou madeira que se ajusta sobre os olhos e os ouvidos da ave, para manter o animal calmo antes de soltá-lo para cumprir suas tarefas. Qualquer um que tente fazer Testes de Perícia de Ofício (Falcoaria) sem um kit de falcoeiro completo sofre uma penalidade de –10% em seu Teste de Perícia.</td><td style="text-align: center">1</td><td style="text-align: center">30 PP</td></tr>
+<tr><td>Sela de carga</td><td>Basicamente uma sela de montaria com dois conjuntos de alforjes presos e uma armação de madeira adicional para mercadorias, onde um cavaleiro normalmente se sentaria. A sela de carga pode carregar impressionantes 40 CAG de peso, mas não deixa espaço para um cavaleiro.</td><td style="text-align: center">5</td><td style="text-align: center">65 PP</td></tr>
+<tr><td>Sela de guerra</td><td>A mais pesada das selas, a sela de guerra tem um arção dianteiro elevado e o encosto acolchoado para apoiar um cavaleiro com armadura e várias fivelas adicionais para prender a barda. Usar uma sela de guerra inflige um nível de Fadiga a cada oito horas completas de uso, mas ela acrescenta +10% a quaisquer Testes de Perícia de Montaria feitos durante o combate ou ao resistir a um Empurrão.</td><td style="text-align: center">4</td><td style="text-align: center">90 PP</td></tr>
+<tr><td>Sela de montaria</td><td>A forma mais comum de sela de couro e o estilo que a maioria dos cavaleiros prefere para viagens longas. Embora não ofereça nenhum bônus a Testes de Perícia de Montaria, montar um cavalo a qualquer velocidade acima de um passo rápido sem uma delas impõe uma penalidade de –10% em Montaria.</td><td style="text-align: center">3</td><td style="text-align: center">60 PP</td></tr>
+<tr><td>Sela de voo</td><td>Uma sela especializada projetada para animais com asas, como grifos e touros celestes, indispensável para a cavalaria aérea. A sela de voo tem estribos adicionais para as coxas que mantêm o cavaleiro preso ao animal enquanto ele voa. As tiras são difíceis de soltar em movimento – exigindo um teste de Mecanismos com +10% para fazer isso em combate.</td><td style="text-align: center">3</td><td style="text-align: center">100 PP</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<ol class="footnote-definition">
+<li id="footnote-2">
+<p>Esta arma não sofre penalidade quando arremessada. <a href="#fr-2-1">↩</a> <a href="#fr-2-2">↩2</a> <a href="#fr-2-3">↩3</a> <a href="#fr-2-4">↩4</a> <a href="#fr-2-5">↩5</a> <a href="#fr-2-6">↩6</a> <a href="#fr-2-7">↩7</a></p>
+</li>
+<li id="footnote-1">
+<p>Esta arma pode ser firmada contra uma carga. <a href="#fr-1-1">↩</a> <a href="#fr-1-2">↩2</a> <a href="#fr-1-3">↩3</a> <a href="#fr-1-4">↩4</a></p>
+</li>
+<li id="footnote-3">
+<p>Esta arma pode Aparar armas de longa distância. <a href="#fr-3-1">↩</a> <a href="#fr-3-2">↩2</a> <a href="#fr-3-3">↩3</a> <a href="#fr-3-4">↩4</a></p>
+</li>
+</ol>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../pt-BR/4_Sistema_de_Jogo.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../pt-BR/6_Combat.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../pt-BR/4_Sistema_de_Jogo.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../pt-BR/6_Combat.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

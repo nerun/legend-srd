@@ -1,0 +1,899 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>✅ Sistema de Jogo - Legend SRD</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="shortcut icon" href="../favicon-ff59890b.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../custom-a18d898f.css">
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "rust";
+            window.path_to_searchindex_js = "../searchindex-ed8b9a60.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-9120b06c.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Legend SRD</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/nerun/legend-srd" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="4-sistema-de-jogo"><a class="header" href="#4-sistema-de-jogo">4. Sistema de Jogo</a></h1>
+<p>Este capítulo fornece uma série de regras para diferentes circunstâncias de jogo que Aventureiros e Mestres enfrentarão de tempos em tempos. Algumas circunstâncias podem ocorrer uma única vez; outras serão mais frequentes.</p>
+<h2 id="ação-e-tempo"><a class="header" href="#ação-e-tempo">Ação e Tempo</a></h2>
+<p>A ação acontece em várias escalas de tempo diferentes, de acordo com o estágio da história e a natureza da ação. Uma luta, por exemplo, acontece em Rodadas de Combate, uma escala de tempo detalhada que permite jogar a anatomia do combate e aplicar seus efeitos apropriadamente. No entanto, outras ações e atividades não precisam ser medidas de maneira tão detalhada; vasculhar um cômodo, por exemplo, pode levar vários minutos, e viajar entre duas cidades pode levar dias. O tempo é normalmente abstraído em escalas úteis que fazem avançar a história dos Aventureiros, mantêm as coisas em movimento e concentram a atenção no que é mais importante. Em uma luta, por exemplo, é importante saber quem está ferido, onde e com que gravidade, portanto é crucial acompanhar o tempo em detalhe. No entanto, para viajar entre duas cidades, por uma estrada conhecida e com poucos perigos, basta dizer ‘Vocês levam três dias para ir de A a B’.</p>
+<h3 id="escalas-de-tempo"><a class="header" href="#escalas-de-tempo">Escalas de Tempo</a></h3>
+<p>As principais escalas de tempo, e que ações e movimentos podem ser realizados nelas, são as seguintes: <em>Rodadas de Combate, Tempo Local e Tempo Estratégico.</em></p>
+<h4 id="rodadas-de-combate"><a class="header" href="#rodadas-de-combate">Rodadas de Combate</a></h4>
+<p>Tratada com mais detalhes no capítulo Combate, uma Rodada de Combate representa cinco segundos de tempo de jogo. Em uma Rodada de Combate, um Aventureiro pode:</p>
+<ol>
+<li>Agir um certo número de vezes, dependendo de suas Ações de Combate disponíveis.</li>
+<li>Mover-se uma distância, geralmente um número de metros, igual ao seu Movimento (veja a seção Movimento).</li>
+</ol>
+<p>Quando uma Rodada de Combate termina, outra pode começar, dependendo do estado dos combatentes, ou o tempo pode passar para o Tempo Local (veja a seção seguinte) para tratar de coisas como primeiros socorros ou cura.</p>
+<p>Embora as Rodadas de Combate sejam usadas principalmente para medir lutas entre os Aventureiros e seus adversários, elas podem ser úteis para medir atividades muito detalhadas que exijam uma resolução passo a passo. Por exemplo, uma perseguição entre caçador e caça pode ser medida em Rodadas de Combate, representando as reviravoltas que acontecem muito rapidamente durante qualquer perseguição tensa. As circunstâncias e a tensão necessária determinarão quando as Rodadas de Combate são usadas, e devem ser usadas as regras de ação e movimento dentro da Rodada de Combate, encontradas no capítulo Combate.</p>
+<h4 id="tempo-local"><a class="header" href="#tempo-local">Tempo Local</a></h4>
+<p>O Tempo Local é qualquer coisa entre alguns minutos e algumas horas (mas não mais que cerca de seis horas) e geralmente é usado para medir atividades específicas, como o uso de perícias, que não exigem a atenção detalhada de uma Rodada de Combate, mas exigem uma concentração específica de esforço com um resultado final definido. Arrombar uma fechadura pode levar cinco minutos, e isso é uma medida de Tempo Local. Observar as patrulhas de equipes de guardas em torno das muralhas de um castelo pode exigir várias horas, mas ainda é uma medida de Tempo Local. Normalmente, no Tempo Local, acontece o seguinte:</p>
+<ol>
+<li>O Aventureiro declara sua intenção (o Tempo Local começa).</li>
+<li>O Mestre define quanto tempo isso leva para ser realizado.</li>
+<li>Os Testes de Perícia apropriados são feitos e os resultados, anotados.</li>
+<li>O Mestre comunica os resultados, e o tempo gasto na etapa 2 passa (o Tempo Local termina).</li>
+</ol>
+<p>A sequência pode então continuar no Tempo Local, passar para Rodadas de Combate ou até mesmo entrar no Tempo Estratégico (veja a seção seguinte).</p>
+<p>Alguns exemplos de tarefas de Tempo Local e o tempo normalmente necessário são dados na Tabela de Tempo Local.</p>
+<h4 id="tabela-de-tempo-local"><a class="header" href="#tabela-de-tempo-local">Tabela de Tempo Local</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Exemplo de Tarefa</th><th>Tempo</th></tr>
+</thead>
+<tbody>
+<tr><td>Tentar usar uma perícia Ofício ou Saber.</td><td>5 minutos a 10 dias, dependendo da complexidade, das ferramentas disponíveis e assim por diante.</td></tr>
+<tr><td>Tentar influenciar, persuadir ou seduzir alguém.</td><td>5 minutos a 6 horas, dependendo da natureza da pessoa em questão.</td></tr>
+<tr><td>Tentar convencer uma multidão por meio da oratória.</td><td>20 minutos a 6 horas, dependendo do humor da multidão.</td></tr>
+<tr><td>Arrombar uma fechadura.</td><td>1 minuto a 1 hora, dependendo da complexidade da fechadura.</td></tr>
+<tr><td>Vasculhar um cômodo minuciosamente.</td><td>5 minutos a 2 horas, dependendo do tamanho do cômodo.</td></tr>
+<tr><td>Observar, anotar e entender os hábitos de uma pessoa ou de um grupo de pessoas (seguindo-as ou observando-as à distância).</td><td>1 hora a 6 horas.</td></tr>
+<tr><td>Fazer um conserto funcional em um equipamento quebrado, com as ferramentas e os recursos certos.</td><td>1 hora a 6 horas, dependendo das circunstâncias.</td></tr>
+<tr><td>Ler um rolo, um pergaminho ou vários capítulos de um livro.</td><td>10 minutos a 3 horas, dependendo da complexidade do idioma e do assunto.</td></tr>
+<tr><td>Encontrar uma trilha e segui-la usando Rastreamento.</td><td>2 minutos a 2 horas, dependendo das condições locais.</td></tr>
+<tr><td>Construir um abrigo improvisado, uma jangada ou algo semelhante.</td><td>3 a 6 horas.</td></tr>
+<tr><td>Procurar comida, montar armadilhas de laço e assim por diante.</td><td>2 a 4 horas.</td></tr>
+<tr><td>Preparar e cozinhar uma carcaça para comer.</td><td>1 a 12 horas, dependendo do TAM da carcaça.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="tempo-estratégico"><a class="header" href="#tempo-estratégico">Tempo Estratégico</a></h4>
+<p>O Tempo Estratégico é medido em dias, semanas, meses ou até anos. Eventos detalhados dentro do Tempo Estratégico não precisam necessariamente ser descritos, e tarefas e atividades rotineiras que geralmente são cobertas pelo Tempo Local são abstraídas e presume-se que aconteçam automaticamente e com sucesso (embora isso, novamente, dependa das circunstâncias).</p>
+<p>Use o Tempo Estratégico para os períodos em que não é necessário conhecer os detalhes, apenas o resultado – ‘Vocês navegam por 10 dias e chegam ao porto ao amanhecer do 11º dia’. ‘Vocês viajam pelas charnecas por dois dias e avistam a aldeia ao longe no terceiro.’ ‘Você passa uma semana estudando o grimório, mas não fica nem um pouco mais sábio ao final dela.’</p>
+<p>Longas distâncias e fatores ambientais podem ser importantes para o Tempo Estratégico e também podem ter efeito sobre o Tempo Local e as Rodadas de Combate. O capítulo Mestrando Lendas oferece alguma orientação adicional sobre as condições climáticas e seus efeitos.</p>
+<p>Na maior parte das vezes, o Tempo Estratégico dirá respeito à distância que os Aventureiros podem viajar, dependendo do meio de transporte usado. A Tabela de Viagem em Tempo Estratégico oferece exemplos para várias condições. Os tempos de viagem pressupõem um dia de viagem de cerca de 10 horas, com paradas regulares para descanso, água e comida. Se os Aventureiros estiverem desesperados e precisarem aumentar as distâncias dadas na Tabela de Viagem em Tempo Estratégico, então eles podem, na prática, dobrar a distância percorrida no período de Tempo Estratégico, mas ganham um nível de Fadiga se não tiverem sucesso em um teste Difícil (–40%) de Resiliência. Naturalmente, um Teste de Perícia apropriado (Condução, Montaria, Atletismo e assim por diante) também precisa ser feito para dobrar a distância percorrida, além de se lidar com quaisquer perigos que possam precisar ser resolvidos em Rodadas de Combate ou Tempo Local.</p>
+<h5 id="tabela-de-viagem-em-tempo-estratégico"><a class="header" href="#tabela-de-viagem-em-tempo-estratégico">Tabela de Viagem em Tempo Estratégico</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Exemplo de Viagem</th><th style="text-align: center">Distância Percorrida (quilômetros)</th></tr>
+</thead>
+<tbody>
+<tr><td>A pé</td><td style="text-align: center">30 por Dia (10 horas)</td></tr>
+<tr><td>A cavalo, em velocidade tranquila</td><td style="text-align: center">60 por Dia (10 horas)</td></tr>
+<tr><td>Carroça, em velocidade tranquila</td><td style="text-align: center">15 por Dia (10 horas)</td></tr>
+<tr><td>Mar Aberto, condições favoráveis</td><td style="text-align: center">300 (em um período de 24 horas)</td></tr>
+<tr><td>Mar Aberto, condições desfavoráveis</td><td style="text-align: center">36 (em um período de 24 horas)</td></tr>
+<tr><td>Costa ou Rio, condições favoráveis</td><td style="text-align: center">60 por Dia (10 horas)</td></tr>
+<tr><td>Costa ou Rio, condições desfavoráveis</td><td style="text-align: center">32 por Dia (10 horas)</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="avanço-de-aventureiro"><a class="header" href="#avanço-de-aventureiro">Avanço de Aventureiro</a></h2>
+<p>Os Aventureiros começam o jogo como jovens inexperientes e, com o tempo e as partidas, podem se tornar heróis. Eles fazem isso melhorando as Perícias Comuns e Avançadas que têm, aprendendo novas perícias, estudando magia, buscando os segredos das Habilidades Heroicas e melhorando suas Características, o que, por sua vez, ajuda outros Atributos a melhorar.</p>
+<h3 id="testes-de-experiência"><a class="header" href="#testes-de-experiência">Testes de Experiência</a></h3>
+<p>Perícias e Características são aumentadas por meio de Testes de Experiência, que o Mestre concede ao final de uma determinada sessão de jogo ou em um ponto da história. Testes de Experiência não são dados no final de toda sessão de jogo, mas são concedidos quando a ação chega a um fim natural e os Aventureiros têm tempo para descansar, refletir e consolidar o que possam ter aprendido no período que passou.</p>
+<blockquote>
+<h4 id="a-saga-de-alaric"><a class="header" href="#a-saga-de-alaric">A Saga de Alaric</a></h4>
+<p><em>Alaric, Lilina e Thrace acabaram de concluir uma aventura em que entraram furtivamente no covil do troll em busca de pistas sobre o paradeiro do troll que matou o pai de Alaric. Durante o jogo, os três Aventureiros agiram com heroísmo e inteligência diante dos desafios que encontraram e, assim, quando voltam à aldeia, cortados, machucados e ensanguentados, mas com informações importantes, o Mestre concede a cada Aventureiro quatro Testes de Experiência.</em></p>
+<p><em>Mais tarde…</em></p>
+<p><em>A sessão de jogo incluiu um debate realizado no salão do chefe do clã, que dizia respeito ao bem-estar de todo o clã. Durante esse importante conselho, Alaric, Lilina e Thrace ficaram completamente desinteressados e não contribuíram em nada para os trabalhos. No final da sessão, o Mestre concede apenas dois Testes de Experiência, explicando que teriam sido mais se os Aventureiros tivessem participado mais e aprendido com a experiência.</em></p>
+</blockquote>
+<p>Como base, cada Aventureiro deve receber três Testes de Experiência quando chegar a hora de concedê-los. Isso pode ser modificado se os Aventureiros tiverem agido de forma particularmente ruim ou heroica, e o Mestre deve julgar como eles devem ser concedidos: um mínimo de um e um máximo de cinco Testes de Experiência, dependendo de como os Aventureiros se saíram.</p>
+<h4 id="modificador-de-teste-de-experiência"><a class="header" href="#modificador-de-teste-de-experiência">Modificador de Teste de Experiência</a></h4>
+<p>Todo Aventureiro tem um Modificador de Teste de Experiência, baseado na Característica CAR, entre –1 e +1, ou mais. Ele representa a relação que um Aventureiro tem com sua comunidade, pares e colegas, que oferecem seus serviços ou conselhos, ou, se o CAR for particularmente baixo, a dificuldade de tentar melhorar suas capacidades sem a ajuda de outros.</p>
+<p>O número de Testes de Experiência que um Aventureiro tem para gastar é modificado pelo valor do Modificador de Teste de Experiência. Assim, no caso de <em>Alaric</em>, seu Modificador de Teste de Experiência é zero. Nos dois exemplos dados anteriormente, <em>Alaric</em> receberia quatro e dois Testes de Experiência, respectivamente, conforme o Mestre decidiu alocá-los.</p>
+<p>Lilina, por outro lado, tem CAR 16 e, portanto, um Modificador de Teste de Experiência de +1. Lilina é muito segura de sua personalidade, e isso é abstraído em sua capacidade de buscar conselhos, recorrer a amigos, colegas e outros em sua comunidade e aproveitar ao máximo suas experiências. Nos dois exemplos anteriores, ela ganharia cinco Testes de Experiência (em vez dos quatro que o Mestre concede) e três Testes de Experiência em vez de dois.</p>
+<p>Já Thrace, com um CAR de 5, é um indivíduo um tanto taciturno, que tende a ficar na sua, provavelmente porque lhe falta confiança social ou porque é, de fato, antissocial. Isso o coloca em desvantagem em seu desenvolvimento, e seu Modificador de Teste de Experiência de –1 significa que, nos exemplos anteriores, ele ganha apenas três e um Testes de Experiência, respectivamente.</p>
+<h4 id="usando-testes-de-experiência"><a class="header" href="#usando-testes-de-experiência">Usando Testes de Experiência</a></h4>
+<p>Um jogador pode escolher gastar um Teste de Experiência para tentar aumentar uma perícia conhecida.</p>
+<ul>
+<li>Escolha a perícia a ser aumentada e jogue 1D100. Some a Característica INT do Aventureiro ao resultado do 1D100.</li>
+<li>Se esse resultado for <em>maior</em> que a pontuação atual da perícia, a perícia aumenta em 1D4+1 pontos.</li>
+<li>Se esse resultado for <em>igual ou menor</em> que a pontuação atual da perícia, a perícia aumenta em apenas um ponto.</li>
+</ul>
+<blockquote>
+<h4 id="a-saga-de-alaric-1"><a class="header" href="#a-saga-de-alaric-1">A Saga de Alaric</a></h4>
+<p><em>Alaric quer aumentar seu Atletismo, que atualmente é 35%. Ele pratica a perícia com afinco e então gasta um Teste de Experiência.</em></p>
+<p><em>Ele joga 1D100 e obtém 29. No entanto, ele também soma sua INT de 16, e isso dá um resultado de 45. Como ele é maior que os 35% de sua perícia Atletismo atual, ela melhora em 1D4+1 pontos. Se o resultado do 1D100 somado à sua INT tivesse sido menor ou igual a 35, sua perícia Atletismo teria aumentado em apenas um ponto.</em></p>
+</blockquote>
+<h4 id="perícias-acima-de-100"><a class="header" href="#perícias-acima-de-100">Perícias Acima de 100%</a></h4>
+<p>Não há limite para a pontuação que uma perícia pode atingir; uma perícia pode chegar a 100% e ultrapassá-los. No entanto, quanto mais hábil um Aventureiro se torna em uma determinada perícia, mais difícil fica para ele aprender algo sobre ela que já não soubesse. Assim, à medida que a porcentagem da perícia de um Aventureiro sobe, será mais difícil e demorado para ele aumentá-la.</p>
+<ul>
+<li>Quando um Aventureiro quer melhorar uma perícia que ultrapassa 100%, ele só precisa jogar contra um valor-alvo de 100. No entanto, se sua perícia atual estiver entre 101–200%, ele soma apenas <em>metade</em> de sua INT à jogada.</li>
+<li>Se a perícia estiver entre 201–300%, ele soma apenas um <em>quarto</em> de sua INT à jogada; e, entre 301–400%, um oitavo (e assim por diante).</li>
+<li>Se o Aventureiro conseguir um resultado acima de 100, com seu bônus de INT descrito acima, então a perícia melhora em 1D4+1 pontos. Se o resultado for menor que 100, então o Aventureiro ganha apenas 1 ponto, como de costume.</li>
+</ul>
+<p><em>Por exemplo, Jurgen, um mestre espadachim, tem Espada e Escudo 153% e INT 16. Para melhorar Espada e Escudo, ele joga 1D100 e soma 8 (metade de sua INT) ao resultado. O resultado do dado é 94, e o bônus de INT de Jurgen leva o total a 102, o que significa que Jurgen ganha um aumento de 1D4+1.</em></p>
+<p><em>Anos mais tarde, a perícia Espada e Escudo de Jurgen atingiu vertiginosos 203%. Para aumentá-la, Jurgen deve jogar 1D100 e obter 100 ou mais, somando apenas um quarto de sua INT (4) à jogada. O resultado do 1D100 é 43, e o bônus de INT de Jurgen, de 4, o leva a 47 – nem perto do suficiente para que a perícia aumente em 1D4+1% e, assim, ela sobe para apenas 204%.</em></p>
+<h4 id="aprendendo-novas-perícias-por-meio-de-testes-de-experiência"><a class="header" href="#aprendendo-novas-perícias-por-meio-de-testes-de-experiência">Aprendendo Novas Perícias por meio de Testes de Experiência</a></h4>
+<p>Um Aventureiro pode aprender uma nova Perícia Avançada gastando Testes de Experiência. Dois Testes de Experiência dão ao Aventureiro a Perícia Avançada em sua pontuação básica, derivada das Características.</p>
+<p>Algumas Perícias Avançadas, no entanto, não podem ser aprendidas simplesmente gastando Testes de Experiência. As seguintes Perícias Avançadas <em>só</em> podem ser obtidas por meio de treinamento (veja a seção Melhorando Perícias por meio de Treinamento).</p>
+<ul>
+<li>Cultura – se estiver estudando uma cultura completamente estranha à própria.</li>
+<li>Cura</li>
+<li>Engenharia</li>
+<li>Ensino</li>
+<li>Feitiçaria e Manipulação</li>
+<li>Idioma</li>
+<li>Ofício</li>
+<li>Saber (com exceção de Saber (Regional))</li>
+</ul>
+<p>Uma vez aprendidas com a ajuda de um professor, essas perícias podem então ser melhoradas usando Testes de Experiência.</p>
+<h3 id="melhorando-características"><a class="header" href="#melhorando-características">Melhorando Características</a></h3>
+<p>Os Aventureiros podem melhorar gradualmente suas Características, tornando-se mais inteligentes, fortes ou ágeis com o tempo. As Características melhoram muito mais lentamente que as perícias, mas podem ter um efeito maior sobre um Aventureiro. O processo de aumentar uma Característica por meio de exercício é abstraído pelo gasto de Testes de Experiência, de forma semelhante à melhora de uma perícia – no entanto, o custo para isso é muito maior. Melhorar uma Característica em um ponto custa um número de Testes de Experiência igual ao valor atual da Característica; portanto, melhorar uma Característica de 10 para 11 custaria 10 Testes de Experiência.</p>
+<p>Testes de Experiência, quando usados para melhorar Características, podem ser acumulados de uma concessão para a seguinte, mas o jogador deve declarar que seu Aventureiro está usando esses Testes de Experiência acumulados para aumentar uma Característica – e especificar qual Característica será beneficiada.</p>
+<p><em>Por exemplo, o jogador de Thrace, no final de uma história em que o Mestre concede Testes de Experiência, diz que quer aumentar seu CAR 5 para CAR 6. Isso lhe custará cinco Testes de Experiência, e ele sabe que levará tempo. Em vez de usar os dois testes que ganha com a história para melhorar perícias, ele os destina à melhora de seu CAR. Na próxima concessão de Testes de Experiência, ele pode novamente escolher destinar seus Testes de Experiência ao aumento de seu CAR ou usá-los para melhorar perícias.</em></p>
+<p>Os Aventureiros podem contribuir com alguns ou todos os seus Testes de Experiência para a melhora de uma Característica. No exemplo de Thrace, ele poderia contribuir com um Teste de Experiência para aumentar seu CAR e gastar outro para melhorar uma perícia. A escolha é dele.</p>
+<p>Quando uma Característica aumenta, todas as perícias cuja pontuação básica deriva dela mudam de acordo, assim como os Atributos do Aventureiro, como Ações de Combate, Categoria de Ataque e Modificador de Dano. Veja a seção Atributos do capítulo Criação de Aventureiro.</p>
+<h3 id="melhorando-perícias-por-meio-de-treinamento"><a class="header" href="#melhorando-perícias-por-meio-de-treinamento">Melhorando Perícias por meio de Treinamento</a></h3>
+<p>Além do uso de Testes de Experiência, as perícias também podem aumentar por meio de treinamento dedicado. Para que isso ocorra, as seguintes condições precisam ser atendidas:</p>
+<ul>
+<li>O Aventureiro tem tempo suficiente para se dedicar ao treinamento – geralmente um período de Tempo Livre (veja a seção Tempo Livre).</li>
+<li>Acesso a um professor ou mentor, individualmente ou por meio de uma escola, academia ou culto.</li>
+<li>Dinheiro para pagar pelo treinamento.</li>
+</ul>
+<p>Um Aventureiro não pode melhorar <em>continuamente</em> uma perícia por meio de treinamento: depois de aumentar uma perícia por treinamento, sua próxima melhora precisa ser por meio de um Teste de Experiência. Uma vez feito isso, ele pode então melhorar essa perícia por treinamento mais uma vez, se atender às condições de treinamento.</p>
+<p>Para obter qualquer aumento de perícia, o Aventureiro deve passar uma semana em treinamento, sem realizar nenhuma outra atividade. No final do período de treinamento, faz-se uma jogada de 1D100 para ver se o Aventureiro fez algum progresso e, em caso afirmativo, a perícia melhora. O tamanho da melhora depende da capacidade de aprender do Aventureiro e da capacidade de ensinar do professor. Ambas são explicadas aqui.</p>
+<h4 id="professores-e-mentores"><a class="header" href="#professores-e-mentores">Professores e Mentores</a></h4>
+<p>Dois nomes para a mesma coisa: qualquer um pode atuar como professor ou mentor, desde que tenha pelo menos 20% a mais que o Aventureiro na perícia que está sendo ensinada.</p>
+<p>Os professores também se beneficiam da Perícia Avançada Ensino. Ensino é a capacidade de treinar, orientar e aconselhar da melhor forma, garantindo as condições certas para o aprendizado e consolidando o conhecimento transmitido. O valor da perícia Ensino fornece um bônus ao aumento da perícia do aluno. Se o professor tiver Ensino, ele soma o valor crítico da perícia Ensino (ou seja, um décimo da pontuação da perícia) ao aumento do Aventureiro – se o Aventureiro conseguir aprender algo com o tempo de estudo.</p>
+<p>A perícia Ensino também confere dois outros benefícios, como segue:</p>
+<ul>
+<li>O professor pode instruir um aluno adicional para cada 20% que tiver em Ensino. Assim, um professor com Ensino 60% poderia ensinar quatro alunos simultaneamente.</li>
+<li>O professor pode acrescentar uma Peça de Prata para cada 1% da perícia Ensino ao custo padrão do treinamento.</li>
+</ul>
+<p>Não é necessário que um professor tenha a perícia Ensino, mas é claramente uma vantagem para o aluno se ele a tiver.</p>
+<h4 id="procedimento-de-treinamento"><a class="header" href="#procedimento-de-treinamento">Procedimento de Treinamento</a></h4>
+<p>Para tentar melhorar uma perícia por meio de treinamento, o Aventureiro passa uma semana em estudo em tempo integral com seu professor ou mentor. No final da semana, ele joga 1D100 e compara o resultado com sua pontuação atual na perícia. Apenas uma perícia por vez pode ser aumentada por meio de treinamento.</p>
+<ul>
+<li>Se o resultado for menor que a pontuação atual da perícia, a perícia aumenta em 1%. O Aventureiro não fez progresso significativo com o estudo.</li>
+<li>Se o resultado for igual ou maior que a pontuação atual da perícia, a perícia aumenta em um número de pontos igual à INT do Aventureiro dividida por cinco (arredondando para cima), mais o valor crítico de Ensino do professor (se o professor tiver a perícia Ensino).</li>
+</ul>
+<blockquote>
+<h4 id="a-saga-de-alaric-2"><a class="header" href="#a-saga-de-alaric-2">A Saga de Alaric</a></h4>
+<p><em>Alaric está ansioso para melhorar sua perícia Dança a fim de impressionar Selena, a filha do chefe do clã, em um banquete que se aproxima. Sua Dança é 23%. Alaric procura uma de suas tias, que tem Dança 65% e Ensino 50%. Levará uma semana para treinar Alaric a dançar sem parecer desengonçado ou desajeitado.</em></p>
+<p><em>No final da semana, Alaric joga 1D100 e obtém 92. Sua perícia Dança, portanto, aumenta da seguinte forma:</em></p>
+<p><em>INT 16 de Alaric dividida por 5 = 4, mais;<br>O valor crítico de Ensino de sua tia, 5 (50%/10)</em></p>
+<p><em>Assim, depois de uma semana de muito esforço e vários dedos do pé esmagados, Alaric aumentou sua Dança em um total de 9%, levando-a a 32%. Ele ainda não é nenhum especialista, mas está muito menos desajeitado do que era. Sua tia sugere que, em troca do tempo dela, Alaric doe 50 Peças de Prata ao templo local, para mostrar sua gratidão.</em></p>
+</blockquote>
+<h4 id="aprendendo-novas-perícias-avançadas-por-meio-de-treinamento"><a class="header" href="#aprendendo-novas-perícias-avançadas-por-meio-de-treinamento">Aprendendo Novas Perícias Avançadas por meio de Treinamento</a></h4>
+<p>As seguintes Perícias Avançadas só podem ser aprendidas por um Aventureiro se ele tiver um professor ou mentor para ensiná-lo:</p>
+<ul>
+<li>Cultura – se estiver estudando uma cultura completamente estranha à própria.</li>
+<li>Cura</li>
+<li>Engenharia</li>
+<li>Ensino</li>
+<li>Feitiçaria e Manipulação</li>
+<li>Idioma</li>
+<li>Ofício</li>
+<li>Saber (com exceção de Saber (Regional))</li>
+</ul>
+<p>Leva um mês para que o Aventureiro saia com a Perícia Avançada em sua pontuação básica, derivada das Características. Desse ponto em diante, a perícia pode então ser melhorada por meio de Testes de Experiência ou de treinamento.</p>
+<p>O professor da perícia deve ser um profissional, ou seja, conhecer a perícia com 50% ou mais.</p>
+<p>Aprender uma nova Perícia Avançada não exige sucesso em uma jogada de 1D100; tudo o que é necessário é o tempo e o dinheiro para o treinamento. No entanto, se o treinador tiver a perícia Ensino, o tempo necessário para aprender a nova Perícia Avançada é reduzido em um dia para cada 10% que ele tiver em Ensino. Assim, no exemplo de Alaric, se seu mentor em Saber (O Trovejante) tiver Ensino 70%, Alaric precisaria de apenas 21 dias – três semanas – em vez de 28 para aprender a perícia em seu nível inicial.</p>
+<h4 id="custos-de-treinamento"><a class="header" href="#custos-de-treinamento">Custos de Treinamento</a></h4>
+<p>Os custos padrão de treinamento são baseados no nível atual do Aventureiro na perícia e na perícia Ensino do treinador. A tabela de custos a seguir é apenas um guia e pressupõe que o Aventureiro encontre um professor independente que ofereça treinamento individual. Academias dedicadas podem cobrar mais ou menos, dependendo da reputação, e um desconto pode ser oferecido (5% por aluno adicional, como orientação) se um professor puder treinar vários alunos ao mesmo tempo. Lembre-se de que o professor pode acrescentar mais uma Peça de Prata para cada 1% de sua perícia Ensino:</p>
+<h5 id="tabela-de-custos-de-treinamento"><a class="header" href="#tabela-de-custos-de-treinamento">Tabela de Custos de Treinamento</a></h5>
+<table>
+  
+<thead>
+  
+<tr><th rowspan="2">Tipo de Perícia</th><th rowspan="2">Aprender uma Nova Perícia Avançada na Pontuação Básica</th><th colspan="4">% Atual da Perícia do Aventureiro</th></tr>
+
+  
+<tr><th>Até 50%</th><th>51%–70%</th><th>71%–100%</th><th>101%+</th></tr>
+
+  </thead>
+
+  
+<tbody>
+  
+<tr><td>Perícia Mágica</td><td>500 PP</td><td>500 PP</td><td>600 PP</td><td>800 PP</td><td>1.000 PP</td></tr>
+
+  
+<tr><td>Perícia Saber</td><td>400 PP</td><td>400 PP</td><td>500 PP</td><td>700 PP</td><td>900 PP</td></tr>
+
+  
+<tr><td>Perícia Comum</td><td>—</td><td>0 PP</td><td>50 PP</td><td>100 PP</td><td>300 PP</td></tr>
+
+  
+<tr><td>Perícia Avançada</td><td>300 PP</td><td>150 PP</td><td>200 PP</td><td>400 PP</td><td>700 PP</td></tr>
+
+  
+<tr><td>Perícia de Combate</td><td>150 PP</td><td>150 PP</td><td>300 PP</td><td>600 PP</td><td>900 PP</td></tr>
+
+  </tbody>
+
+</table>
+
+<p>Portanto, um Aventureiro que queira treinar sua perícia Feitiçaria (Grimório), atualmente em 74%, com um professor que tenha Ensino 85%, gastaria 885 Peças de Prata por uma semana de treinamento.</p>
+<p>Se um Aventureiro for membro de um culto ou guilda que ofereça treinamento em certas perícias relacionadas à sua filiação, então ele muitas vezes se beneficia de um desconto nos custos de treinamento. A descrição do culto ou da guilda especificará em que perícias ele treina, que professores tem disponíveis e que desconto é oferecido aos membros. A Tabela de Custos de Treinamento é usada como custo base do treinamento, a menos que especificado de outra forma na descrição do culto ou da guilda.</p>
+<h2 id="envelhecimento"><a class="header" href="#envelhecimento">Envelhecimento</a></h2>
+<p>A marcha do Tempo é inevitável. A menos que um Aventureiro seja o feliz beneficiário de uma magia que detenha a idade, ele envelhecerá, e os efeitos da idade se farão sentir em seu corpo. Neste jogo, os sinais do envelhecimento não começam até que o Aventureiro atinja a idade de 40 anos. A partir daí, e a cada ano seguinte (talvez no aniversário, ou em uma data combinada entre o Mestre e o jogador), o Aventureiro deve fazer dois Testes de Perícia: um de Resiliência e um de Persistência. Cada teste sofre uma penalidade igual ao número de anos acima de 40 que o Aventureiro atingiu. Assim, um Aventureiro de 50 anos sofre uma penalidade de –10% nos testes de Resiliência e Persistência. Os testes também são modificados de acordo com as experiências de vida do Aventureiro, como indicado na tabela a seguir.</p>
+<h5 id="experiências-de-vida"><a class="header" href="#experiências-de-vida">Experiências de Vida</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Experiência de Vida</th><th style="text-align: center">Modificadores de Persistência e Resiliência</th></tr>
+</thead>
+<tbody>
+<tr><td>Doença ou Envenenamento</td><td style="text-align: center">–10% (Resiliência)</td></tr>
+<tr><td>Ferimento Grave</td><td style="text-align: center">–10% (Resiliência)</td></tr>
+<tr><td>Ferimento Sério</td><td style="text-align: center">–5% (Resiliência)</td></tr>
+<tr><td>Insanidade</td><td style="text-align: center">–10% (Persistência)</td></tr>
+<tr><td>Ressuscitado da Morte</td><td style="text-align: center">–15% (Persistência e Resiliência)</td></tr>
+<tr><td>Trauma emocional</td><td style="text-align: center">–5% (Persistência)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Experiências de vida diferentes são cumulativas; assim, um Aventureiro que tenha sido envenenado e sofrido um Ferimento Grave sofre uma penalidade de –20% em seus testes de Resiliência. No entanto, o Aventureiro não acumula penalidades por múltiplas ocorrências da mesma experiência. Assim, mesmo que um Aventureiro tenha sofrido vários Ferimentos Graves, ele sofre apenas uma única penalidade de –10%.</p>
+<p>Se o teste de Resiliência e/ou de Persistência for bem-sucedido, o Aventureiro não sofre nenhum efeito de envelhecimento <em>naquele ano</em>. Se um dos testes falhar, o Aventureiro deve jogar na coluna apropriada, ou em ambas, da Tabela de Envelhecimento de Aventureiros para determinar quais Características sofrem os efeitos do envelhecimento naquele ano.</p>
+<h5 id="tabela-de-envelhecimento-de-aventureiros"><a class="header" href="#tabela-de-envelhecimento-de-aventureiros">Tabela de Envelhecimento de Aventureiros</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D6</th><th style="text-align: center">Envelhecimento Físico (Falha em Resiliência)</th><th style="text-align: center">Envelhecimento Mental (Falha em Persistência)</th></tr>
+</thead>
+<tbody>
+<tr><td>1–2</td><td style="text-align: center">FOR</td><td style="text-align: center">INT</td></tr>
+<tr><td>3–4</td><td style="text-align: center">CON</td><td style="text-align: center">POD</td></tr>
+<tr><td>5–6</td><td style="text-align: center">DES</td><td style="text-align: center">CAR</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cada Característica afetada pelo envelhecimento é reduzida em 1D2 pontos. Esses pontos podem ser recuperados por meio da melhora normal de Características, como descrito na seção Melhorando Características, representando os esforços do Aventureiro para se manter em forma e alerta à medida que envelhece. Cabe aos jogadores e ao Mestre definir que efeitos debilitantes específicos surgem como parte do processo de envelhecimento. Reduzir FOR ou DES indica o desgaste geral do corpo, por exemplo, com articulações que rangem e uma perda gradual de mobilidade. Reduzir INT indica que a idade está começando a pregar peças na mente e na memória, enquanto reduzir CAR indica que o Aventureiro está ficando mais enrugado e talvez mais rabugento à medida que envelhece.</p>
+<h2 id="dano"><a class="header" href="#dano">Dano</a></h2>
+<p>O dano vem de uma infinidade de fontes, e as regras a seguir dão conta das formas mais comuns que os Aventureiros enfrentarão.</p>
+<h3 id="ácido"><a class="header" href="#ácido">Ácido</a></h3>
+<p>O que importa aqui é mais a diluição do ácido do que seu tipo ou origem. Os ácidos são, portanto, classificados como Fraco, Forte ou Concentrado. Para fins de jogo, pressupõe-se que o contato com o ácido seja significativo ou prolongado, e não apenas uma gota ou duas.</p>
+<p>Um respingo ou borrifo de ácido dura apenas uma única rodada antes de deixar de agir. A imersão em um volume considerável de ácido, no entanto, inflige o dano a cada rodada, até que a vítima ou o local seja retirado e tratado.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Tipo de Ácido</th><th style="text-align: center">Dano por Rodada de Combate</th><th>Tratável com…</th></tr>
+</thead>
+<tbody>
+<tr><td>Fraco</td><td style="text-align: center">1D2</td><td>Água – o ácido residual pode ser lavado pela vítima se houver uma fonte de água, ou fluido semelhante, disponível. Leva um minuto de lavagem para remover o ácido: enquanto está sendo lavado, o ácido não inflige mais dano, mas a vítima deve se concentrar em tratar o local afetado com água e não pode realizar nenhuma outra ação. Se interromper a lavagem, ela continua a sofrer 1 ponto de dano por rodada até que possa concluí-la.</td></tr>
+<tr><td>Forte</td><td style="text-align: center">1D4</td><td>Perícia Primeiros Socorros – é necessário um teste bem-sucedido de Primeiros Socorros para reduzir o tipo do ácido de Forte para Fraco; a vítima continua a sofrer o dano do ácido enquanto o tratamento de Primeiros Socorros é feito. Depois disso, o ácido fraco pode ser tratado como indicado anteriormente. Se o teste de Primeiros Socorros for um sucesso crítico, então o ácido é neutralizado sem precisar de mais atenção.</td></tr>
+<tr><td>Concentrado</td><td style="text-align: center">1D6</td><td>Perícia Cura – é necessário um teste bem-sucedido de Cura para reduzir o tipo do ácido de Concentrado para Fraco. Depois disso, o ácido fraco pode ser tratado como indicado anteriormente. Se o teste de Cura for um sucesso crítico, então o ácido é neutralizado sem precisar de mais atenção.</td></tr>
+</tbody>
+</table>
+</div>
+<p>A armadura retarda os efeitos do ácido, mas não o detém. Um local protegido por armadura tem seus PA reduzidos pelo dano do ácido até chegarem a zero; nesse momento, o dano é transferido para o Local de Acerto que ela protegia. Uma armadura reduzida a zero PA fica inutilizada, pois o ácido corrói amarras, tiras e articulações.</p>
+<h3 id="asfixiasufocamentoafogamento"><a class="header" href="#asfixiasufocamentoafogamento">Asfixia/Sufocamento/Afogamento</a></h3>
+<p>Se estiverem preparados, os Aventureiros são capazes de prender a respiração por um número de segundos igual a CON x5.</p>
+<p>Se não estiver preparado (e, como as circunstâncias são variadas demais para resumir, os Mestres devem determinar se um Aventureiro está preparado, ou se é capaz de se preparar), o Aventureiro deve ter sucesso em um teste de Resiliência para conseguir inspirar ar suficiente e retê-lo sem entrar em pânico, por CON x1D4 segundos. Se o teste de Resiliência falhar e/ou quando o Aventureiro chegar ao ponto em que precisa lutar para respirar, então o dano sofrido por asfixia/sufocamento ou afogamento é o seguinte:</p>
+<p>Faça um (novo) teste de Resiliência.</p>
+<ul>
+<li>Se o teste for um sucesso crítico, o Aventureiro não sofre dano naquela rodada.</li>
+<li>Se o teste for bem-sucedido, o Aventureiro sofre 1D3 pontos de dano no Peito naquela rodada.</li>
+<li>Se o teste falhar, o Aventureiro sofre 1D3 pontos de dano no Peito e na Cabeça naquela rodada.</li>
+<li>Se o teste for uma falha crítica, o Aventureiro sofre 1D6 pontos de dano no Peito e na Cabeça naquela rodada.</li>
+</ul>
+<p>O processo continua até que o Aventureiro consiga respirar normalmente de novo ou morra.</p>
+<p>Aventureiros que lutam por ar podem tentar usar quaisquer perícias apropriadas que as circunstâncias permitam: Natação, por exemplo, ou agarrar um inimigo que os esteja segurando em uma posição em que ocorre a asfixia. No entanto, todas essas tentativas de usar perícias são consideradas Difíceis (–40%).</p>
+<h3 id="doença-e-veneno"><a class="header" href="#doença-e-veneno">Doença e Veneno</a></h3>
+<p>Doenças e venenos assumem muitas formas diferentes mas, para fins de jogo, funcionam de maneira semelhante. Primeiro, a <em>Potência</em> da doença ou do veneno deve ser calculada. Todas as doenças e venenos são classificados com uma Potência entre 10 e 100 (ou mais). A Potência é então comparada com a perícia de resistência apropriada (geralmente Resiliência ou Persistência) em um teste oposto.</p>
+<ul>
+<li>Se a perícia de resistência for um sucesso, então os efeitos da doença ou do veneno são evitados.</li>
+<li>Se a perícia de resistência for uma falha, então os efeitos da doença ou do veneno são sentidos pela Duração.</li>
+</ul>
+<h4 id="características-de-venenos-e-doenças"><a class="header" href="#características-de-venenos-e-doenças">Características de Venenos e Doenças</a></h4>
+<p>Toda doença ou veneno tem uma série de Características que regem como ela afeta o alvo. As Características são:</p>
+<p><strong>Aplicação:</strong> Como o veneno ou a doença é administrado:</p>
+<ul>
+<li>Ingestão – A doença ou o veneno é ingerido ao comer ou beber.</li>
+<li>Inalação – A doença ou o veneno é inalado ao respirar ou aspirar.</li>
+<li>Contato – A doença ou o veneno é absorvido pelo contato com a pele.</li>
+<li>Injeção – A doença ou o veneno deve ser injetado diretamente no corpo (por meio de uma agulha, um ferrão ou algum outro meio direto).</li>
+</ul>
+<p><strong>Tempo de Início:</strong> O tempo antes que os efeitos se manifestem. Venenos ou doenças com várias Condições podem ter tempos de início diferentes para cada uma.</p>
+<p><strong>Duração:</strong> A duração das Condições do veneno ou da doença.</p>
+<p><strong>Tempo de Resistência:</strong> Quando, ou com que frequência, o Aventureiro precisa fazer um teste de Resistência para combater os efeitos da doença ou do veneno.</p>
+<p><strong>Potência:</strong> A Potência da doença ou do veneno, classificada entre 10 e 100 (ou mais).</p>
+<p><strong>Resistência:</strong> Como se resiste à doença ou ao veneno – geralmente com Persistência ou Resiliência, mas outro teste pode ser exigido.</p>
+<p><strong>Condições:</strong> Todo veneno ou doença tem uma ou mais Condições. Elas têm efeitos específicos, como descrito na Tabela de Condições e, se uma vítima não conseguir resistir ao veneno ou à doença, ela sofre todas as Condições descritas. Veja a Tabela de Condições, a seguir.</p>
+<p><strong>Antídoto/Cura:</strong> Se o Aventureiro sucumbir às Condições do veneno ou da doença, ainda há uma chance de que uma cura apropriada atenue os efeitos. Nesse caso, o remédio será indicado aqui. Caso contrário, todas as doenças e venenos não mágicos podem ser aliviados por magia de cura específica, como os feitiços Curar Doença ou Curar Veneno.</p>
+<h4 id="tabela-de-condições"><a class="header" href="#tabela-de-condições">Tabela de Condições</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Condição</th><th>Efeitos</th></tr>
+</thead>
+<tbody>
+<tr><td>Agonia</td><td>A vítima fica incapacitada pela dor. A área afetada, se for um local, não pode ser usada pela duração do veneno. Se o veneno afetar o corpo todo, o Aventureiro não pode se mover, exceto para rastejar lentamente e gritar.</td></tr>
+<tr><td>Alucinação</td><td>A vítima tem delírios e não consegue distinguir experiências reais de imaginárias. Suas perícias e habilidades não são afetadas, mas sua capacidade de se relacionar com o mundo real fica seriamente prejudicada e é caracterizada por medo, pânico, ódio e, em circunstâncias extremas, violência irracional.</td></tr>
+<tr><td>Asfixia</td><td>A vítima sofre asfixia – ela desaba, incapaz de respirar, e fica incapacitada. São usadas as regras de Asfixia, encontradas na seção Asfixia/Sufocamento/Afogamento.</td></tr>
+<tr><td>Cegueira</td><td>A vítima fica cega.</td></tr>
+<tr><td>Confusão</td><td>A vítima não pode usar nenhuma perícia de conhecimento, comunicação ou magia.</td></tr>
+<tr><td>Contagioso</td><td>A vítima pode transferir o veneno ou a doença pelo toque.</td></tr>
+<tr><td>Drenagem</td><td>A vítima perde Pontos de Magia de acordo com a potência.</td></tr>
+<tr><td>Exaustão</td><td>A vítima ganha um nível extra de Fadiga, além de quaisquer níveis que esteja sofrendo no momento.</td></tr>
+<tr><td>Febre</td><td>A temperatura do corpo da vítima oscila violentamente – do calor ao frio – e os músculos doem. Todas as perícias são reduzidas à metade, e a vítima também sofre de náusea (veja o verbete Náusea).</td></tr>
+<tr><td>Inconsciência</td><td>A vítima perde a consciência por um período especificado na descrição da doença ou do veneno. Ao recuperar a consciência, a vítima sofre um nível de Fadiga.</td></tr>
+<tr><td>Mania</td><td>A vítima é levada a seguir alguma compulsão, como evitar água, paranoia, atacar companheiros e assim por diante. A mania induzida pela doença ou pelo veneno será indicada em sua descrição.</td></tr>
+<tr><td>Morte</td><td>A vítima deve fazer um teste de Resistência. Se o teste de Resistência falhar, então a vítima morre imediatamente. Se o teste de Resistência for bem-sucedido, então todos os Locais de Acerto são reduzidos ao equivalente negativo de seu valor inicial: a vítima tem então um número de minutos de vida igual à sua Característica CON. É necessária a perícia Cura ou magia de cura apropriada para doenças ou venenos para estabilizar a vítima.</td></tr>
+<tr><td>Mudez</td><td>As cordas vocais da vítima ficam paralisadas, impedindo a comunicação verbal ou o lançamento de feitiços.</td></tr>
+<tr><td>Mutilação</td><td>A vítima sofre uma perda permanente de um Ponto de Vida no(s) local(is) afetado(s), devido à necrose do tecido ferido.</td></tr>
+<tr><td>Náusea</td><td>A vítima não pode comer e deve fazer um teste de Resiliência sempre que realizar uma ação física estressante, para evitar vomitar. O mal-estar dura 1D3 rodadas, durante as quais ela não pode agir e, quando ele termina, ela sofre um nível de Fadiga até descansar.</td></tr>
+<tr><td>Paralisia</td><td>A vítima é incapaz de se mover fisicamente.</td></tr>
+<tr><td>Sangramento</td><td>A vítima sofre mais um Ponto de Vida de dano a cada hora em cada local ferido no momento, ou por hemorragia interna. A hemorragia interna geralmente aplica dano a todos os Locais de Acerto simultaneamente.</td></tr>
+<tr><td>Surdez</td><td>A vítima perde a audição.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="exemplos-de-doenças"><a class="header" href="#exemplos-de-doenças">Exemplos de Doenças</a></h3>
+<p>Estes são exemplos de várias doenças encontradas durante o jogo, para serem usados como estão ou como modelo para infecções criadas pelo Mestre.</p>
+<h4 id="calafrios-rastejantes"><a class="header" href="#calafrios-rastejantes">Calafrios Rastejantes</a></h4>
+<p>Transmitidos pelos temidos homens-fera, maculados pelo caos, os Calafrios Rastejantes se espalham pelo contato com a pele, embora a pele precise estar rompida (por um ferimento, por exemplo) para que a doença se instale. Os homens-fera às vezes besuntam suas armas com o próprio sangue, saliva ou excremento, todos portadores do contágio. Se contraídos, os Calafrios Rastejantes levam 1D4 horas para que seus efeitos sejam sentidos. Primeiro, a vítima sente uma dormência gelada nos braços e nas pernas, que logo toma o corpo inteiro. À medida que os calafrios se espalham, ela fica parcialmente incapacitada, conforme a descrição a seguir.</p>
+<p><strong>Aplicação:</strong> Contato</p>
+<p><strong>Tempo de Início:</strong> 1D4 horas</p>
+<p><strong>Duração:</strong> 1D6+1 semanas</p>
+<p><strong>Tempo de Resistência:</strong> Semanal. O primeiro teste de Resistência deve ser feito no final do Tempo de Início e, depois, semanalmente. Resistir com sucesso à doença permite que o Aventureiro evite sofrer as Condições até que o próximo teste precise ser feito. Assim, as vítimas de Calafrios Rastejantes muitas vezes parecem se recuperar, apenas para sofrer uma recaída mais tarde.</p>
+<p><strong>Potência:</strong> 50 + CON do homem-fera que a transmite.</p>
+<p><strong>Resistência:</strong> Resiliência.</p>
+<p><strong>Condições:</strong> Febre. Se o teste de Resistência falhar, a vítima sofre ataques de tremores e dores musculares e tem todas as perícias reduzidas à metade até que a doença seja curada.</p>
+<p><strong>Antídoto/Cura:</strong> Feitiço Curar Doença. Calafrios Rastejantes é uma doença mágica, o que significa que apenas o feitiço Curar Doença pode curá-la.</p>
+<h4 id="raiva"><a class="header" href="#raiva">Raiva</a></h4>
+<p>Transmitida por certos animais e transferida por uma mordida bem-sucedida, a raiva age no cérebro, inflamando-o e paralisando a garganta. As vítimas começam com sintomas semelhantes aos da gripe (dores musculares, tosse, febre), mas, em poucos dias, a doença passa para sua fase muito mais dolorosa – e invariavelmente fatal.</p>
+<p><strong>Aplicação:</strong> Contato</p>
+<p><strong>Tempo de Início:</strong> 2D6 semanas</p>
+<p><strong>Duração:</strong> 2D6 dias</p>
+<p><strong>Tempo de Resistência:</strong> Um teste de Resistência</p>
+<p><strong>Potência:</strong> 80</p>
+<p><strong>Resistência:</strong> Resiliência.</p>
+<p><strong>Condições:</strong> Alucinação, Mania (hidrofobia), Morte. Se a doença se instalar, a vítima sofre alucinações cada vez mais agudas e debilitantes. Na metade da Duração, a hidrofobia maníaca se instala automaticamente, à medida que a garganta da vítima incha, o corpo se desidrata e se torna fisicamente doloroso engolir água. No final da Duração, a vítima misericordiosamente entra em coma e morre.</p>
+<p><strong>Antídoto/Cura:</strong> Feitiço Curar Doença. A raiva não é uma doença mágica, mas sua gravidade significa que não há cura ou antídoto natural para ela; a magia de cura é essencial e deve ser administrada antes da conclusão da doença.</p>
+<h4 id="paralisia-da-alma"><a class="header" href="#paralisia-da-alma">Paralisia da Alma</a></h4>
+<p>Transmitida por certas criaturas sobrenaturais, a Paralisia da Alma ataca deliberadamente a alma da vítima, corroendo Pontos de Magia. A doença geralmente é contraída pela inalação do hálito demoníaco do monstro sobrenatural que a transmite.</p>
+<p><strong>Aplicação:</strong> Inalação</p>
+<p><strong>Tempo de Início:</strong> 1D4 dias</p>
+<p><strong>Duração:</strong> 1D6 dias</p>
+<p><strong>Tempo de Resistência:</strong> Diário. O primeiro teste de Resistência deve ser feito no final do Tempo de Início e, depois, diariamente.</p>
+<p><strong>Potência:</strong> 65</p>
+<p><strong>Resistência:</strong> Persistência.</p>
+<p><strong>Condições:</strong> Drenagem. A condição Drenagem drena 1D6 Pontos de Magia se o teste diário de Resistência falhar.</p>
+<p><strong>Antídoto/Cura:</strong> O feitiço Curar Doença ou beber água especialmente Santificada por um Sacerdote do culto da vítima. A água Santificada tem uma Potência igual aos Pontos de Magia do Sacerdote multiplicados por cinco e reduz a Potência da Paralisia da Alma nessa quantidade, curando completamente a doença ou permitindo que a vítima resista melhor a ela.</p>
+<h3 id="exemplos-de-venenos"><a class="header" href="#exemplos-de-venenos">Exemplos de Venenos</a></h3>
+<h4 id="veneno-de-lâmina"><a class="header" href="#veneno-de-lâmina">Veneno de Lâmina</a></h4>
+<p>O veneno de lâmina vem de muitas fontes: venenos extraídos de criaturas peçonhentas e depois tratados; plantas e ervas tóxicas; ou talvez da alquimia. Normalmente, o veneno de lâmina é uma pasta pegajosa aplicada a uma lâmina ou a uma ponta de lança ou flecha. Ele deve ser introduzido por uma ferida aberta e, quando faz efeito, inflige uma terrível dor ardente no local ferido.</p>
+<p><strong>Aplicação:</strong> Injeção</p>
+<p><strong>Tempo de Início:</strong> 1D3 Rodadas de Combate</p>
+<p><strong>Duração:</strong> 2D6 minutos</p>
+<p><strong>Tempo de Resistência:</strong> Um teste de Resistência.</p>
+<p><strong>Potência:</strong> 55.</p>
+<p><strong>Resistência:</strong> Resiliência.</p>
+<p><strong>Condições:</strong> Agonia. Se a vítima falhar em seu teste de Resistência, o local envenenado fica incapacitado pela dor. O efeito continua até o fim da Duração.</p>
+<p><strong>Antídoto/Cura:</strong> Cada veneno de lâmina específico geralmente tem um agente neutralizante, como urina ou iogurte, que alivia a dor. Se a cura for aplicada com sucesso antes do fim do Tempo de Início, então o veneno de lâmina é completamente neutralizado. O uso bem-sucedido da perícia Cura também neutraliza a dor.</p>
+<h4 id="veneno-de-cobra-potente"><a class="header" href="#veneno-de-cobra-potente">Veneno de Cobra Potente</a></h4>
+<p>Este veneno é do tipo normalmente injetado por uma cobra venenosa, como uma naja ou semelhante. As presas são usadas para injetar uma neurotoxina em dose suficiente para matar em poucos minutos. A potência do veneno se baseia na quantidade injetada ou na concentração – o que significa que cobras pequenas, com glândulas de veneno bem pequenas, muitas vezes podem introduzir uma pequena quantidade de veneno tão nociva quanto uma dose grande de uma cobra maior.</p>
+<p><strong>Aplicação:</strong> Injeção</p>
+<p><strong>Tempo de Início:</strong> Náusea após 1D3 minutos, Paralisia após 3D6 minutos, Asfixia na conclusão</p>
+<p><strong>Duração:</strong> 1 hora</p>
+<p><strong>Tempo de Resistência:</strong> A vítima deve fazer um teste de Resistência no Tempo de Início de cada estágio do veneno. Uma falha indica que a Condição fez efeito.</p>
+<p><strong>Potência:</strong> 80</p>
+<p><strong>Resistência:</strong> Resiliência</p>
+<p><strong>Condições:</strong> Náusea, Paralisia, Asfixia. O veneno inicialmente faz com que a vítima comece a sentir náuseas se o primeiro teste de Resistência falhar. O local mordido então sofre paralisia se o segundo teste de Resistência falhar. No final da Duração, a vítima deve ter sucesso em um último teste de Resistência ou sofre insuficiência respiratória.</p>
+<p><strong>Antídoto/Cura:</strong> Antiveneno. Algumas culturas aperfeiçoaram remédios antiveneno, que têm uma Potência de 1D20+10. O antiveneno deve ser introduzido com um teste bem-sucedido de Primeiros Socorros ou Cura e soma sua Potência como bônus ao teste de Resiliência da vítima para combater o veneno durante toda a sua duração.</p>
+<h4 id="poção-do-sono"><a class="header" href="#poção-do-sono">Poção do Sono</a></h4>
+<p><strong>Aplicação:</strong> Ingestão</p>
+<p><strong>Tempo de Início:</strong> 1D8 minutos</p>
+<p><strong>Duração:</strong> 2D6 horas</p>
+<p><strong>Tempo de Resistência:</strong> A cada hora. O primeiro teste de Resistência deve ser feito no final do Tempo de Início e, depois, a cada hora. Um sucesso indica que a vítima acordou, mas permanece grogue pelo restante da Duração.</p>
+<p><strong>Potência:</strong> 75.</p>
+<p><strong>Resistência:</strong> Resiliência.</p>
+<p><strong>Condições:</strong> Inconsciência. Se a vítima falhar no teste de Resistência, ela cai em um sono profundo, permanecendo inconsciente até que consiga resistir à poção ou que a Duração expire. A vítima acorda sentindo-se grogue e letárgica, ganhando um nível de Fadiga além de quaisquer níveis já sofridos.</p>
+<p><strong>Antídoto/Cura:</strong> A seiva da dedaleira pode proteger contra os efeitos de uma poção do sono se for tomada antes do envenenamento. Caso contrário, não há método, exceto a magia, que possa neutralizar os efeitos.</p>
+<h3 id="quedas"><a class="header" href="#quedas">Quedas</a></h3>
+<p>Quedas podem acontecer por uma série de razões. Falhas ou falhas críticas em testes de Atletismo para escalar ou saltar muitas vezes resultam em quedas, e um Empurrão pode facilmente derrubar um Aventureiro de um precipício ou por cima de um parapeito. Um Aventureiro que sofre dano de uma queda termina caído no chão. Pontos de Armadura não reduzem o dano de queda.</p>
+<h5 id="distância-da-queda"><a class="header" href="#distância-da-queda">Distância da Queda</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Distância da Queda</th><th>Dano Sofrido</th></tr>
+</thead>
+<tbody>
+<tr><td>1m ou menos</td><td>Nenhum dano.</td></tr>
+<tr><td>2m a 5m</td><td>1D6 pontos de dano em um local aleatório.</td></tr>
+<tr><td>6m a 10m</td><td>2D6 pontos de dano em dois locais aleatórios.</td></tr>
+<tr><td>11m a 15m</td><td>3D6 pontos de dano em três locais aleatórios.</td></tr>
+<tr><td>16m a 20m</td><td>4D6 pontos de dano em quatro locais aleatórios.</td></tr>
+<tr><td>+5m</td><td>+1D6 de dano.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Uma criatura de TAM 8 a 9 trata a distância da queda como um metro a menos. Uma criatura de TAM 6 a 7 trata a distância da queda como três metros a menos. Uma criatura de TAM 4 a 5 trata a distância da queda como cinco metros a menos. Uma criatura de TAM 2 a 3 trata a distância da queda como oito metros a menos. Uma criatura de TAM 1 ou menos trata a distância da queda como 10 metros a menos.</p>
+<p>Desde que o Aventureiro não tenha sido surpreendido, ele pode tentar um teste de Acrobacia para atenuar o dano da queda – um teste bem-sucedido permite que o Aventureiro trate a queda como se ela fosse dois metros menor do que realmente é. Além disso, desde que esse teste seja um sucesso e o Aventureiro não seja reduzido a 0 Pontos de Vida em um local por causa da queda, o Aventureiro aterrissa com relativa segurança e não fica caído no chão.</p>
+<p>Aventureiros que caem em superfícies macias (como musgo espesso ou um monte de feno) podem tratar a distância da queda como metade para fins de dano. O Mestre decidirá se isso se aplica ou não.</p>
+<p>Aventureiros que caem em superfícies nocivas (como estacas em um fosso ou um piso de concreto borbulhando com duas polegadas de ácido) sofrerão os efeitos da superfície em todos os locais que sofrerem dano na queda.</p>
+<h3 id="objetos-em-queda"><a class="header" href="#objetos-em-queda">Objetos em Queda</a></h3>
+<p>Um objeto em queda causa uma quantidade de dano baseada em seu TAM e na distância da queda. Um objeto causa 1D6 de dano para cada seis pontos de TAM (ou fração disso), mais uma quantidade de dano igual à da coluna Dano Sofrido da tabela Distância da Queda – incluindo quaisquer ajustes para objetos de tamanho menor.</p>
+<p><em>Por exemplo, uma bigorna com TAM 10 inflige 2D6 de dano. Se essa bigorna caísse de uma altura de 10 metros, ela causaria mais 2D6 de dano! Se uma pequena pedra de TAM 1 caísse da mesma altura, ela infligiria 1D6 de dano, mas não ganharia nenhum dano extra pela queda.</em></p>
+<h3 id="fogofrio"><a class="header" href="#fogofrio">Fogo/Frio</a></h3>
+<p>O fogo e o calor intenso podem vir de inúmeras fontes, como chamas expostas ou metal superaquecido.</p>
+<p>Um Aventureiro normalmente sofre dano de fogo ou calor em um Local de Acerto específico. No entanto, se um Aventureiro estiver imerso na fonte do dano (como dentro de um cômodo em chamas ou queimado em uma fogueira), então todos os locais sofrerão o dano que o fogo causa. A quantidade de dano sofrido por fogo ou calor dependerá de sua intensidade, como mostrado na tabela Fogo e Calor. O dano da fonte de calor é aplicado a cada Rodada de Combate até que a fonte seja extinta ou removida, ou que o Aventureiro consiga escapar dela.</p>
+<h5 id="fogo-e-calor"><a class="header" href="#fogo-e-calor">Fogo e Calor</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Fonte do Dano</th><th>Exemplo</th><th style="text-align: center">Dano</th></tr>
+</thead>
+<tbody>
+<tr><td>Chama</td><td>Vela</td><td style="text-align: center">1 ponto</td></tr>
+<tr><td>Chama Grande</td><td>Tocha acesa</td><td style="text-align: center">1D4 pontos</td></tr>
+<tr><td>Fogo Pequeno</td><td>Fogueira de acampamento, fogo de cozinha</td><td style="text-align: center">1D6 pontos</td></tr>
+<tr><td>Fogo Grande</td><td>Vapor escaldante, grandes fogueiras, cômodos em chamas</td><td style="text-align: center">2D6 pontos</td></tr>
+<tr><td>Inferno</td><td>Lava, interior de um alto-forno</td><td style="text-align: center">3D6 pontos</td></tr>
+</tbody>
+</table>
+</div>
+<p>O frio pode ser tão mortal quanto o fogo, embora geralmente seja mais difícil de usar como arma letal. Se algo for frio o bastante para causar dano, causará dano de acordo com sua intensidade, assim como o fogo ou o calor.</p>
+<h5 id="frio"><a class="header" href="#frio">Frio</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Intensidade do Dano</th><th style="text-align: center">Exemplo</th><th style="text-align: center">Dano</th></tr>
+</thead>
+<tbody>
+<tr><td>Friagem</td><td style="text-align: center">Um vento de inverno</td><td style="text-align: center">1 ponto</td></tr>
+<tr><td>Frio</td><td style="text-align: center">Um lago congelado</td><td style="text-align: center">1D4 pontos</td></tr>
+<tr><td>Frio Intenso</td><td style="text-align: center">Ondas do oceano</td><td style="text-align: center">1D6 pontos</td></tr>
+<tr><td>Congelante</td><td style="text-align: center">Ambiente ártico, verão</td><td style="text-align: center">2D6 pontos</td></tr>
+<tr><td>Intensamente Congelante</td><td style="text-align: center">Ambiente ártico, inverno</td><td style="text-align: center">3D6 pontos</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="tempo-livre"><a class="header" href="#tempo-livre">Tempo Livre</a></h2>
+<p>O tempo livre é o período entre aventuras em que os Aventureiros passam suas horas relaxando, treinando, farreando, pesquisando ou simplesmente seguindo com suas vidas comuns. Ele não é, deliberadamente, um período que exija que o Mestre invista em grandes detalhes, mas pode ser interessante e divertido descobrir o que os Aventureiros andaram fazendo em seu tempo livre e, talvez, usar algumas de suas atividades como base para um cenário ou como parte de um.</p>
+<h3 id="atividades"><a class="header" href="#atividades">Atividades</a></h3>
+<p>Os Aventureiros podem se dedicar a inúmeras atividades durante o Tempo Livre, e não precisam ser específicos sobre elas, a menos que estejam associadas a melhorar o Aventureiro de alguma forma ou possam ter uma implicação útil para outras aventuras.</p>
+<p>Se o Mestre (e os jogadores) quiserem saber o que acontece com seus Aventureiros durante o Tempo Livre e não quiserem preencher as lacunas deliberadamente, aqui estão algumas sugestões de atividades comuns.</p>
+<h4 id="bicos"><a class="header" href="#bicos">Bicos</a></h4>
+<p>O Aventureiro aceita um trabalho pago, de meio período, usando suas perícias de Aventureiro. O trabalho geralmente não é perigoso e é relativamente mal pago. Escolha um bico ou jogue ao acaso. Para ver quanto o Aventureiro ganha, decida quantos dias são gastos no bico e multiplique pelo valor de Pagamento por Dia, ou jogue 1D20 para determinar aleatoriamente o número de dias.</p>
+<p>Para ver quão bem-sucedido foi o Aventureiro no trabalho, jogue um segundo 1D20. Se o resultado for 20, isso indica que o Aventureiro foi demitido por algum motivo e o pagamento foi retido (ou pior). Se o resultado for 1, então o Aventureiro prestou um serviço excelente. Dobre os ganhos do trabalho.</p>
+<h5 id="tabela-de-bicos"><a class="header" href="#tabela-de-bicos">Tabela de Bicos</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D20</th><th style="text-align: center">Trabalho</th><th style="text-align: center">Pagamento por Dia</th><th>Observações</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td style="text-align: center">Taverneiro</td><td style="text-align: center">5 PC</td><td>Hospedagem grátis</td></tr>
+<tr><td>2</td><td style="text-align: center">Bardo/Artista de Rua</td><td style="text-align: center">1D8 PC</td><td></td></tr>
+<tr><td>3</td><td style="text-align: center">Guarda-costas</td><td style="text-align: center">1D4 PP</td><td>Hospedagem grátis</td></tr>
+<tr><td>4</td><td style="text-align: center">Leão de Chácara</td><td style="text-align: center">1D2 PP</td><td>Bebida grátis</td></tr>
+<tr><td>5</td><td style="text-align: center">Arrombamento</td><td style="text-align: center">1D100 PP</td><td></td></tr>
+<tr><td>6</td><td style="text-align: center">Peão de Fazenda</td><td style="text-align: center">3 PC</td><td>Hospedagem grátis</td></tr>
+<tr><td>7</td><td style="text-align: center">Apostador</td><td style="text-align: center">1D100 PP</td><td>Conjunto de dados ou cartas grátis</td></tr>
+<tr><td>8</td><td style="text-align: center">Coveiro</td><td style="text-align: center">3 PC</td><td>Pá grátis</td></tr>
+<tr><td>9</td><td style="text-align: center">Caçador</td><td style="text-align: center">1D10 PP</td><td>Comida grátis</td></tr>
+<tr><td>10</td><td style="text-align: center">Bibliotecário/Assistente de Pesquisa</td><td style="text-align: center">2 PP</td><td>Pode fazer pesquisa pessoal enquanto trabalha</td></tr>
+<tr><td>11</td><td style="text-align: center">Política Local</td><td style="text-align: center">2D4 PP</td><td></td></tr>
+<tr><td>12</td><td style="text-align: center">Trabalhador Braçal</td><td style="text-align: center">3 PC</td><td></td></tr>
+<tr><td>13</td><td style="text-align: center">Serviço na Milícia</td><td style="text-align: center">2 PP</td><td>Comida e hospedagem grátis</td></tr>
+<tr><td>14</td><td style="text-align: center">Faz-tudo</td><td style="text-align: center">1D10 PC</td><td></td></tr>
+<tr><td>15</td><td style="text-align: center">Caçador de Ratos/Controle de Pragas</td><td style="text-align: center">2D4 PC</td><td>Rede grátis</td></tr>
+<tr><td>16</td><td style="text-align: center">Cobrador de Aluguel</td><td style="text-align: center">2D4 PC</td><td></td></tr>
+<tr><td>17</td><td style="text-align: center">Vendedor</td><td style="text-align: center">1D4 PP</td><td></td></tr>
+<tr><td>18</td><td style="text-align: center">Cobrador de Impostos</td><td style="text-align: center">1D6 PP</td><td></td></tr>
+<tr><td>19</td><td style="text-align: center">Professor</td><td style="text-align: center">8 PC</td><td>Giz e lousa grátis</td></tr>
+<tr><td>20</td><td style="text-align: center">Assistente de Templo</td><td style="text-align: center">2 PP</td><td>Hospedagem grátis</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="custo-de-vida"><a class="header" href="#custo-de-vida">Custo de Vida</a></h4>
+<p>Quando não estão se aventurando, os Aventureiros têm despesas de subsistência como todo mundo; comida, aluguel, impostos, vida social e assim por diante. É claro que o quanto um Aventureiro escolhe gastar depende quase inteiramente do que ele tem disponível para gastar. Viver luxuosamente para um Aventureiro pode parecer quase pobreza para outro, dependendo do que os Aventureiros estão acostumados.</p>
+<p>Use a tabela a seguir como um guia geral de despesas de subsistência. Os termos usados são relativos à quantidade de dinheiro que o Aventureiro tem disponível: ‘luxo’, para alguém com apenas algumas pratas na bolsa, pode ser tomar banho uma vez por semana. Para alguém com vários milhares, pode ser tomar banho de leite de jumenta todos os dias.</p>
+<h5 id="tabela-de-padrão-de-vida"><a class="header" href="#tabela-de-padrão-de-vida">Tabela de Padrão de Vida</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Padrão de Vida</th><th style="text-align: center">Proporção da Riqueza Pessoal gasta</th></tr>
+</thead>
+<tbody>
+<tr><td>Subsistência</td><td style="text-align: center">10%</td></tr>
+<tr><td>Dentro das Posses</td><td style="text-align: center">25%</td></tr>
+<tr><td>Confortável</td><td style="text-align: center">50%</td></tr>
+<tr><td>Luxuoso</td><td style="text-align: center">80%</td></tr>
+<tr><td>Ostentoso</td><td style="text-align: center">100% ou mais</td></tr>
+</tbody>
+</table>
+</div>
+<p>A quantia gasta em Custo de Vida não inclui quaisquer contribuições devidas a cultos ou guildas nem os custos de treinamento. Também não estão incluídos os custos de armas, armaduras ou outros bens individuais específicos usados em aventuras. Quando começa um período de Tempo Livre, os Aventureiros devem declarar que padrão de vida pretendem ter, depois de decidir sobre as atividades de treinamento e melhoria pessoal e de pagar quaisquer contribuições a cultos ou outros patronos. Esses custos devem ser deduzidos da riqueza pessoal de cada Aventureiro, e o restante é usado para determinar o padrão de vida desfrutado pelo resto do Tempo Livre.</p>
+<h2 id="carga"><a class="header" href="#carga">Carga</a></h2>
+<p>Apesar de suas preces mais fervorosas, os Aventureiros não conseguirão carregar cada arma, peça de armadura e baú de tesouro que descobrirem. Há um limite para o que um Aventureiro pode carregar, e aqueles que excederem esse limite não conseguirão se mover muito rápido.</p>
+<p>Cada peça de equipamento no capítulo Equipamento tem um valor de Carga (CAG), embora alguns itens sejam pequenos ou leves demais para ter um valor de CAG. Os Aventureiros geralmente podem ignorar os efeitos que eles têm sobre a Carga, a menos que comecem a carregar muitos deles – suponha que uma média de 20 desses itens equivalha a 1 CAG, desde que o Aventureiro tenha um meio adequado de carregá-los, como um saco ou uma mochila.</p>
+<p>Um Aventureiro pode carregar, sem penalidade, equipamento com um total de CAG menor ou igual à sua FOR+TAM.</p>
+<h3 id="sobrecarga"><a class="header" href="#sobrecarga">Sobrecarga</a></h3>
+<p>Um Aventureiro que carrega um total de CAG maior que sua FOR+TAM está Sobrecarregado.</p>
+<ul>
+<li>Aventureiros Sobrecarregados sofrem uma penalidade de –20% em todos os testes que exigem ações físicas, incluindo Testes de Perícia com armas e a maioria dos testes que têm DES ou FOR como Característica (sendo Mecanismos e Prestidigitação algumas das exceções).</li>
+<li>Aventureiros Sobrecarregados têm seu Movimento reduzido à metade. Eles também sofrem uma penalidade de –20% em todos os testes de Fadiga.</li>
+</ul>
+<h2 id="cura"><a class="header" href="#cura">Cura</a></h2>
+<p>A cura pode vir de várias fontes: as perícias Primeiros Socorros e Cura são óbvias, assim como a cura mágica na forma de feitiços: essas formas de cura são tratadas em suas respectivas descrições. No entanto, os Aventureiros também se curam naturalmente, e a velocidade da cura natural depende da Resiliência do Aventureiro.</p>
+<h3 id="cura-natural"><a class="header" href="#cura-natural">Cura Natural</a></h3>
+<p>A quantidade de Pontos de Vida que um Aventureiro recupera naturalmente é baseada no valor de Resiliência, como mostrado na Tabela de Cura Natural:</p>
+<h4 id="tabela-de-cura-natural"><a class="header" href="#tabela-de-cura-natural">Tabela de Cura Natural</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Valor de Resiliência</th><th style="text-align: center">Velocidade de Cura</th></tr>
+</thead>
+<tbody>
+<tr><td>01–10</td><td style="text-align: center">1 Ponto de Vida a cada 72 horas</td></tr>
+<tr><td>11–30</td><td style="text-align: center">1 Ponto de Vida a cada 48 horas</td></tr>
+<tr><td>31–50</td><td style="text-align: center">1 Ponto de Vida a cada 36 horas</td></tr>
+<tr><td>51–70</td><td style="text-align: center">1 Ponto de Vida a cada 24 horas</td></tr>
+<tr><td>71–90</td><td style="text-align: center">1 Ponto de Vida a cada 18 horas</td></tr>
+<tr><td>91+</td><td style="text-align: center">1 Ponto de Vida a cada 12 horas</td></tr>
+</tbody>
+</table>
+</div>
+<p>Há certas restrições à cura natural, como segue:</p>
+<ul>
+<li>Um Aventureiro não pode se envolver em nada além de atividade leve: se o Aventureiro fizer algo extenuante, então a velocidade de cura é tratada como um estágio abaixo na Tabela de Cura Natural; assim, um Aventureiro ferido com Resiliência 44% se cura a uma velocidade de 1 Ponto de Vida a cada 36 horas. Se ele decidisse ajudar seus colegas a defender a aldeia de um ataque, sua Velocidade de Cura cairia para 1 Ponto de Vida a cada 48 horas, enquanto ele estivesse envolvido em trabalhos relacionados à defesa da aldeia.</li>
+<li>A cura natural não cura um Ferimento Grave até que o local tenha sido tratado com um teste bem-sucedido de Cura (veja a perícia Cura no capítulo Perícias) ou que uma cura mágica significativa tenha sido aplicada.</li>
+</ul>
+<h3 id="cura-mágica"><a class="header" href="#cura-mágica">Cura Mágica</a></h3>
+<p>Seja como for obtida, por feitiço, oração ou poção, a cura mágica tem efeito instantâneo.</p>
+<p>Além da restauração de Pontos de Vida, qualquer local com um Ferimento Grave que receba a restauração de até mesmo um único Ponto de Vida por meio de cura mágica de poder compatível para imediatamente de sangrar e pode se beneficiar da cura natural.</p>
+<p>Se um Aventureiro tiver ficado inconsciente devido a um Ferimento Sério ou Grave, a restauração de um único Ponto de Vida no local ferido que causou a inconsciência o reanimará.</p>
+<p>A menos que esteja especificamente declarado na descrição da magia, a cura mágica não pode religar membros decepados nem reviver os mortos.</p>
+<h2 id="pontos-heroicos"><a class="header" href="#pontos-heroicos">Pontos Heroicos</a></h2>
+<p>Pontos Heroicos são parte da moeda de <em>Lendas</em>. Eles permitem que os Aventureiros se diferenciem das pessoas comuns, usando os Pontos Heroicos ganhos para obter uma vantagem sobre oponentes, encontrar uma saída em situações complicadas ou atenuar aquele golpe mortal que atravessa até a melhor defesa de um Aventureiro.</p>
+<p>Todo Aventureiro começa com um número fixo de Pontos Heroicos, que são usados ao longo de suas aventuras e Missões. Novos Aventureiros começam o jogo com dois Pontos Heroicos, e mais podem ser ganhos à medida que o jogo avança.</p>
+<p>Na conclusão de uma história, cada Aventureiro deve receber dois Pontos Heroicos. Isso pode ser modificado se o Aventureiro tiver agido de forma particularmente ruim ou heroica, o que dá uma faixa entre zero e quatro Pontos Heroicos concedidos. No entanto, os Pontos Heroicos não precisam ser reservados para o fim de uma história: se um Aventureiro realizar alguma ação ou feito que o Mestre considere especialmente heroico, ou que contribua significativamente para a atmosfera ou o progresso da história, então o Mestre pode fazer uma concessão imediata, a seu critério. Essas concessões nunca são um direito e não podem ser exigidas pelos jogadores para seus Aventureiros; elas são sempre decisão do Mestre. Nesses casos, as concessões avulsas devem ser de um único Ponto Heroico, e nenhum Aventureiro deve se beneficiar de mais de uma delas por história.</p>
+<blockquote>
+<h4 id="a-saga-de-alaric-3"><a class="header" href="#a-saga-de-alaric-3">A Saga de Alaric</a></h4>
+<p><em>Em uma batalha com um grupo de trolls, Thrace salva o dia com uma mistura de raciocínio rápido, táticas hábeis e poderosas estocadas com sua lança longa. Como sua iniciativa salva as vidas de Alaric e Lilina, o Mestre lhe concede imediatamente um Ponto Heroico no fim do combate. No final da sessão, e depois de mais heroísmo dos três Aventureiros, o Mestre concede a cada um deles dois Pontos Heroicos.</em></p>
+</blockquote>
+<h3 id="usando-pontos-heroicos"><a class="header" href="#usando-pontos-heroicos">Usando Pontos Heroicos</a></h3>
+<p>Pontos Heroicos podem ser usados de várias maneiras. Cada uma das opções a seguir custa um único Ponto Heroico. Uma vez gasto, um Ponto Heroico se perde para sempre.</p>
+<p><strong>Ação de Combate de Última Chance:</strong> Se um Aventureiro esgotou suas Ações de Combate durante uma luta e precisa encontrar aquele último sopro de energia desesperada para, talvez, evitar um fim sangrento, ele pode gastar um Ponto Heroico para ganhar uma Ação de Combate.</p>
+<p><strong>Segunda Chance:</strong> Um jogador pode refazer qualquer Teste de Perícia que afete seu Aventureiro. Pode ser um Teste de Perícia, uma jogada de dano ou qualquer outra coisa que tenha algum efeito sobre ele. Ele pode até mesmo forçar um oponente a refazer uma jogada de ataque ou de dano feita contra ele.</p>
+<p><em>Por exemplo, Alaric está envolvido em um Teste de Perícia oposto com seu grande rival, Owain. Ambos estão tentando impressionar a bela Selena com suas habilidades de contar histórias (usando Influência). Owain obteve um sucesso crítico, vencendo o sucesso normal de Alaric. Alaric então gasta um Ponto Heroico, forçando Owain a refazer seu teste de Influência: a nova jogada resulta em uma falha de Owain e, assim, Alaric vence a disputa e impressiona a risonha Selena com uma lembrança de última hora da luta heroica contra os trolls…</em></p>
+<p><strong>Golpe de Raspão:</strong> Um Aventureiro que sofra um Ferimento Grave pode gastar um Ponto Heroico para rebaixar o ferimento a um Ferimento Sério. Isso reduz o dano sofrido a um Ponto de Vida a menos do que seria necessário para infligir um Ferimento Grave.</p>
+<p><strong>Intuição Heroica:</strong> Um Ponto Heroico pode ser gasto para obter do Mestre uma dica ou pista que ajude o Aventureiro a resolver uma situação que o deixou em um impasse.</p>
+<p><em>Por exemplo, Alaric está preso no covil do troll e pode ouvir os guardas trolls se aproximando. Em pânico com a situação, ele realmente não sabe o que fazer a seguir. Alaric gasta um Ponto Heroico para uma Intuição Heroica: o Mestre sorri e informa ao jogador de Alaric que, de repente, ele sente contra o rosto uma vaga corrente de ar, que só poderia ter vindo da fresta de uma porta escondida. Isso leva Alaric a procurar, e ele encontra a saída bem a tempo. A Intuição Heroica salvou sua vida.</em></p>
+<p><strong>Habilidades Heroicas:</strong> O Aventureiro pode gastar Pontos Heroicos para adquirir uma Habilidade Heroica para a qual tenha se qualificado. Para mais detalhes, veja o capítulo Habilidades Heroicas.</p>
+<h2 id="fadiga"><a class="header" href="#fadiga">Fadiga</a></h2>
+<p>Os Aventureiros geralmente são indivíduos robustos, mas até os melhores deles ainda são apenas pessoas, com limites para o que podem realizar fisicamente. O maior guerreiro do mundo pode ter uma resistência fenomenal, mas nem ele conseguirá correr 10 milhas até uma aldeia sitiada e depois lutar por três horas sem parar. Quando os Aventureiros se envolvem em atividade física extenuante, eles correm o risco de sofrer Fadiga.</p>
+<p>A atividade física é dividida em três categorias: leve, média e pesada. O tempo que um Aventureiro pode se dedicar a uma atividade física sem correr o risco de ficar Exausto é determinado por sua CON, como detalhado em cada categoria de atividade física. Depois que esse tempo passa, o Aventureiro deve começar a fazer Testes de Perícia para resistir aos efeitos da exaustão.</p>
+<ul>
+<li><strong>Atividade Leve:</strong> Inclui viajar em um ritmo razoável, lançar feitiços ou carregar cargas leves. Os Aventureiros nunca se arriscam a sofrer Fadiga enquanto se dedicam a atividades leves.</li>
+<li><strong>Atividade Média:</strong> Inclui trabalho braçal exaustivo, correr, escalar ou nadar. Um Aventureiro pode se dedicar a uma atividade média por um número de minutos igual à sua CON antes de se arriscar a sofrer Fadiga. Depois que esse tempo passa, o Aventureiro deve fazer imediatamente um teste Simples (+20%) de Atletismo ou começa a sofrer os efeitos da Fadiga. Enquanto a atividade continuar, ele deve fazer outro teste Simples (+20%) de Atletismo a cada vez que passar um número de minutos igual à CON do Aventureiro.</li>
+<li><strong>Atividade Pesada:</strong> Inclui lutar em combate, correr em disparada, nadar e escalar em velocidade máxima. Um Aventureiro pode se dedicar a uma atividade pesada por um número de Ações de Combate igual à sua CON antes de se arriscar a sofrer Fadiga. Depois que esse tempo passa, o Aventureiro deve fazer imediatamente um teste Rotineiro (+0%) de Atletismo ou começa a sofrer os efeitos da Fadiga. Enquanto a atividade continuar, ele deve fazer outro teste Rotineiro (+0%) de Atletismo a cada vez que passar um número de Ações de Combate igual à CON do Aventureiro.</li>
+</ul>
+<p>Observe que algumas versões de atividade média ou pesada podem não exigir testes de Atletismo. O Mestre pode decidir que, para um Aventureiro escapar da Fadiga depois de uma longa noite na Grande Biblioteca à procura de pistas, um teste de Persistência é necessário em vez disso, já que o esforço mental conta como atividade média.</p>
+<h3 id="efeitos-da-fadiga"><a class="header" href="#efeitos-da-fadiga">Efeitos da Fadiga</a></h3>
+<p>Se um Aventureiro falhar em um teste enquanto se dedica a uma atividade média ou pesada, ele começará a mostrar Fadiga. Cada vez que falha em um teste de Fadiga, o Aventureiro desce um nível de Fadiga, como mostrado na tabela Níveis de Fadiga.</p>
+<h5 id="níveis-de-fadiga"><a class="header" href="#níveis-de-fadiga">Níveis de Fadiga</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Nível de Fadiga</th><th>Efeitos</th></tr>
+</thead>
+<tbody>
+<tr><td>Descansado</td><td>Nenhum.</td></tr>
+<tr><td>Ofegante</td><td>Todos os Testes de Perícia (incluindo novos testes para resistir à Fadiga) sofrem uma penalidade de –10%.</td></tr>
+<tr><td>Cansado</td><td>Todos os Testes de Perícia (incluindo novos testes para resistir à Fadiga) sofrem uma penalidade de –20%. O Movimento sofre uma penalidade de –1m.</td></tr>
+<tr><td>Extenuado</td><td>Todos os Testes de Perícia (incluindo novos testes para resistir à Fadiga) sofrem uma penalidade de –30%. O Movimento sofre uma penalidade de –1m. A Categoria de Ataque sofre uma penalidade de –2.</td></tr>
+<tr><td>Exausto</td><td>Todos os Testes de Perícia (incluindo novos testes para resistir à Fadiga) sofrem uma penalidade de –40%. O Movimento é reduzido à metade. A Categoria de Ataque sofre uma penalidade de –4. A DES é considerada 5 pontos menor para determinar as Ações de Combate.<br><br>O Aventureiro deve fazer um teste de Persistência a cada minuto ou cai inconsciente por 1D3x2 horas.</td></tr>
+<tr><td>Debilitado</td><td>Todos os Testes de Perícia (incluindo novos testes para resistir à Fadiga) sofrem uma penalidade de –50%. O Movimento é reduzido à metade. A Categoria de Ataque sofre uma penalidade de –6. A DES é considerada 10 pontos menor para determinar as Ações de Combate.<br><br>O Aventureiro deve fazer um teste Árduo de Persistência a cada Rodada de Combate ou cai inconsciente por 1D6x2 horas.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="tempo-e-fadiga"><a class="header" href="#tempo-e-fadiga">Tempo e Fadiga</a></h3>
+<p>Os Aventureiros, independentemente da atividade, se cansarão naturalmente. Depois que um Aventureiro ficar acordado por 10+CON horas, ele deve fazer um teste de Persistência ou desce um nível de Fadiga. Esse teste deve ser repetido para cada hora em que o Aventureiro permanecer acordado.</p>
+<h3 id="recuperando-se-da-fadiga"><a class="header" href="#recuperando-se-da-fadiga">Recuperando-se da Fadiga</a></h3>
+<p>Um Aventureiro sobe um nível de Fadiga para cada duas horas de descanso completo ou quatro horas de atividade leve. Um teste bem-sucedido de Primeiros Socorros ou Cura pode fazer um Aventureiro subir um nível de Fadiga uma vez por dia, mas não pode levar um Aventureiro acima de Ofegante.</p>
+<h3 id="exposição-fome-e-sede"><a class="header" href="#exposição-fome-e-sede">Exposição, Fome e Sede</a></h3>
+<p>Ermos gelados ou desertos de calor debilitante podem cobrar um preço terrível dos Aventureiros, assim como a fome e a sede.</p>
+<p>A exposição ocorre quando um Aventureiro não está suficientemente preparado contra um ambiente hostil, normalmente por causa de uma falha em um teste de Sobrevivência. Um Aventureiro normalmente pode sobreviver por um número de horas igual à sua CON antes de sofrer os efeitos da exposição, embora isso possa mudar de acordo com as condições climáticas.</p>
+<p>Um Aventureiro pode sobreviver por um número de dias igual à sua CON antes de ficar incapacitado pela fome, embora, depois de três dias, comece a sofrer uma penalidade de –10% em testes de Fadiga.</p>
+<p>Um Aventureiro pode sobreviver por um número de horas igual à sua CON x4 antes de sofrer sede crônica, embora ambientes particularmente áridos possam reduzir isso a CON x3 ou até CON x2.</p>
+<p>Sempre que um Aventureiro estiver sofrendo de exposição, fome ou sede, a penalidade nos testes de Fadiga dobra imediatamente para –20%. Além disso, o Aventureiro sofre automaticamente um ponto de dano em todos os locais a cada dia, para cada condição que estiver vivenciando. A cura natural ou mágica não cura esse dano – apenas abrigo, comida ou água suficientes podem remediar o problema e permitir que a cura natural ou mágica aconteça.</p>
+<h3 id="fadiga-abstrata"><a class="header" href="#fadiga-abstrata">Fadiga Abstrata</a></h3>
+<p>As regras padrão de Fadiga buscam um equilíbrio entre realismo e facilidade de jogo. No entanto, a critério do Mestre, elas podem ser ainda mais simplificadas para jogadores que acham acompanhar as rodadas passadas quase tão cansativo quanto o combate armado.</p>
+<p>O Mestre pode simplesmente pedir um teste Simples (+20%) de Atletismo depois de cada grande esforço de um Aventureiro ou antagonista. Um grande esforço pode ser: matar um inimigo, esvaziar uma câmara do tesouro, fugir de um inimigo, resistir a uma carga de cavalaria, liderar uma carga de infantaria, atravessar a nado um rio de correnteza rápida, escalar a muralha de um castelo e assim por diante. Ele deve se sentir livre para ajustar o ritmo até que ele e os jogadores se sintam confortáveis – alguns grupos podem concordar que são necessárias três mortes (ou grandes duelos) para provocar um teste de Fadiga. Outros grupos podem decidir que a primeira morte merece um teste Simples (+20%) de Atletismo, a segunda e a terceira um teste Rotineiro (+0%) de Atletismo, a quarta e a quinta um teste Árduo (–20%) de Atletismo e assim por diante. Um descanso entre combates pode ‘zerar’ esse relógio.</p>
+<p>Os efeitos da Fadiga abstrata são os mesmos dados nas regras normais.</p>
+<h2 id="objetos-inanimados"><a class="header" href="#objetos-inanimados">Objetos Inanimados</a></h2>
+<p>Assim como os Aventureiros, objetos inanimados – como portas, paredes, estátuas e assim por diante – também podem sofrer dano.</p>
+<p>Todos os objetos inanimados têm Pontos de Armadura e Pontos de Vida. Exceto nas circunstâncias mais incomuns, ataques a objetos inanimados acertam automaticamente – os Aventureiros simplesmente precisam calcular quanto dano causam.</p>
+<p>Os Pontos de Armadura do objeto são deduzidos de qualquer dano causado, como normalmente, e o restante é aplicado aos seus Pontos de Vida. Quando os Pontos de Vida de um objeto são reduzidos a zero, ele está destruído e inutilizado.</p>
+<p>Objetos inanimados que provavelmente bloquearão ou prenderão os Aventureiros, como portas ou cordas, têm valores de Pontos de Armadura e Pontos de Vida. Para arrombar uma porta ou romper suas amarras, um Aventureiro deve ter sucesso em um teste de Musculatura, de Desarmado ou de ataque com arma, conforme apropriado. Um teste bem-sucedido causa dano ao item de acordo com o tipo de arma; um teste que falha simplesmente não aplicou força ou dano suficiente para deteriorar a condição do item. Quando os Pontos de Vida do objeto chegam a zero, o item está quebrado ou partido. Nos casos em que se usa Musculatura (para romper uma corda, por exemplo), um teste bem-sucedido inflige o mesmo dano que um ataque Desarmado.</p>
+<p>A tabela Objetos Inanimados dá uma variedade de exemplos de objetos inanimados, junto com seus Pontos de Armadura e Pontos de Vida.</p>
+<h5 id="objetos-inanimados-1"><a class="header" href="#objetos-inanimados-1">Objetos Inanimados</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Objeto</th><th style="text-align: center">Pontos de Armadura</th><th style="text-align: center">Pontos de Vida</th></tr>
+</thead>
+<tbody>
+<tr><td>Adaga</td><td style="text-align: center">6</td><td style="text-align: center">4</td></tr>
+<tr><td>Cadeira de madeira</td><td style="text-align: center">2</td><td style="text-align: center">6</td></tr>
+<tr><td>Cerca de madeira (seção de 2m)</td><td style="text-align: center">4</td><td style="text-align: center">5</td></tr>
+<tr><td>Clava</td><td style="text-align: center">4</td><td style="text-align: center">4</td></tr>
+<tr><td>Corda</td><td style="text-align: center">6</td><td style="text-align: center">3</td></tr>
+<tr><td>Corrente/grilhão</td><td style="text-align: center">8</td><td style="text-align: center">8</td></tr>
+<tr><td>Espada de guerra</td><td style="text-align: center">6</td><td style="text-align: center">10</td></tr>
+<tr><td>Muralha de castelo (seção de 2m)</td><td style="text-align: center">10</td><td style="text-align: center">250</td></tr>
+<tr><td>Parede de cabana (seção de 2m)</td><td style="text-align: center">3</td><td style="text-align: center">15</td></tr>
+<tr><td>Pedregulho</td><td style="text-align: center">10</td><td style="text-align: center">40</td></tr>
+<tr><td>Porta de ferro</td><td style="text-align: center">12</td><td style="text-align: center">75</td></tr>
+<tr><td>Porta de madeira (normal)</td><td style="text-align: center">4</td><td style="text-align: center">25</td></tr>
+<tr><td>Porta de madeira (reforçada)</td><td style="text-align: center">6</td><td style="text-align: center">30</td></tr>
+<tr><td>Portão de castelo</td><td style="text-align: center">8</td><td style="text-align: center">120</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="objetos-inanimados-e-armas"><a class="header" href="#objetos-inanimados-e-armas">Objetos Inanimados e Armas</a></h3>
+<p>Uma arma é projetada para cortar carne, não pedra. Usar uma arma em um objeto inanimado com Pontos de Armadura iguais ou maiores que os da arma causa dano tanto ao objeto quanto à arma. Por exemplo, usar uma espada de guerra em um pedregulho certamente danificará o pedregulho, mas a própria espada de guerra será destruída muito antes dele. Certas ferramentas e armas, como a picareta de mineração (veja Itens Gerais no capítulo Equipamento), são projetadas para uso em rocha e não seriam destruídas se usadas em um pedregulho.</p>
+<p>O Mestre deve usar o bom senso sobre que armas ou ferramentas podem afetar que objetos. Por exemplo, um guerreiro com uma espada pode facilmente cortar uma corda, mas outro armado apenas com um malho provavelmente terá muito mais dificuldade.</p>
+<h2 id="movimento"><a class="header" href="#movimento">Movimento</a></h2>
+<p>O Movimento base humano padrão é de oito metros por Rodada de Combate, em ritmo de caminhada. Ao correr em disparada, a taxa de Movimento é multiplicada por cinco; no entanto, um Aventureiro só pode manter a disparada por um número de Rodadas de Combate igual à sua CON antes de precisar fazer um teste de Fadiga.</p>
+<p>A tabela Movimento Comparado resume as distâncias típicas percorridas por criaturas de diferentes taxas de Movimento base, em vários períodos de tempo.</p>
+<h5 id="movimento-comparado"><a class="header" href="#movimento-comparado">Movimento Comparado</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Período de Tempo</th><th style="text-align: center">Movimento 4m</th><th style="text-align: center">Movimento 6m</th><th style="text-align: center">Movimento 8m</th><th style="text-align: center">Movimento 10m</th><th style="text-align: center">Movimento 12m</th><th style="text-align: center">Movimento 16m</th><th style="text-align: center">Movimento 20m</th></tr>
+</thead>
+<tbody>
+<tr><td>Rodada de Combate</td><td style="text-align: center">4m (20m em disparada)</td><td style="text-align: center">6m (30m em disparada)</td><td style="text-align: center">8m (40m em disparada)</td><td style="text-align: center">10m (50m em disparada)</td><td style="text-align: center">12m (60m em disparada)</td><td style="text-align: center">16m (80m em disparada)</td><td style="text-align: center">20m (100m em disparada)</td></tr>
+<tr><td>Minuto</td><td style="text-align: center">48m (240m em disparada)</td><td style="text-align: center">72m (360m em disparada)</td><td style="text-align: center">96m (480m em disparada)</td><td style="text-align: center">120m (600m em disparada)</td><td style="text-align: center">144m (720m em disparada)</td><td style="text-align: center">192m (960m em disparada)</td><td style="text-align: center">240m (1.200m em disparada)</td></tr>
+<tr><td>Hora</td><td style="text-align: center">2,8km</td><td style="text-align: center">4,3km</td><td style="text-align: center">5,6km</td><td style="text-align: center">7,2km</td><td style="text-align: center">8,6km</td><td style="text-align: center">11,2km</td><td style="text-align: center">14,4km</td></tr>
+<tr><td>Dia (12 horas)</td><td style="text-align: center">33,6km</td><td style="text-align: center">51,6km</td><td style="text-align: center">67,2km</td><td style="text-align: center">86,4km</td><td style="text-align: center">103,2km</td><td style="text-align: center">134,4km</td><td style="text-align: center">172,8km</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="movimento-com-armadura"><a class="header" href="#movimento-com-armadura">Movimento com Armadura</a></h3>
+<p>A armadura que um Aventureiro usa atua contra a taxa de Movimento e certos tipos de ações, como nadar ou escalar.</p>
+<p><em>Penalidade de Armadura = Total de Pontos de Armadura em todos os locais, dividido por cinco e arredondado para cima. Assim, uma armadura de placas completa (6 PA em sete locais) dá uma Penalidade de Armadura de 42/5 = –9</em></p>
+<p>Os efeitos da Penalidade de Armadura sobre o Movimento de um Aventureiro são os seguintes:</p>
+<ul>
+<li><strong>Caminhar ou trotar levemente:</strong> A armadura não interfere nesse movimento, embora possa aumentar o nível de Fadiga (veja a seção Fadiga).</li>
+<li><strong>Correr em disparada:</strong> Multiplique o Movimento base por cinco e subtraia a Penalidade de Armadura. O resultado é a velocidade com que o Aventureiro pode se mover durante perseguições curtas ou ao investir. <em>Por exemplo, um Aventureiro usando uma armadura de placas completa pode correr em disparada ou investir a 31 metros por Rodada de Combate</em>.</li>
+<li><strong>Nadar:</strong> Divida o Movimento base por dois e subtraia a Penalidade de Armadura. Se o resultado for zero, o Aventureiro não pode se mover e mal consegue se manter à tona. Se o Movimento for negativo, então o Aventureiro afunda. <em>Por exemplo, o Aventureiro usando uma armadura de placas completa, com uma penalidade de –9, tem um Movimento de Natação de 4–9 = –5: o Aventureiro afundará se tentar nadar com sua armadura.</em></li>
+<li><strong>Escalar uma superfície irregular (árvores, encostas íngremes e assim por diante):</strong> A Penalidade de Armadura é subtraída de três quartos do Movimento base (seis metros por Ação de Combate para Aventureiros humanos). Se o resultado for zero ou menos, eles estão sobrecarregados demais pela armadura para escalar. <em>Assim, nosso herói em sua armadura de placas não pode escalar, pois seu Movimento de Escalada é 6–9 = –3.</em></li>
+<li><strong>Escalar uma superfície vertical (muros, paredões e assim por diante):</strong> A Penalidade de Armadura é subtraída da metade do Movimento base. Assim como ao escalar uma superfície irregular, se o resultado for zero ou menos, o Aventureiro não pode escalar.</li>
+<li><strong>Saltar:</strong> Reduza a distância em metros que o Aventureiro pode saltar (veja a perícia Atletismo no capítulo Perícias) pela Penalidade de Armadura dividida por dois. Para saltos parados, essa redução é a metade.</li>
+</ul>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../pt-BR/3_Perícias.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../pt-BR/5_Equipamento.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../pt-BR/3_Perícias.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../pt-BR/5_Equipamento.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
