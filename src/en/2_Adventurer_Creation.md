@@ -6,23 +6,23 @@ _Legend_ characters are called _Adventurers_ and this chapter explains how they 
 
 Every Adventurer is comprised of certain game statistics that describe the character and what he is capable of. These statistics are as follows:
 
-**Characteristics** — Seven Characteristics define an Adventurer: Strength, Constitution, Size, Intelligence, Power, Dexterity and Charisma. These are physical and mental attributes that define how strong, resilient, large, clever, quick and charismatic the Adventurer is. From these seven Characteristics all other game statistics flow.
+**Characteristics** – Seven Characteristics define an Adventurer: Strength, Constitution, Size, Intelligence, Power, Dexterity and Charisma. These are physical and mental attributes that define how strong, resilient, large, clever, quick and charismatic the Adventurer is. From these seven Characteristics all other game statistics flow.
 
-**Attributes** — Derived from the seven Characteristics, Attributes are secondary statistics that provide modifiers for certain actions or determine particular capabilities. Each is described in more detail later in this chapter but the attributes are: Combat Actions, Damage Modifiers, Improvement Roll Modifiers, Hit Points, Magic Points, Strike Rank and Movement.
+**Attributes** – Derived from the seven Characteristics, Attributes are secondary statistics that provide modifiers for certain actions or determine particular capabilities. Each is described in more detail later in this chapter but the attributes are: Combat Actions, Damage Modifiers, Improvement Roll Modifiers, Hit Points, Magic Points, Strike Rank and Movement.
 
-**Skills** — Skills are the engine room of a _Legend_ Adventurer. Skills are particular talents, abilities, capabilities and professional skills that are shaped by an Adventurer's culture, the profession he has chosen for himself and the way he has chosen to develop his interests and competencies. Skills are divided into Common and Advanced; Common skills are common to all Adventurers. Advanced skills differ from one Adventurer to another, reflecting culture, profession and individual interests. However all skills work in the same way and have starting values derived from a combination, or multiple, of the seven Characteristics.
+**Skills** – Skills are the engine room of a _Legend_ Adventurer. Skills are particular talents, abilities, capabilities and professional skills that are shaped by an Adventurer's culture, the profession he has chosen for himself and the way he has chosen to develop his interests and competencies. Skills are divided into Common and Advanced; Common skills are common to all Adventurers. Advanced skills differ from one Adventurer to another, reflecting culture, profession and individual interests. However all skills work in the same way and have starting values derived from a combination, or multiple, of the seven Characteristics.
 
-**Community** — No man is an island. Even before your Adventurer has set forth on his career as a potential hero, he has been supported by family, friends and allies. He may also have made valuable contacts, gained a few rivals and perhaps even some enemies. An Adventurer's Community is a summary of those people he knows and may be able to call upon in the future — or who may call upon him.
+**Community** – No man is an island. Even before your Adventurer has set forth on his career as a potential hero, he has been supported by family, friends and allies. He may also have made valuable contacts, gained a few rivals and perhaps even some enemies. An Adventurer's Community is a summary of those people he knows and may be able to call upon in the future – or who may call upon him.
 
-**Magic, Weapons, Equipment** and so on — In addition to these game statistics every Adventurer has additional information relating to what magic they know (if any), weapons they are experienced in using, equipment they carry and other pertinent information about the Adventurer in the here and now. These elements are introduced at the appropriate points in the Adventurer Creation process and later in this book.
+**Magic, Weapons, Equipment** and so on – In addition to these game statistics every Adventurer has additional information relating to what magic they know (if any), weapons they are experienced in using, equipment they carry and other pertinent information about the Adventurer in the here and now. These elements are introduced at the appropriate points in the Adventurer Creation process and later in this book.
 
-There is a sample _Legend_ Adventurer sheet at the end of this chapter in the original book. It has sections for all the information described here, and more, and is used during play as a record of your Adventurer's current status. Various statistics — skills, for example, and Hit Points — will change frequently during the game, so complete the Adventurer sheet in pencil and keep an eraser handy to make changes as they occur.
+There is a sample _Legend_ Adventurer sheet at the end of this chapter in the original book. It has sections for all the information described here, and more, and is used during play as a record of your Adventurer's current status. Various statistics – skills, for example, and Hit Points – will change frequently during the game, so complete the Adventurer sheet in pencil and keep an eraser handy to make changes as they occur.
 
 Permission is granted to make copies of the _Legend_ Adventurer Sheet for personal use. A downloadable copy can be found at [www.mongoosepublishing.com](http://www.mongoosepublishing.com).
 
 ## Characteristics
 
-Every Adventurer, creature, monster and Non-Player Character in _Legend_ is defined by the same seven Characteristics. These are the building blocks for every other aspect of a _Legend_ Adventurer, describing their physical, mental and spiritual status. The higher the figure, for a Characteristic, the better. Low scores in Characteristics tend to mean weakness or ill-health — although much depends on the race that the Characteristics describe; some races have a low statistical range simply due to their natural physiology so a low score in a Characteristic might indicate a perfectly normal state of existence. A dwarf, for example, is always likely to have a lower SIZ than a human.
+Every Adventurer, creature, monster and Non-Player Character in _Legend_ is defined by the same seven Characteristics. These are the building blocks for every other aspect of a _Legend_ Adventurer, describing their physical, mental and spiritual status. The higher the figure, for a Characteristic, the better. Low scores in Characteristics tend to mean weakness or ill-health – although much depends on the race that the Characteristics describe; some races have a low statistical range simply due to their natural physiology so a low score in a Characteristic might indicate a perfectly normal state of existence. A dwarf, for example, is always likely to have a lower SIZ than a human.
 
 For your first Adventurer it is recommended that you create a human. Other races are available and because all creatures in _Legend_ are defined in the same way, it means that just about any race or creature type can be created as an Adventurer. Humans, however, are the easiest to understand and the wisest choice for a new Adventurer. Human Characteristics range between 3 and 21 although the upper limit for a starting Adventurer is likely to be 18.
 
@@ -48,15 +48,15 @@ INT is also used as a bonus when rolling to improve skills. See the Skills chapt
 
 #### Power (POW)
 
-A somewhat abstract Characteristic, POW represents the force of both an Adventurer's soul and his innate magical and spiritual presence. The more Power an Adventurer has, the greater their force of will, confidence and capacity for magic. Human POW cannot naturally exceed 21. POW can also be pledged to show devotion to the gods and in exchange for certain divine gifts or benefits. If POW is reduced to zero, the Adventurer usually dies — either completely sapped of his soul or his spirit has been taken into the gods' care. However, depending on circumstances, an Adventurer can exist with zero POW — but may have ceased to be human altogether.
+A somewhat abstract Characteristic, POW represents the force of both an Adventurer's soul and his innate magical and spiritual presence. The more Power an Adventurer has, the greater their force of will, confidence and capacity for magic. Human POW cannot naturally exceed 21. POW can also be pledged to show devotion to the gods and in exchange for certain divine gifts or benefits. If POW is reduced to zero, the Adventurer usually dies – either completely sapped of his soul or his spirit has been taken into the gods' care. However, depending on circumstances, an Adventurer can exist with zero POW – but may have ceased to be human altogether.
 
 #### Dexterity (DEX)
 
-A measure of physical co-ordination, agility, suppleness and nimbleness, DEX is an important component in many physical skills. A decent DEX represents someone who is quick, keen of eye and fleet of movement. DEX determines how often in a fight an Adventurer can strike or defend himself — an important consideration if he is outnumbered or the skill of his foes is perhaps greater than his own. Human DEX cannot naturally exceed 21. If it is reduced to zero, the Adventurer is paralysed completely and cannot move in any way until DEX is recovered in some way (through healing or magic, for instance).
+A measure of physical co-ordination, agility, suppleness and nimbleness, DEX is an important component in many physical skills. A decent DEX represents someone who is quick, keen of eye and fleet of movement. DEX determines how often in a fight an Adventurer can strike or defend himself – an important consideration if he is outnumbered or the skill of his foes is perhaps greater than his own. Human DEX cannot naturally exceed 21. If it is reduced to zero, the Adventurer is paralysed completely and cannot move in any way until DEX is recovered in some way (through healing or magic, for instance).
 
 #### Charisma (CHA)
 
-Charisma measures the force of personality. Adventurers with a high CHA have the ability to make friends easily, find themselves the focus of attention when it is needed (and sometimes when not) and persuade others to do things. Adventurers with a low CHA tend not to be noticed so readily or have a hard time making themselves heard. Charisma is not a measure of how beautiful or handsome an Adventurer is; it is, instead, an indicator of confidence and the ability to express one's self. Human CHA has no upper limit although it is rare for it to exceed 21. If reduced to zero in any way, then the Adventurer has become completely uncommunicative and emotionless — a shell of a person.
+Charisma measures the force of personality. Adventurers with a high CHA have the ability to make friends easily, find themselves the focus of attention when it is needed (and sometimes when not) and persuade others to do things. Adventurers with a low CHA tend not to be noticed so readily or have a hard time making themselves heard. Charisma is not a measure of how beautiful or handsome an Adventurer is; it is, instead, an indicator of confidence and the ability to express one's self. Human CHA has no upper limit although it is rare for it to exceed 21. If reduced to zero in any way, then the Adventurer has become completely uncommunicative and emotionless – a shell of a person.
 
 CHA also influences the number of Improvement Rolls the Adventurer has when opportunities for skill and Characteristic improvements come around.
 
@@ -72,7 +72,7 @@ Roll 3D6 for STR, CON, POW, DEX and CHA taking each dice roll result as it comes
 
 Roll 3D6 five times and choose which result will be allocated to which Characteristic from STR, CON, POW, DEX and CHA. Next, roll 2D6+6 twice and decide which score will be allocated to INT and which to SIZ.
 
-> #### Characteristic Values — Optional Rule
+> #### Characteristic Values – Optional Rule
 > 
 > In both Random Roll options Games Masters may wish to allow one, or both, of the following options:
 > 
@@ -94,7 +94,7 @@ Some players prefer not to roll dice to determine the Characteristics for their 
 
 Attributes are a series of game statistics that are derived from the Adventurer's Characteristic scores. Attributes represent capabilities that the Adventurer draws upon during the game to help resolve certain actions and outcomes. The attributes are as follows:
 
-> #### Alaric the Brave — An Example Adventurer
+> #### Alaric the Brave – An Example Adventurer
 > 
 > _Throughout_ Legend _we will follow the progress of Alaric the Brave: from initial dice rolls right through to his first few adventures. We begin at the beginning: with a blank Adventurer sheet, a pencil and some dice._
 > 
@@ -104,7 +104,7 @@ Attributes are a series of game statistics that are derived from the Adventurer'
 > 
 > _Alaric's player decides to allocate the results as follows: STR 12, CON 7, SIZ 14, INT 16, POW 14, DEX 13, CHA 10._
 > 
-> _Alaric is around the human average for Strength. He is no weight-lifter but neither is he a weakling. With CON 7, Alaric most likely suffers from coughs, sneezes and winter chills. He might have suffered an illness as a young child that has left his body weakened, or suffered some childhood injury that did not heal properly. SIZ 14 indicates Alaric is above average height. He stands taller than the other boys in his village and is stockier maybe. With INT 16 — Alaric is smart. He is observant, good at committing things to memory and has the ability to analyse problems and solve them quickly. His POW of 14 means his spirit is strong; with an above average Power score he will find working magic easier and will be noticeable to the gods who watch over his village. Alaric's DEX 13 is above average, so he is pretty agile and fast. He is noted for accuracy in various village games, such as horseshoe throwing. Finally, CHA 10 is about average: Alaric is personable but not especially so. People know who Alaric is but he does not stand out from the crowd._
+> _Alaric is around the human average for Strength. He is no weight-lifter but neither is he a weakling. With CON 7, Alaric most likely suffers from coughs, sneezes and winter chills. He might have suffered an illness as a young child that has left his body weakened, or suffered some childhood injury that did not heal properly. SIZ 14 indicates Alaric is above average height. He stands taller than the other boys in his village and is stockier maybe. With INT 16 – Alaric is smart. He is observant, good at committing things to memory and has the ability to analyse problems and solve them quickly. His POW of 14 means his spirit is strong; with an above average Power score he will find working magic easier and will be noticeable to the gods who watch over his village. Alaric's DEX 13 is above average, so he is pretty agile and fast. He is noted for accuracy in various village games, such as horseshoe throwing. Finally, CHA 10 is about average: Alaric is personable but not especially so. People know who Alaric is but he does not stand out from the crowd._
 
 ### Age
 
@@ -118,7 +118,7 @@ Their life experiences are most likely confined to the communities of their birt
 
 ### Combat Actions
 
-Adventurers frequently get into fights — from bar-room brawls, through duels of honour, to tense melees with vile monsters and up to pitched battles in the midst of a war surrounded by thousands of comrades.
+Adventurers frequently get into fights – from bar-room brawls, through duels of honour, to tense melees with vile monsters and up to pitched battles in the midst of a war surrounded by thousands of comrades.
 
 Combat Actions, abbreviated to CA, are the number of times that an Adventurer can act to either attack an enemy, defend himself from attack or perform some other action during battle.
 
@@ -135,7 +135,7 @@ The number of CA an Adventurer has during a Combat Round (a period of time expla
 
 > #### Alaric's Tale
 > 
-> _Alaric's DEX of 13 and INT of 16, added together and divided by 2, gives him 3 CA. In a fight, Alaric is going to be confident and fast enough to act several times — an advantage over slower opponents._
+> _Alaric's DEX of 13 and INT of 16, added together and divided by 2, gives him 3 CA. In a fight, Alaric is going to be confident and fast enough to act several times – an advantage over slower opponents._
 
 ### Damage Modifier
 
@@ -171,7 +171,7 @@ Note that the Damage Modifier can be negative. If an Adventurer is physically sm
 
 ### Hit Points
 
-In _Legend_ the body of every creature — human, animal and monster — is divided into a number of Hit Locations: each Hit Location has a number of Hit Points. Whenever a weapon strikes or a wound is taken, the place where it hits or where the wound affects is determined and damage applied to the Hit Points for that location.
+In _Legend_ the body of every creature – human, animal and monster – is divided into a number of Hit Locations: each Hit Location has a number of Hit Points. Whenever a weapon strikes or a wound is taken, the place where it hits or where the wound affects is determined and damage applied to the Hit Points for that location.
 
 Humans have seven Hit Locations: Head, Chest, Abdomen, Right Arm, Left Arm, Right Leg and Left Leg. The number of Hit Points each Hit Location has is based on CON and SIZ. Add the Adventurer's CON and SIZ scores together and cross reference the result on the Hit Points per Location table.
 
@@ -214,7 +214,7 @@ The CHA score provides either a penalty or a bonus to the number of Improvement 
 
 > #### Alaric's Tale
 > 
-> _Alaric's CHA of 10 means that he gains no Improvement Roll modifier when it comes to improving his skills and Characteristics; thus, if the Games Master allocates three Improvement Rolls to the Adventurers, Alaric takes advantage of all three. Had his CHA been higher though — say 15 — he would gain an additional Improvement Roll. Conversely, if his CHA was 6 or less, he would have one roll fewer than the number granted by the Games Master._
+> _Alaric's CHA of 10 means that he gains no Improvement Roll modifier when it comes to improving his skills and Characteristics; thus, if the Games Master allocates three Improvement Rolls to the Adventurers, Alaric takes advantage of all three. Had his CHA been higher though – say 15 – he would gain an additional Improvement Roll. Conversely, if his CHA was 6 or less, he would have one roll fewer than the number granted by the Games Master._
 
 ### Magic Points
 
@@ -239,7 +239,7 @@ Strike Rank is based on two components and is calculated as follows:
   - Add together INT and DEX and divide the result by two (rounding up). An Adventurer's speed of action is a combination ability to weigh-up his opponents and spot potential openings and opportunities, and his overall speed and quickness of action.
   - Subtract the Strike Rank penalty incurred through wearing armour. This is described in more detail in the Armour Penalty section of the Combat chapter but Adventurers who are wearing armour of any kind tend to have their movements restricted and have to handle the additional weight of their protection; this slows down the ability to react in a combat situation. The Strike Rank penalty for armour is the total amount of Armour Points the Adventurer is carrying, divided by 5 (rounded up).
 
-Natural armour — such as a dragon's scales — does not inflict a Strike Rank penalty. Similarly, armour provided by some magic spells does not inflict a Strike Rank penalty either.
+Natural armour – such as a dragon's scales – does not inflict a Strike Rank penalty. Similarly, armour provided by some magic spells does not inflict a Strike Rank penalty either.
 
 > #### Alaric's Tale
 > 
@@ -423,17 +423,17 @@ Every _Legend_ Adventurer receives an additional 250 Skill Points to spend on th
   - Add to a Common skill or Combat Style skill score.
   - Add to an Advanced skill score, as long as the Adventurer already possesses the skill.
   - Buy an Advanced skill. This costs 10 Free Skill Points and the Advanced skill starts at its basic Characteristic-derived score.
-  - Buy skills enabling Magic to be cast. If Common Magic is supported in the _Legend_ setting, then the Adventurer will already have this as a Common skill; otherwise it will need to be bought as an Advanced Skill. The other magic enabling skills are Pact (Deity) and Lore (Specific Theology) — for Divine cult members or Manipulation and Sorcery (Grimoire) for Sorcerers.
+  - Buy skills enabling Magic to be cast. If Common Magic is supported in the _Legend_ setting, then the Adventurer will already have this as a Common skill; otherwise it will need to be bought as an Advanced Skill. The other magic enabling skills are Pact (Deity) and Lore (Specific Theology) – for Divine cult members or Manipulation and Sorcery (Grimoire) for Sorcerers.
 
 **Important Note:** No single skill can benefit from more than 30 Free Skill Points. This means that an Advanced skill purchased with Free Skill Points cannot be increased by more than 20 points.
 
-_For example, if Alaric, as part of his Free Skill Points, chose to buy Tracking (an Advanced Skill), it would cost 10 Skill Points to buy the skill at its basic, Characteristic value — in this case Alaric's INT+CON, making it 23% — and Alaric would not be able to spend more than an additional 20 points on it meaning that, if he chose to raise it, the maximum it could be would be 43%._
+_For example, if Alaric, as part of his Free Skill Points, chose to buy Tracking (an Advanced Skill), it would cost 10 Skill Points to buy the skill at its basic, Characteristic value – in this case Alaric's INT+CON, making it 23% – and Alaric would not be able to spend more than an additional 20 points on it meaning that, if he chose to raise it, the maximum it could be would be 43%._
 
 > #### Alaric's Tale
 > 
 > _Coming from a barbarian culture, Alaric has a whole range of professions to choose from. Running through the list the one that appeals most is Warrior. Alaric's player reasons that because Alaric is big and reasonably clever, his size and smarts will give him an advantage in combat. He also decides that his father was a warrior too and, in a barbarian culture, it is a case of Like Father, Like Son._
 > 
-> _Choosing Warrior as his profession, Alaric gains +5% to Athletics, Brawn, Evade and Resilience. He also gains +10% to any two Combat Styles and, because he already has Spear and Shield and Dagger, he decides that he will improve these two Combat Styles. For his Advanced Skill, Alaric gains Lore (Tactics) — useful in cattle raids._
+> _Choosing Warrior as his profession, Alaric gains +5% to Athletics, Brawn, Evade and Resilience. He also gains +10% to any two Combat Styles and, because he already has Spear and Shield and Dagger, he decides that he will improve these two Combat Styles. For his Advanced Skill, Alaric gains Lore (Tactics) – useful in cattle raids._
 > 
 > _So, having determined cultural background and profession, Alaric's skills are now:_
 > 
@@ -502,8 +502,8 @@ Roll 1D100 on each column of the Family Ties Table to determine the parental sta
 | 01–20 | Both Parents present               | None     | Self Contained                              |
 | 21–40 | No Living Parents                  | 1D4      | 1D4 Aunts and Uncles on each parent's side  |
 | 41–60 | One birth parent plus step-parent | 1D6      | 1D6 Aunts and Uncles on each parent's side  |
-| 61–80 | Single Parent — Father             | 1D8      | 1D8 Aunts and Uncles on each parent's side  |
-| 81–00 | Single Parent — Mother             | 2D6      | 1D10 Aunts and Uncles on each parent's side |
+| 61–80 | Single Parent – Father             | 1D8      | 1D8 Aunts and Uncles on each parent's side  |
+| 81–00 | Single Parent – Mother             | 2D6      | 1D10 Aunts and Uncles on each parent's side |
 
 For large families it is recommended that details be left deliberately vague. Part of the fun is introducing that roguish or well-connected uncle or cousin at strategic points in a campaign or scenario, and keeping family details at a high level allows for considerable flexibility in developing interesting and intriguing plot twists.
 
@@ -529,15 +529,15 @@ How well is the family connected? Is it important or run-of-the-mill? Is it well
 | 91–95 | Family is considered well connected with other families and persons holding local and regional power           | 2 Contacts, 1 Rival and 1 Enemy    |
 | 96–00 | Family is considered well connected with other families and persons holding local, regional and national power | 2 Contacts, 2 Rivals and 2 Enemies |
 
-As an optional stage for the Adventurer's background, are they married? Roll 1D100 and compare it with the Adventurer's Influence skill. If the result is equal to, or less than, Influence then the Adventurer is married, should the player wish it. If the result is higher than the Influence skill he is unmarried. How happily the Adventurer is married is up to the player to decide — similarly, children. If the Adventurer wants to have children by his spouse then he may roll 1D3–1, giving a result of between 0 and 2 children, about right for Adventurers in these kinds of cultures and starting ages. The age of any children will be, again, 1D3–1, with a result of 0 indicating a new-born.
+As an optional stage for the Adventurer's background, are they married? Roll 1D100 and compare it with the Adventurer's Influence skill. If the result is equal to, or less than, Influence then the Adventurer is married, should the player wish it. If the result is higher than the Influence skill he is unmarried. How happily the Adventurer is married is up to the player to decide – similarly, children. If the Adventurer wants to have children by his spouse then he may roll 1D3–1, giving a result of between 0 and 2 children, about right for Adventurers in these kinds of cultures and starting ages. The age of any children will be, again, 1D3–1, with a result of 0 indicating a new-born.
 
 > #### Alaric's Tale
 > 
-> _On the Family Ties table, Alaric's rolls are 96 (Single Mother), 59 (1D6 Siblings — result of 4; he has two brothers and two sisters, Alaric's player decides) and 68 (1D8 relatives on each parent's side — a total of 9 in all). It is decided that Alaric's father died several years ago, when Alaric was no more than 10 years old, leaving his mother to raise him and his two brothers and two sisters with the help of their extensive family. Despite having lost his father, Alaric had plenty of male role-models in his life._
+> _On the Family Ties table, Alaric's rolls are 96 (Single Mother), 59 (1D6 Siblings – result of 4; he has two brothers and two sisters, Alaric's player decides) and 68 (1D8 relatives on each parent's side – a total of 9 in all). It is decided that Alaric's father died several years ago, when Alaric was no more than 10 years old, leaving his mother to raise him and his two brothers and two sisters with the help of their extensive family. Despite having lost his father, Alaric had plenty of male role-models in his life._
 > 
-> _For Family Reputation the roll is 91 — Alaric's extended family has an Excellent Reputation and this grants 1D3 (result 2) Allies or Contacts. Alaric chooses one of each and decides to detail them later. For Family Connections, the 1D100 roll is 33 — so Alaric's family has reasonable connections within the community._
+> _For Family Reputation the roll is 91 – Alaric's extended family has an Excellent Reputation and this grants 1D3 (result 2) Allies or Contacts. Alaric chooses one of each and decides to detail them later. For Family Connections, the 1D100 roll is 33 – so Alaric's family has reasonable connections within the community._
 > 
-> _Alaric's player decides that Alaric is unmarried — but has designs, to be explored further along in this part of Adventurer Creation._
+> _Alaric's player decides that Alaric is unmarried – but has designs, to be explored further along in this part of Adventurer Creation._
 
 ### Allies, Contacts, Enemies and Rivals
 
@@ -546,7 +546,7 @@ Through both his family and his personal dealings, an Adventurer may make acquai
   - **Contacts** are individuals that the Adventurer knows and has had friendly dealings with in the past. They have useful skills or positions and may be willing to aid the Adventurer.
   - **Allies** are individuals that the Adventurer knows and has had friendly dealings with in the past. Allies will actively go out of their way to provide aid when asked for it.
   - **Rivals** are people who hate or oppose the Adventurer and will attempt to interfere or harass him.
-  - **Enemies** are even worse than Rivals — a Rival will normally work within the law but an Enemy wants the Adventurer dead, imprisoned or otherwise doomed.
+  - **Enemies** are even worse than Rivals – a Rival will normally work within the law but an Enemy wants the Adventurer dead, imprisoned or otherwise doomed.
 
 Note any Allies, Contacts, Enemies or Rivals on the Adventurer sheet along with a little detail on why they have this relationship with the Adventurer. Players can give as much detail as they wish, from the sketchy (_Rival in the Clan_) to the detailed (_Harrick the Hairy is my Rival, because I disobeyed his orders while out hunting. He had me embarrassed in front of the clan elders, damn him! I'll have my revenge on him one day!_).
 
@@ -564,7 +564,7 @@ Of course the Cultural Background of the Adventurer will have some say in what t
 
 > #### Alaric's Tale
 > 
-> _For his Background Event Alaric's 1D100 roll is 76 — Raised by a Guild or Military Order. The Games Master knows this is not appropriate given what we know of Alaric already and suggests a re-roll. The result this time is 56 — Major Wound; Alaric suffered a major wound as a child that left him with a scar across his left leg. Alaric's player decides the wound was caused by a troll — the same troll that killed his father on a hunting expedition — and so now Alaric both fears and hates trolls: he wants revenge on the troll who murdered his father some day._
+> _For his Background Event Alaric's 1D100 roll is 76 – Raised by a Guild or Military Order. The Games Master knows this is not appropriate given what we know of Alaric already and suggests a re-roll. The result this time is 56 – Major Wound; Alaric suffered a major wound as a child that left him with a scar across his left leg. Alaric's player decides the wound was caused by a troll – the same troll that killed his father on a hunting expedition – and so now Alaric both fears and hates trolls: he wants revenge on the troll who murdered his father some day._
 
 ##### Background Events Table
 
@@ -574,31 +574,31 @@ Of course the Cultural Background of the Adventurer will have some say in what t
 | 02    | Afflicted by visions of a God or Goddess.                                                                                                                                                                                     |
 | 03    | Afflicted by visions of the future.                                                                                                                                                                                           |
 | 04    | Amnesia. No memory of life before age of 18. Unsure if current family is real or bogus.                                                                                                                                       |
-| 05–06 | Attacked or chased by a creature or monster — harbour a deep fear of the creatures as a result.                                                                                                                               |
-| 07–08 | Battle — Adventurer witnessed a great battle or other conflict.                                                                                                                                                               |
+| 05–06 | Attacked or chased by a creature or monster – harbour a deep fear of the creatures as a result.                                                                                                                               |
+| 07–08 | Battle – Adventurer witnessed a great battle or other conflict.                                                                                                                                                               |
 | 09    | Birth Mark. Adventurer has a prominent and unusual birth-mark that has been mistaken for the holy sign of a particular god.                                                                                                   |
 | 10    | Blind. Adventurer either born blind or struck by blindness later. Other senses have compensated.                                                                                                                              |
 | 11    | Body Double. The Adventurer is either a very close likeness or almost identical double of someone famous (or infamous).                                                                                                       |
 | 12    | Born under a significant conjunction of the stars and thus marked for greatness.                                                                                                                                              |
 | 13–15 | Brother or Sister died or killed.                                                                                                                                                                                             |
 | 16–18 | Bullied viciously by one or more youths.                                                                                                                                                                                      |
-| 19–20 | Childhood sweetheart — Adventurer was once married to childhood sweetheart.                                                                                                                                                   |
-| 21–22 | Childhood sweetheart lost — Adventurer's childhood sweetheart married a friend or rival.                                                                                                                                      |
+| 19–20 | Childhood sweetheart – Adventurer was once married to childhood sweetheart.                                                                                                                                                   |
+| 21–22 | Childhood sweetheart lost – Adventurer's childhood sweetheart married a friend or rival.                                                                                                                                      |
 | 23    | Deaf. Adventurer either born deaf or struck by deafness later. Other senses have compensated.                                                                                                                                 |
-| 24    | Destitution — the Adventurer's family fell into destitution.                                                                                                                                                                  |
+| 24    | Destitution – the Adventurer's family fell into destitution.                                                                                                                                                                  |
 | 25    | Disappearance. A family member disappeared 1D10 years ago and Adventurer is on a quest to find them.                                                                                                                          |
-| 26    | Discovery — Adventurer discovered, by accident, some long-lost lore, formula or piece of knowledge that various agencies are now hunting.                                                                                     |
-| 27–29 | Disease or Plague — Adventurer suffered disease or grave illness as a child.                                                                                                                                                  |
-| 30    | Family Secret — the Adventurer's family harbours a great secret.                                                                                                                                                              |
-| 31    | Family Treasure — the Adventurer's family are the custodians of a great treasure.                                                                                                                                             |
+| 26    | Discovery – Adventurer discovered, by accident, some long-lost lore, formula or piece of knowledge that various agencies are now hunting.                                                                                     |
+| 27–29 | Disease or Plague – Adventurer suffered disease or grave illness as a child.                                                                                                                                                  |
+| 30    | Family Secret – the Adventurer's family harbours a great secret.                                                                                                                                                              |
+| 31    | Family Treasure – the Adventurer's family are the custodians of a great treasure.                                                                                                                                             |
 | 32–35 | Father died or killed.                                                                                                                                                                                                        |
-| 36    | Feud and Romance. Adventurer's family has a long-standing feud with religious/trade/political rivals. Adventurer has fallen in love with son/daughter of the rival family/organisation — something which must be kept secret. |
+| 36    | Feud and Romance. Adventurer's family has a long-standing feud with religious/trade/political rivals. Adventurer has fallen in love with son/daughter of the rival family/organisation – something which must be kept secret. |
 | 37    | Feud. Adventurer's family has a long-standing feud with religious/trade/political rivals that has recently turned to bloodshed.                                                                                               |
-| 38    | Foundling — Adventurer was abandoned by birth parents and brought up by adoptive guardians.                                                                                                                                   |
-| 39–40 | Fraud — The Adventurer has been part of a fraud or scam: or the victim of one.                                                                                                                                                |
-| 41    | Fugitive — Adventurer gave secret help to a known fugitive.                                                                                                                                                                   |
-| 42    | Gender Change — Adventurer was once a member of the opposite sex but changed to current gender through a curse or powerful magic.                                                                                             |
-| 43    | Identity change — The Adventurer has adopted a new identity for some reason.                                                                                                                                                  |
+| 38    | Foundling – Adventurer was abandoned by birth parents and brought up by adoptive guardians.                                                                                                                                   |
+| 39–40 | Fraud – The Adventurer has been part of a fraud or scam: or the victim of one.                                                                                                                                                |
+| 41    | Fugitive – Adventurer gave secret help to a known fugitive.                                                                                                                                                                   |
+| 42    | Gender Change – Adventurer was once a member of the opposite sex but changed to current gender through a curse or powerful magic.                                                                                             |
+| 43    | Identity change – The Adventurer has adopted a new identity for some reason.                                                                                                                                                  |
 | 44    | Inadvertent Comments. Something the Adventurer did or said resulted in a fight, battle or war. The remark or action was innocent but the repercussions tragic.                                                                |
 | 45–46 | Inheritance or Legacy Denied. Adventurer has been cheated out of a huge legacy left by a parent or relative.                                                                                                                  |
 | 47–48 | Inheritance or Legacy. Adventurer is set to inherit a huge legacy from a parent or relative.                                                                                                                                  |
@@ -607,21 +607,21 @@ Of course the Cultural Background of the Adventurer will have some say in what t
 | 51    | Last Will. Adventurer is on a quest to fulfil the dying wish of a relative or loved one.                                                                                                                                      |
 | 52    | Local Coward. Well-known in local community for a particularly _unheroic_ deed.                                                                                                                                               |
 | 53–54 | Local Hero. Well-known in local community for a particularly heroic deed.                                                                                                                                                     |
-| 55–56 | Major Wound — Adventurer suffered a major wound as a child that leaves a permanent scar or other sign of injury.                                                                                                              |
+| 55–56 | Major Wound – Adventurer suffered a major wound as a child that leaves a permanent scar or other sign of injury.                                                                                                              |
 | 57    | Merchant Dynasty. Adventurer is born into a powerful mercantile family or dynasty.                                                                                                                                            |
 | 58    | Met a great hero at a time when he or she was relatively unknown.                                                                                                                                                             |
 | 59    | Met a villain at a time when he or she was relatively unknown.                                                                                                                                                                |
-| 60    | Mistaken Identity — Case of mistaken identity resulted in a period of imprisonment or some other punishment.                                                                                                                  |
+| 60    | Mistaken Identity – Case of mistaken identity resulted in a period of imprisonment or some other punishment.                                                                                                                  |
 | 61–63 | Mother died or killed.                                                                                                                                                                                                        |
 | 64    | Mute. Adventurer either born mute or struck mute later. Fluent sign language communicator.                                                                                                                                    |
 | 65    | Orphaned. The Adventurer lost both parents either through illness, an accident or some other tragedy.                                                                                                                         |
 | 66–67 | Ostracised from family.                                                                                                                                                                                                       |
 | 68    | Penance. Adventurer is undergoing penance for some insult or slight committed against someone in power or authority.                                                                                                          |
-| 69    | Personal Treasure — Found a great treasure and hid it for safekeeping.                                                                                                                                                        |
+| 69    | Personal Treasure – Found a great treasure and hid it for safekeeping.                                                                                                                                                        |
 | 70    | Physical deformity of a random location. No ill effects, as Adventurer has learned to adapt.                                                                                                                                  |
 | 71–72 | Pioneers. Family moved to a new country as settlers, refugees or pioneers.                                                                                                                                                    |
 | 73    | Political Family. One parent is a high-ranking political official.                                                                                                                                                            |
-| 74    | Prosperity — The Adventurer rises from destitution to great wealth.                                                                                                                                                           |
+| 74    | Prosperity – The Adventurer rises from destitution to great wealth.                                                                                                                                                           |
 | 75    | Raised by a cult or monastic Order.                                                                                                                                                                                           |
 | 76    | Raised by a Guild or Military Order.                                                                                                                                                                                          |
 | 77    | Raised by distant relatives.                                                                                                                                                                                                  |
@@ -632,9 +632,9 @@ Of course the Cultural Background of the Adventurer will have some say in what t
 | 82    | Shipwrecked or stranded as a youth and lived alone for several years before rescued or found.                                                                                                                                 |
 | 83    | Sidekick. Somehow the Adventurer has picked up a loyal companion or retainer. This does not make the companion a welcome presence, necessarily, but the relationship has somehow endured over the years.                      |
 | 84    | Slavery. Spent childhood and young adulthood as a slave before escaping or being freed.                                                                                                                                       |
-| 85    | Sole Survivor — Family wiped out by some tragedy.                                                                                                                                                                             |
+| 85    | Sole Survivor – Family wiped out by some tragedy.                                                                                                                                                                             |
 | 86    | Sole survivor of a tragedy that wiped out the Adventurer's entire settlement/community.                                                                                                                                       |
-| 87–88 | Squire — Adventurer indentured as a vassal or squire to a famous knight or warrior.                                                                                                                                           |
+| 87–88 | Squire – Adventurer indentured as a vassal or squire to a famous knight or warrior.                                                                                                                                           |
 | 89–90 | Twin. Adventurer has a twin brother.                                                                                                                                                                                          |
 | 91–92 | Twin. Adventurer has a twin sister.                                                                                                                                                                                           |
 | 93    | Visited by ghosts or spirits.                                                                                                                                                                                                 |
@@ -647,7 +647,7 @@ Players are encouraged to explore and embellish upon a rolled event. For example
 
 ### Connections
 
-Why do parties of Adventurers come together? This is always an interesting question to answer when beginning a _Legend_ campaign. Sometimes the Adventurers have a reason for being together — coming from the same clan, village or town; drinking in the same tavern when monsters attack it; travelling in the same caravan. Yet perhaps the Adventurers have had some previous, significant history together, before play begins. This is where the Connections rule comes into Adventurer Creation and it involves at least two players and their Adventurers.
+Why do parties of Adventurers come together? This is always an interesting question to answer when beginning a _Legend_ campaign. Sometimes the Adventurers have a reason for being together – coming from the same clan, village or town; drinking in the same tavern when monsters attack it; travelling in the same caravan. Yet perhaps the Adventurers have had some previous, significant history together, before play begins. This is where the Connections rule comes into Adventurer Creation and it involves at least two players and their Adventurers.
 
 > #### Alaric's Tale
 > 
@@ -663,7 +663,7 @@ Adventurer Creation is nearly complete. All that remains is to name the Adventur
 
 ### Names
 
-_Legend_ is a fantasy game and so names reflecting ancient cultures, popular fantasy fiction, TV and movies are more appropriate than contemporary names. The Cultural Background and Profession can be of help in naming an Adventurer; a civilised craftsman for example, might be Urwin the Potter; or a barbarian warrior might be Harrick Swiftaxe, son of Hendrick Redbeard. Give some thought to the Adventurer's name — it will be important!
+_Legend_ is a fantasy game and so names reflecting ancient cultures, popular fantasy fiction, TV and movies are more appropriate than contemporary names. The Cultural Background and Profession can be of help in naming an Adventurer; a civilised craftsman for example, might be Urwin the Potter; or a barbarian warrior might be Harrick Swiftaxe, son of Hendrick Redbeard. Give some thought to the Adventurer's name – it will be important!
 
 ### Hero Points
 
@@ -691,7 +691,7 @@ The skills used for Divine Magic and Sorcery, and the way each works, are detail
 
 ### Magic Using Characters
 
-Various professions — Sorcerer, Priest, Shaman and Witch — begin the game with additional magic to Common Magic, as noted in the Magic column. The skills in this column reflect the higher types of magic these Professions use, such as Sorcery in the case of the Sorcerer.
+Various professions – Sorcerer, Priest, Shaman and Witch – begin the game with additional magic to Common Magic, as noted in the Magic column. The skills in this column reflect the higher types of magic these Professions use, such as Sorcery in the case of the Sorcerer.
 
 Usually access to these forms of higher magic is granted through cult membership, as discussed in the Cults chapter. Players choosing these Professions may therefore be considered Pious Members of a divine cult or sorcery order, appropriate to the Adventurer's background.
 

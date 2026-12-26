@@ -6,8 +6,8 @@ _Legend_ combat has certain hallmarks that are worth bearing in mind; these are 
 
   - Combat is a _deadly_ business, irrespective of an Adventurer's level of skill. A well-placed blow can take down the hardest or best armoured Adventurer.
   - Combat is _tactical._ Good tactical decisions or choices can greatly influence the outcome of a battle. The combat rules are designed to support tactical options.
-  - Combat should be fun. Although it deals with violence — and does so seriously — there is little like a good, well orchestrated melee to get the pulse racing and the adrenalin flowing.
-  - _Legend_ combat aims to be cinematic. What is meant here is that melees and ranged combat can emulate the feats seen in television and movies — be they dashing, swashbuckling duels; gritty, bloody one-on-one combats, or large-scale, epic stand-offs between heroes. The combat rules are designed to handle all such confrontations.
+  - Combat should be fun. Although it deals with violence – and does so seriously – there is little like a good, well orchestrated melee to get the pulse racing and the adrenalin flowing.
+  - _Legend_ combat aims to be cinematic. What is meant here is that melees and ranged combat can emulate the feats seen in television and movies – be they dashing, swashbuckling duels; gritty, bloody one-on-one combats, or large-scale, epic stand-offs between heroes. The combat rules are designed to handle all such confrontations.
 
 > #### Alaric's Tale
 > 
@@ -21,7 +21,7 @@ Most combats consist of very similar components using very similar timeframes. T
 
 ### Combat Skills and Styles
 
-Combat skills are purchased as _styles_. Learning the style 'Broadsword and Shield' costs the same skill points as learning 'Greataxe', thus avoiding the necessity of having to train each weapon in a combination separately. Alaric, for example, has the Combat Style 'Spear and Shield'; this Combat Style combines the techniques of spear attack and shield defence but does not cost Alaric two separate skills to gain — they are trained together.
+Combat skills are purchased as _styles_. Learning the style 'Broadsword and Shield' costs the same skill points as learning 'Greataxe', thus avoiding the necessity of having to train each weapon in a combination separately. Alaric, for example, has the Combat Style 'Spear and Shield'; this Combat Style combines the techniques of spear attack and shield defence but does not cost Alaric two separate skills to gain – they are trained together.
 
 There is a myriad range of different Combat Styles and Adventurers can create their own combinations to mirror personal preferences, cultural fighting styles or professional requirements. Some typical examples are:
 
@@ -32,7 +32,7 @@ In situations where the user of a 'two weapon' or a 'weapon and shield' Combat S
 Adventurers trying to decide what sort of Combat Style to select should consider the following:
 
   - Two handed weapons normally grant an advantage in both inflicting and parrying damage and give the user a greater reach (see _Weapon Reach_).
-  - Shields allow the user an extra Combat Action per round, as well as protecting against missile attacks — which most other weapons cannot parry.
+  - Shields allow the user an extra Combat Action per round, as well as protecting against missile attacks – which most other weapons cannot parry.
   - Using two weapons simultaneously also permits the wielder an extra Combat Action per round and maintains their effectiveness if one weapon is pinned, entangled or dropped. Secondary off hand weapons must be one size category smaller than the main weapon, unless both are small.
   - One handed weapon styles do not give an extra Combat Action, but allows one hand free for casting Sorcery spells and touch-range spells.
   - Unarmed Combat Styles have few direct benefits save that the user is always able to fight and protect themselves when lacking a weapon and can freely combine unarmed attacks with any other combat style at no penalty (as long as the opponent is within reach). An unarmed attack can be made with any part of the body, except for the torso. Thus limbs, wings, tails and even the head can be used.
@@ -134,13 +134,13 @@ When a Combat Action is spent, it is gone; Adventurers therefore need to assess 
 
 How an Adventurer's Combat Actions are used is completely up to the player, who may be as aggressive or defensive as he wishes. When combined with Initiative, CA take on a dynamic nature; since how they are used can depend on the order of when one acts in the round.
 
-_For example, Alaric is forced into a fight. He has 3 CA and has rolled a better Initiative than his opponent. Going first he decides to attack and the foe succeeds in parrying. Both have used one CA for that round. Then it is the opponent's turn and he counter-attacks, forcing Alaric to parry. Now both have used two CAs. Since the lowest Initiative has been reached but both combatants still have a Combat Action remaining; the GM cycles back to the highest Initiative again — allowing Alaric to attack a second time that round. His opponent again parries the blow and the round ends, since both foes have no more Combat Actions remaining. Thus going first allowed Alaric to use his CA to attack twice and parry once._
+_For example, Alaric is forced into a fight. He has 3 CA and has rolled a better Initiative than his opponent. Going first he decides to attack and the foe succeeds in parrying. Both have used one CA for that round. Then it is the opponent's turn and he counter-attacks, forcing Alaric to parry. Now both have used two CAs. Since the lowest Initiative has been reached but both combatants still have a Combat Action remaining; the GM cycles back to the highest Initiative again – allowing Alaric to attack a second time that round. His opponent again parries the blow and the round ends, since both foes have no more Combat Actions remaining. Thus going first allowed Alaric to use his CA to attack twice and parry once._
 
 The following are activities an Adventurer can attempt by spending **one** Combat Action _during their turn_. Cast Spell, Evade and Parry are special in that they can be used at any time during the Combat Round as a reaction to an incoming threat.
 
   - **Attack:** The Adventurer can attempt to strike with a hand-to-hand weapon or fire a missile at an opponent.
   - **Cast Spell:** The Adventurer can attempt to cast a spell.
-  - **Change Distance:** The Adventurer can attempt to change the range at which he is fighting, either closing with his opponent or putting distance between them (see the Weapon Reach — Closing and Disengaging section).
+  - **Change Distance:** The Adventurer can attempt to change the range at which he is fighting, either closing with his opponent or putting distance between them (see the Weapon Reach – Closing and Disengaging section).
   - **Change Stance:** The Adventurer can shift from standing to prone or vice versa and anything in between.
   - **Delay:** The Adventurer may pause to assess the tactical situation. This changes his Strike Rank to the number when he finally does act. If no action is taken before Strike Rank reaches zero, then the Combat Action is lost.
   - **Do Nothing:** An Adventurer can decide to simply spend his Combat Action doing nothing useful.
@@ -153,7 +153,7 @@ The following are activities an Adventurer can attempt by spending **one** Comba
 
 > #### Alaric's Tale
 > 
-> _Alaric has three Combat Actions whilst Thrace and Lilina have 2 CA each — as do the three goblins. Thus, Alaric has a slight edge over his opponents._
+> _Alaric has three Combat Actions whilst Thrace and Lilina have 2 CA each – as do the three goblins. Thus, Alaric has a slight edge over his opponents._
 
 ### Weapon Size and Reach
 
@@ -161,19 +161,19 @@ Every weapon possesses two ratings, Size and Reach. These are used to determine 
 
 The Equipment chapter provides more information on sizes, along with the reach categories for each weapon in _Legend_. However, as a simple guide, use the following to calculate which size category a weapon belongs to.
 
-  - Small — Human unarmed combat and light single handed weapons less than a kilo in weight; a dagger, for example.
-  - Medium — Single handed weapons over a kilo in weight; a scimitar, for instance.
-  - Large — Long hafted thrusting weapons such as polearms or spears.
-  - Huge — Two handed slashing, chopping or bashing weapons, like great axes.
-  - Enormous — Weapons used by very large creatures: tree trunks used by giants, for example.
+  - Small – Human unarmed combat and light single handed weapons less than a kilo in weight; a dagger, for example.
+  - Medium – Single handed weapons over a kilo in weight; a scimitar, for instance.
+  - Large – Long hafted thrusting weapons such as polearms or spears.
+  - Huge – Two handed slashing, chopping or bashing weapons, like great axes.
+  - Enormous – Weapons used by very large creatures: tree trunks used by giants, for example.
 
 Reach categories use the following guidelines.
 
-  - Touch — Human reach in unarmed combat, knuckledusters and so on.
-  - Short — Weapons less than half a metre long; such as a short sword.
-  - Medium — Single handed swung weapons longer than half a metre, like a ball and chain.
-  - Long — Single handed thrusting weapons, or two handed swung weapons, e.g. a great sword.
-  - Very Long — Two handed thrusting weapons, spears or polearms for example.
+  - Touch – Human reach in unarmed combat, knuckledusters and so on.
+  - Short – Weapons less than half a metre long; such as a short sword.
+  - Medium – Single handed swung weapons longer than half a metre, like a ball and chain.
+  - Long – Single handed thrusting weapons, or two handed swung weapons, e.g. a great sword.
+  - Very Long – Two handed thrusting weapons, spears or polearms for example.
 
 The unarmed attacks of animals and monsters are assigned categories to determine their reach and how difficult they are to parry.
 
@@ -199,7 +199,7 @@ If the defender succeeds in _his_ Skill Test, then he can reduce the attacker's 
 
 For example, parrying a great axe with a greatsword would block _all_ damage; parrying it with a target shield would _halve_ the damage and parrying it with a dagger would stop _no_ damage at all.
 
-If the attacker has missed then obviously no damage will be inflicted. However, the defender should still roll to see if his parry succeeds, in case he manages to beat the attacker's level of success — granting them the choice of one or more opportunistic Combat Manoeuvres.
+If the attacker has missed then obviously no damage will be inflicted. However, the defender should still roll to see if his parry succeeds, in case he manages to beat the attacker's level of success – granting them the choice of one or more opportunistic Combat Manoeuvres.
 
 #### Unsuccessful Roll and Fumbles
 
@@ -284,7 +284,7 @@ _A defender rolls a success against an attacker's fumble giving the defender two
 
 For each level of success over their opponent, the winner selects a Combat Manoeuvre from either the Offensive or Defensive list, depending on whether the winner was attacking or defending. So, for example, if the defender beats the attacker by two levels of success, then he chooses two manoeuvres.
 
-Some of the choices are common to both attack and defence — Damage Weapon, for example — whilst others are specific to either attack or defence. Some manoeuvres are also specific to a particular type of weapon; and, some manoeuvres are _only available_ if the winner of the outcome has rolled a critical success.
+Some of the choices are common to both attack and defence – Damage Weapon, for example – whilst others are specific to either attack or defence. Some manoeuvres are also specific to a particular type of weapon; and, some manoeuvres are _only available_ if the winner of the outcome has rolled a critical success.
 
 The Combat Manoeuvre chosen _must_ be selected before any damage and/or Hit Location is rolled.
 
@@ -318,61 +318,61 @@ Some manoeuvres can be stacked. For instance, a successful attacker with two lev
 
 #### Offensive Combat Manoeuvres
 
-**Bash Opponent** — Attacks can be used to deliberately bash the opponent off balance. The recipient is forced backwards by one metre for every five points (or fraction thereof) of damage rolled. Bashing works _only_ on creatures up to twice the attacker's SIZ. The calculation uses the damage value _originally_ rolled by the attacker, before any subtractions due to armour, parries and so forth. If the bash forces the opponent into an obstacle then the recipient must make a _Difficult_ (–20%) Athletics Skill Test to avoid falling prone.
+**Bash Opponent** – Attacks can be used to deliberately bash the opponent off balance. The recipient is forced backwards by one metre for every five points (or fraction thereof) of damage rolled. Bashing works _only_ on creatures up to twice the attacker's SIZ. The calculation uses the damage value _originally_ rolled by the attacker, before any subtractions due to armour, parries and so forth. If the bash forces the opponent into an obstacle then the recipient must make a _Difficult_ (–20%) Athletics Skill Test to avoid falling prone.
 
-**Bleed (Cutting Weapons)** — Causes a wound that begins to bleed critically, if the attack overcomes Armour Points and injures the target. The defender must make an opposed roll of Resilience vs. the attacker's original attack roll. If the defender fails, then a major artery or vein is cut and the wound inflicts a level of Fatigue at the start of each new Combat Round. Bleeding wounds can be stopped by the successful use of the First Aid skill but the recipient can no longer participate in any strenuous or violent action without opening the wound up again. Fatigue levels gained by blood loss remain until sufficient time has passed for the body to recover.
+**Bleed (Cutting Weapons)** – Causes a wound that begins to bleed critically, if the attack overcomes Armour Points and injures the target. The defender must make an opposed roll of Resilience vs. the attacker's original attack roll. If the defender fails, then a major artery or vein is cut and the wound inflicts a level of Fatigue at the start of each new Combat Round. Bleeding wounds can be stopped by the successful use of the First Aid skill but the recipient can no longer participate in any strenuous or violent action without opening the wound up again. Fatigue levels gained by blood loss remain until sufficient time has passed for the body to recover.
 
-**Bypass Armour (Critical Success Only)** — The blow finds a gap in the defender's protection. This counts against worn armour or the natural skin/fur/shell of creatures. If striking a target that has both natural protection _and_ wearing armour, then the attacker must decide which one is bypassed. Physical protection gained from magic is considered as being worn armour.
+**Bypass Armour (Critical Success Only)** – The blow finds a gap in the defender's protection. This counts against worn armour or the natural skin/fur/shell of creatures. If striking a target that has both natural protection _and_ wearing armour, then the attacker must decide which one is bypassed. Physical protection gained from magic is considered as being worn armour.
 
-**Bypass Parry** — The defender's parrying weapon is treated as being one size level less. _For example, Alaric uses Bypass Parry against a troll champion he is fighting. The troll is parrying with a glaive (size Large). This means that, for the purposes of parrying, the troll's glaive is treated as size Medium for countering Alaric's attack._
+**Bypass Parry** – The defender's parrying weapon is treated as being one size level less. _For example, Alaric uses Bypass Parry against a troll champion he is fighting. The troll is parrying with a glaive (size Large). This means that, for the purposes of parrying, the troll's glaive is treated as size Medium for countering Alaric's attack._
 
-**Change Range** — Allows the Adventurer to freely change the engagement range between himself and the opponent. This can be used to select a more favourable distance for a particular weapon, or even to disengage from the fight completely if desired (see _Weapon Reach_).
+**Change Range** – Allows the Adventurer to freely change the engagement range between himself and the opponent. This can be used to select a more favourable distance for a particular weapon, or even to disengage from the fight completely if desired (see _Weapon Reach_).
 
-**Choose Location** — The attacker may freely select the location where the blow lands, as long as that location is normally within reach.
+**Choose Location** – The attacker may freely select the location where the blow lands, as long as that location is normally within reach.
 
-**Damage Weapon (Attack and Defence)** — The opponent's weapon is damaged. The winner rolls the damage for his weapon and applies it to his opponent's. The opponent's weapon uses its own Armour Points for resisting the damage. If reduced to zero Hit Points the weapon breaks.
+**Damage Weapon (Attack and Defence)** – The opponent's weapon is damaged. The winner rolls the damage for his weapon and applies it to his opponent's. The opponent's weapon uses its own Armour Points for resisting the damage. If reduced to zero Hit Points the weapon breaks.
 
-**Disarm Opponent (Attack and Defence)** — The opponent must roll an opposed test of his Combat Skill vs. the original attack roll (if the attacker won) or the original parry roll (if the defender won). If the recipient of the disarm fails, he loses his weapon. Two handed or entangling weapon wielders may add a bonus of +20% to their skill for this check. Disarming works only on creatures of up to twice the attacker's STR. If the attacker has a hand free, he can grab the opponent's weapon on a successful Disarm.
+**Disarm Opponent (Attack and Defence)** – The opponent must roll an opposed test of his Combat Skill vs. the original attack roll (if the attacker won) or the original parry roll (if the defender won). If the recipient of the disarm fails, he loses his weapon. Two handed or entangling weapon wielders may add a bonus of +20% to their skill for this check. Disarming works only on creatures of up to twice the attacker's STR. If the attacker has a hand free, he can grab the opponent's weapon on a successful Disarm.
 
-**Entangle (Entangling Weapons Only)** — Weapons such as whips or nets immobilise the location struck. If an arm, the target cannot use whatever he is holding; if a leg the target cannot manoeuvre; if the head, chest or abdomen the target suffers a –20% penalty to all activity. On his next action the wielder may spend a Combat Action to make an automatic _Trip Opponent_ attempt. An entangled opponent can attempt to break free by either pulling the entangling weapon away from the wielder with _Disarm Opponent_, escaping with _Slip Free,_ or cut himself free using _Damage Weapon_.
+**Entangle (Entangling Weapons Only)** – Weapons such as whips or nets immobilise the location struck. If an arm, the target cannot use whatever he is holding; if a leg the target cannot manoeuvre; if the head, chest or abdomen the target suffers a –20% penalty to all activity. On his next action the wielder may spend a Combat Action to make an automatic _Trip Opponent_ attempt. An entangled opponent can attempt to break free by either pulling the entangling weapon away from the wielder with _Disarm Opponent_, escaping with _Slip Free,_ or cut himself free using _Damage Weapon_.
 
-**Grip (Unarmed)** — As for _Pin Weapon_ but requires that the limb used is not holding anything. Being gripped prevents an opponent from disengaging by use of the Evade skill. Breaking free requires the spending of a CA and winning an Opposed Test of the Unarmed skill.
+**Grip (Unarmed)** – As for _Pin Weapon_ but requires that the limb used is not holding anything. Being gripped prevents an opponent from disengaging by use of the Evade skill. Breaking free requires the spending of a CA and winning an Opposed Test of the Unarmed skill.
 
-**Impale (Thrusting Weapons Only)** — Weapons such as spears or daggers may impale. Impaling weapons may roll damage twice with the attacker choosing which damage result to use for the attack. If armour is penetrated and damage results, then the attacker has the option of leaving the weapon in the wound, or to yank it free. Leaving the weapon in the wound inflicts a skill penalty; –10% per size category of the weapon (for example, –10% for small weapons such as arrows or daggers, –20% for medium weapons and so on). Successfully withdrawing an impaled weapon during melee costs a Combat Action and requires a successful Brawn roll. This causes further injury to the same location equal to the normal damage roll for that weapon but without any Damage Modifier. Armour does not reduce withdrawal damage. Whilst it remains impaled, the attacker cannot use his impaling weapon for parrying.
+**Impale (Thrusting Weapons Only)** – Weapons such as spears or daggers may impale. Impaling weapons may roll damage twice with the attacker choosing which damage result to use for the attack. If armour is penetrated and damage results, then the attacker has the option of leaving the weapon in the wound, or to yank it free. Leaving the weapon in the wound inflicts a skill penalty; –10% per size category of the weapon (for example, –10% for small weapons such as arrows or daggers, –20% for medium weapons and so on). Successfully withdrawing an impaled weapon during melee costs a Combat Action and requires a successful Brawn roll. This causes further injury to the same location equal to the normal damage roll for that weapon but without any Damage Modifier. Armour does not reduce withdrawal damage. Whilst it remains impaled, the attacker cannot use his impaling weapon for parrying.
 
-**Maximise Damage (Critical Success Only)** — One of the weapon's dice automatically does maximum damage. For example a warsword, which normally does 1D8 damage, would instead be treated as an 8 whereas a greatsword with 2D8 damage would inflict 1D8+8 damage. This does not affect the Damage Modifier of the attacker, which must be rolled separately.
+**Maximise Damage (Critical Success Only)** – One of the weapon's dice automatically does maximum damage. For example a warsword, which normally does 1D8 damage, would instead be treated as an 8 whereas a greatsword with 2D8 damage would inflict 1D8+8 damage. This does not affect the Damage Modifier of the attacker, which must be rolled separately.
 
-**Stun Location (Bludgeon Weapons, Attacker Only)** — Weapons such as maces, hammers and so on, can temporarily numb the location struck. The defender must roll an opposed test of his Resilience vs. the original attack roll. If the defender fails, then a limb is rendered useless, a torso blow causes the foe to stagger winded (may only defend), or a head shot renders the foe unconscious. The duration of incapacitation is equal, in Combat Actions, to the damage that penetrated the armour. If no damage penetrated, then the impact was insufficient to stun.
+**Stun Location (Bludgeon Weapons, Attacker Only)** – Weapons such as maces, hammers and so on, can temporarily numb the location struck. The defender must roll an opposed test of his Resilience vs. the original attack roll. If the defender fails, then a limb is rendered useless, a torso blow causes the foe to stagger winded (may only defend), or a head shot renders the foe unconscious. The duration of incapacitation is equal, in Combat Actions, to the damage that penetrated the armour. If no damage penetrated, then the impact was insufficient to stun.
 
-**Sunder (Two-handed Weapons, Attacker Only)** — Damages armour worn by the opponent. Apply the weapon damage (after reductions for parrying or magic) against the AP value of the armour. Any surplus damage in excess of the AP is then used to reduce the AP value of that armour location. If any damage remains after the armour has been reduced to zero AP, it carries over onto the Hit Points of the location struck. This effect may also be used on the natural armour of creatures, as the blow opens up a horrific gash in their hide, smashes chitin and so forth.
+**Sunder (Two-handed Weapons, Attacker Only)** – Damages armour worn by the opponent. Apply the weapon damage (after reductions for parrying or magic) against the AP value of the armour. Any surplus damage in excess of the AP is then used to reduce the AP value of that armour location. If any damage remains after the armour has been reduced to zero AP, it carries over onto the Hit Points of the location struck. This effect may also be used on the natural armour of creatures, as the blow opens up a horrific gash in their hide, smashes chitin and so forth.
 
-**Trip Opponent (Attack and Defence)** — The opponent must roll an Opposed Test of Evade vs. the original attack roll (if the attacker won) or the original parry roll (if the defender won). If the opponent fails, he falls prone. Quadruped opponents may substitute their Athletics skill for Evade and gain a +20% bonus to their skill for this test.
+**Trip Opponent (Attack and Defence)** – The opponent must roll an Opposed Test of Evade vs. the original attack roll (if the attacker won) or the original parry roll (if the defender won). If the opponent fails, he falls prone. Quadruped opponents may substitute their Athletics skill for Evade and gain a +20% bonus to their skill for this test.
 
 #### Defensive Combat Manoeuvres
 
-**Blind Opponent (Critical Success Only)** — The defender somehow blinds his opponent. It could be kicked sand or dust, thrown clothes, sunlight glancing off the shield, or some other manoeuvre that manages to blur the attacker's vision. The Attacker makes an Opposed Test of his Evade skill (or Weapon style if using a shield) against the Defender's original Parry roll. If the attacker fails he cannot attack for 1D3 CA.
+**Blind Opponent (Critical Success Only)** – The defender somehow blinds his opponent. It could be kicked sand or dust, thrown clothes, sunlight glancing off the shield, or some other manoeuvre that manages to blur the attacker's vision. The Attacker makes an Opposed Test of his Evade skill (or Weapon style if using a shield) against the Defender's original Parry roll. If the attacker fails he cannot attack for 1D3 CA.
 
-**Enhance Parry** — The size of the parrying weapon is treated as one step larger for the sake of blocking damage.
+**Enhance Parry** – The size of the parrying weapon is treated as one step larger for the sake of blocking damage.
 
-**Overextend Opponent** — Opponent cannot attack on his next Strike Rank.
+**Overextend Opponent** – Opponent cannot attack on his next Strike Rank.
 
-**Pin Weapon (Critical Success Only)** — Prevents the opponent from using the pinned weapon or shield, until he spends a CA to wrestle or manoeuvre the weapon free. This requires an Opposed Test of combat skills, the winner of which can free their weapon, or continue the pin as desired. If the Adventurer with the pinned weapon desires, he may substitute Brawn for his Combat Skill. Whilst pinned, the item may not be used for attack or defence and the foe can only avoid an attack by using a weapon in his other hand, disengaging completely (using the Evade skill) or by switching Combat Style.
+**Pin Weapon (Critical Success Only)** – Prevents the opponent from using the pinned weapon or shield, until he spends a CA to wrestle or manoeuvre the weapon free. This requires an Opposed Test of combat skills, the winner of which can free their weapon, or continue the pin as desired. If the Adventurer with the pinned weapon desires, he may substitute Brawn for his Combat Skill. Whilst pinned, the item may not be used for attack or defence and the foe can only avoid an attack by using a weapon in his other hand, disengaging completely (using the Evade skill) or by switching Combat Style.
 
-**Redirect Blow** — The Defender redirects the attack so that it strikes him in a different location, as long as that location is within reach of the Attacker. The Defender cannot _avoid_ the damage; he merely chooses _where_ it will land.
+**Redirect Blow** – The Defender redirects the attack so that it strikes him in a different location, as long as that location is within reach of the Attacker. The Defender cannot _avoid_ the damage; he merely chooses _where_ it will land.
 
-**Regain Footing** — A prone or similarly disadvantaged Defender uses the momentum of the attack to roll back up to their feet, or grasps the Attacker's extended limb or weapon to pull himself upright.
+**Regain Footing** – A prone or similarly disadvantaged Defender uses the momentum of the attack to roll back up to their feet, or grasps the Attacker's extended limb or weapon to pull himself upright.
 
-**Riposte** — The Defender uses a CA to make an immediate counter attack with one of his defending weapons or shield.
+**Riposte** – The Defender uses a CA to make an immediate counter attack with one of his defending weapons or shield.
 
-**Take Weapon (Unarmed Only)** — As for 'Disarm Opponent' but only when using Unarmed skill. If successful, the Defender ends up with the Attacker's weapon in his own hands.
+**Take Weapon (Unarmed Only)** – As for 'Disarm Opponent' but only when using Unarmed skill. If successful, the Defender ends up with the Attacker's weapon in his own hands.
 
-**Slip Free** — An _Entangled_, _Gripped_ or _Pinned_ character may break the hold on himself or his weapon.
+**Slip Free** – An _Entangled_, _Gripped_ or _Pinned_ character may break the hold on himself or his weapon.
 
-**Stand Fast** — Skilful or braced footwork allows the defender to avoid the Knockback effects of any damage received.
+**Stand Fast** – Skilful or braced footwork allows the defender to avoid the Knockback effects of any damage received.
 
-> #### Combat Manoeuvres — Optional Rule
+> #### Combat Manoeuvres – Optional Rule
 > 
-> Each time that a specific tactic is repeated during a fight, the _opponent_ gains an additional 10% bonus to his _next roll in the combat against the repetitive combatant_ — be that an opposed roll to resist the manoeuvre, or their next attack or parry roll. This reflects the advantage gained by the opponent recognising and taking advantage of the increasingly predictable strategy. The bonus is cumulative and does not reset until the fight (against that particular opponent) ends, even if other tactics are interspersed during the combat.
+> Each time that a specific tactic is repeated during a fight, the _opponent_ gains an additional 10% bonus to his _next roll in the combat against the repetitive combatant_ – be that an opposed roll to resist the manoeuvre, or their next attack or parry roll. This reflects the advantage gained by the opponent recognising and taking advantage of the increasingly predictable strategy. The bonus is cumulative and does not reset until the fight (against that particular opponent) ends, even if other tactics are interspersed during the combat.
 
 ## Close Combat Situations
 
@@ -399,7 +399,7 @@ The following tactics and circumstances also affect Close Combat. Each has its o
 
 If a target is in cover or partially covered by an object (such as a wall, door or fence), any attack that hits a covered location will instead hit the object. See the Inanimate Objects section in the Game System chapter. Cover affects both Ranged and Close Combat attacks.
 
-The normal way of negating cover is to use the Choose Location Combat Manoeuvre to aim at the visible parts of the target — or to strike through the cover if the weapon is capable of penetrating it.
+The normal way of negating cover is to use the Choose Location Combat Manoeuvre to aim at the visible parts of the target – or to strike through the cover if the weapon is capable of penetrating it.
 
 If the cover is total but the attacker knows his attack will penetrate the cover, he cannot use Choose Location to target a specific location and must rely on randomly determining a location (using 1D20) as per normal. In addition, the attacker suffers a –40% penalty to his attack. Note that this only applies where the Attacker:
 
@@ -422,7 +422,7 @@ Some circumstances prevent a character from evading:
   - There is nowhere to evade to (balancing on a rope above a lake of lava, for example).
   - A mounted Adventurer may evade only by rolling out of the saddle, automatically dismounting.
 
-If an Adventurer is facing a close combat attack against which he has no applicable defence — either because his weapon has been broken, dropped or because the attacking weapon is simply too big to successfully parry — then he may choose to defend himself by using Evade. However, using Evade as a melee defence involves giving ground or leaping aside, placing the Defender at a disadvantage.
+If an Adventurer is facing a close combat attack against which he has no applicable defence – either because his weapon has been broken, dropped or because the attacking weapon is simply too big to successfully parry – then he may choose to defend himself by using Evade. However, using Evade as a melee defence involves giving ground or leaping aside, placing the Defender at a disadvantage.
 
 ### Knockback
 
@@ -453,7 +453,7 @@ If outnumbered in an environment where movement is still possible (not pinned ag
 
 _An example of how this works in practice would be a swashbuckler using the tables, chairs, stairs and chandeliers in a tavern to block his multiple foes, whilst he whittles them away one-by-one._
 
-#### Multiple Opponents — Optional Rule
+#### Multiple Opponents – Optional Rule
 
 Constant manoeuvring in combat is extremely exhausting. At the end of each round it occurs, the Defender must make an Opposed roll of Athletics versus the _best_ Athletics skill of the attackers. If failed, the Defender gains a new level of fatigue. Eventually even the greatest fighters can be worn down.
 
@@ -489,7 +489,7 @@ Whilst climbing an Adventurer's Combat Skill cannot exceed the value of his Athl
 
 Whilst swimming an Adventurer's Combat Skill cannot exceed the value of his Swimming skill. Only thrusting weapons capable of impaling can be used successfully when immersed in water and those will only inflict half damage. All other weapons are impotent. Natural attacks which involve ramming, biting or strangulation are unaffected.
 
-### Weapon Reach — Closing and Disengaging
+### Weapon Reach – Closing and Disengaging
 
 Weapon Reach, Closing and Disengaging are optional rules for those desiring more realistic combat. Roughly speaking, a weapon has a reach equivalent to its size. In circumstances where the size of combatants' weapons are different in length by two or more steps, then the wielder with the shorter reach _cannot directly attack the opponent with the longer reach_. They are, quite simply, out of range.
 
@@ -517,7 +517,7 @@ If the opponent decides to remain in close combat, then the disengaging combatan
 
 ## Ranged Attacks
 
-Ranged weapons include bows, slings and thrown melee weapons such as spears and daggers. Just as with close combat, ranged combat participants use the skill or style associated with their ranged weapon to attempt a successful attack — as long as they are within range of the target.
+Ranged weapons include bows, slings and thrown melee weapons such as spears and daggers. Just as with close combat, ranged combat participants use the skill or style associated with their ranged weapon to attempt a successful attack – as long as they are within range of the target.
 
 Ranged attacks can usually only be parried by shields: Defenders lacking a shield have the option to dive for cover using Evade (see the Evading section). What this means is that, unless an opponent can take evasive action or parry, an Attacker using a ranged weapon has an immediate advantage because attacks that are undefended automatically gain the Attacker an appropriate Combat Manoeuvre. This is a deliberate design mechanic highlighting the potential lethality of ranged weapons in the hands of a competent warrior.
 
@@ -680,7 +680,7 @@ Since most Major Wounds require some form of surgery or major magic to heal, the
 
 #### Heroic Last Actions
 
-In special cases where key Adventurers receive a Major Wound, the Games Master might allow a heroic last action — such as spitting out one last spell, attempting to cut down their slayer, crawling away to hide, or trying to tourniquet their own wound. They must have working limbs applicable to the action and burn a Hero Point. They get a single opportunity to attempt their desire and then immediately collapse into unconsciousness and probable death.
+In special cases where key Adventurers receive a Major Wound, the Games Master might allow a heroic last action – such as spitting out one last spell, attempting to cut down their slayer, crawling away to hide, or trying to tourniquet their own wound. They must have working limbs applicable to the action and burn a Hero Point. They get a single opportunity to attempt their desire and then immediately collapse into unconsciousness and probable death.
 
 ## Optional Combat Rules For Non-Player Characters
 
@@ -730,7 +730,7 @@ Underlings are competent but inconsequential foes usually sent en-masse to haras
 
 Use this option only when the Adventurers are facing a ravening horde of relatively inconsequential adversaries which are, to all intents and purposes, completely expendable. Competent NPCs and major villains should be treated differently.
 
-## Alaric's Tale — The Goblin Fight
+## Alaric's Tale – The Goblin Fight
 
 This part of Alaric's Tale continues the description of the battle with the three goblins, picking-up after Initiative and Combat Actions have been determined. The example uses the full combat rules and does not use the Optional Combat Rules For Non-Player Characters.
 
@@ -750,37 +750,37 @@ The Games Master asks each Adventurer, in Strike Rank order, what they intend to
 
 #### First Combat Round
 
-Lilina acts first on Strike Rank 20 and rolls for her Sword and Shield, scoring 55 — a successful hit. This costs her one of her 3 CA. The goblin attempts a parry, rolling 12 — a successful parry. There is no difference in the success levels, so neither gains a Combat Manoeuvre; however, Lilina can roll damage, scoring 7 with her 1D8 longsword damage. Her sword is Medium Size and the goblin's buckler is the same: he counters all Lilina's damage with his shield and has spent one of his CA doing so. The action now passes to Alaric on Strike Rank 19.
+Lilina acts first on Strike Rank 20 and rolls for her Sword and Shield, scoring 55 – a successful hit. This costs her one of her 3 CA. The goblin attempts a parry, rolling 12 – a successful parry. There is no difference in the success levels, so neither gains a Combat Manoeuvre; however, Lilina can roll damage, scoring 7 with her 1D8 longsword damage. Her sword is Medium Size and the goblin's buckler is the same: he counters all Lilina's damage with his shield and has spent one of his CA doing so. The action now passes to Alaric on Strike Rank 19.
 
-Alaric faces two of the goblins and singles out the meaner-looking of the two for a lunge with his spear, rolling 94 — a miss. This costs him one CA. The goblin was attempting to parry with its buckler and scores 19 — a successful parry. The goblin has one level of success better than Alaric (a successful defence against a failed attack) and so gains a Combat Manoeuvre chosen from the Defensive options. The goblin chooses 'Trip Opponent'. Alaric is caught by surprise by the goblin's sudden sidestep and must roll against his Evade skill against the goblin's original parry of 19 to avoid losing balance. With a 46 Alaric succeeds and easily wins the Opposed Test, thankfully remaining upright. The action now passes to the three goblins on Strike Rank 14.
+Alaric faces two of the goblins and singles out the meaner-looking of the two for a lunge with his spear, rolling 94 – a miss. This costs him one CA. The goblin was attempting to parry with its buckler and scores 19 – a successful parry. The goblin has one level of success better than Alaric (a successful defence against a failed attack) and so gains a Combat Manoeuvre chosen from the Defensive options. The goblin chooses 'Trip Opponent'. Alaric is caught by surprise by the goblin's sudden sidestep and must roll against his Evade skill against the goblin's original parry of 19 to avoid losing balance. With a 46 Alaric succeeds and easily wins the Opposed Test, thankfully remaining upright. The action now passes to the three goblins on Strike Rank 14.
 
-The goblin facing Lilina has two CA remaining to use this round and makes an attack with its short sword, rolling 39 — a success. Lilina has already said that she is parrying and uses a CA to do so, rolling 69 — a failure. The goblin has thus achieved one level of success over Lilina and can both inflict damage and select a Combat Manoeuvre. The manoeuvre must be chosen before damage is rolled and it opts for Impale. This manoeuvre lets the goblin roll damage twice, taking the best result: it rolls 5 and a 4, so the goblin retains the first roll. He thrusts his sword into Lilina's right arm (a roll of 13 on 1D20). Lilina's armour on this location is leather, offering only 1 AP of protection. She therefore takes 4 points of damage to her right arm and, as she only has 3 HP in this location, sustains a Serious Wound (her right arm HP are now –1) and cannot attack for the next 1D3 Combat Actions. However, the Impale result for the goblin allows it to either leave its sword embedded in her arm or withdraw it, causing further damage, if the goblin can succeed in a Brawn roll. This costs it another CA, meaning that it has used all three of its CA for this round but the Brawn roll is a success. The goblin inflicts a further 1D6 damage, with the lucky result of 1, taking Lilina's right arm down to –2 HP. Her wound level remains at Serious for that location and she must make an Opposed Test of her Resilience against the goblin's successful attack roll. Her Resilience is 45% and she rolls 53, failing. Her arm is badly injured and drops her long sword from pain, her arm rendered useless until healed.
+The goblin facing Lilina has two CA remaining to use this round and makes an attack with its short sword, rolling 39 – a success. Lilina has already said that she is parrying and uses a CA to do so, rolling 69 – a failure. The goblin has thus achieved one level of success over Lilina and can both inflict damage and select a Combat Manoeuvre. The manoeuvre must be chosen before damage is rolled and it opts for Impale. This manoeuvre lets the goblin roll damage twice, taking the best result: it rolls 5 and a 4, so the goblin retains the first roll. He thrusts his sword into Lilina's right arm (a roll of 13 on 1D20). Lilina's armour on this location is leather, offering only 1 AP of protection. She therefore takes 4 points of damage to her right arm and, as she only has 3 HP in this location, sustains a Serious Wound (her right arm HP are now –1) and cannot attack for the next 1D3 Combat Actions. However, the Impale result for the goblin allows it to either leave its sword embedded in her arm or withdraw it, causing further damage, if the goblin can succeed in a Brawn roll. This costs it another CA, meaning that it has used all three of its CA for this round but the Brawn roll is a success. The goblin inflicts a further 1D6 damage, with the lucky result of 1, taking Lilina's right arm down to –2 HP. Her wound level remains at Serious for that location and she must make an Opposed Test of her Resilience against the goblin's successful attack roll. Her Resilience is 45% and she rolls 53, failing. Her arm is badly injured and drops her long sword from pain, her arm rendered useless until healed.
 
 The action now passes to the two goblins tackling Alaric. The meanest looking goblin has two CA remaining, having parried Alaric's spear lunge and the other has three CA. Alaric has three CA left this round and will defend against both his foes.
 
 The mean looking goblin slashes with its short sword scoring 53, a miss. Alaric is parrying and so still rolls. His roll is 59, a success, and gains a defensive manoeuvre. He chooses Pin Weapon, slamming his shield onto the goblin's sword blade and wedging it against the ground. The mean goblin needs to spend a CA to free its weapon but must wait until his Strike Rank comes round again. Until freed, the mean goblin cannot attack with its pinned sword.
 
-The second of the two facing Alaric also lashes out with its short sword. Alaric spends his third CA to parry and fails but fortunately the goblin rolls 00 — a fumble! As neither succeeded in their rolls, Alaric does not get a defensive manoeuvre — but since the goblin has fumbled, it must roll on the Close Combat Fumble table. The 1D20 result is 4 — the goblin's sword slips from its grasp and lands a metre distant. Although it cannot attack with the sword until it is recovered, it can still use its buckler to hit him instead, if it wishes.
+The second of the two facing Alaric also lashes out with its short sword. Alaric spends his third CA to parry and fails but fortunately the goblin rolls 00 – a fumble! As neither succeeded in their rolls, Alaric does not get a defensive manoeuvre – but since the goblin has fumbled, it must roll on the Close Combat Fumble table. The 1D20 result is 4 – the goblin's sword slips from its grasp and lands a metre distant. Although it cannot attack with the sword until it is recovered, it can still use its buckler to hit him instead, if it wishes.
 
 The Initiative moves now to Strike Rank 11 and Thrace, who is yet to act. Thrace asks the Games Master if he has seen what is happening with Lilina and can he do anything about it? The Games Master rules that, as Thrace has not done anything yet and because Lilina is quite close, Thrace can act against the goblin that has injured her. He thus makes an attack against it.
 
-The goblin has spent all its CA for this round and so cannot parry Thrace's attack. The Games Master also rules that Thrace is coming at the goblin from the side and awards Thrace a +20% bonus for flanking. Thrace now rolls against an adjusted skill of 78% and scores 06 — a critical success! With the goblin's automatic failure to defend, Thrace has two levels of success, resulting in two Combat Manoeuvres. And, with a critical roll, Thrace can select from those manoeuvres that can only be made on a critical success. Thrace chooses Bypass Armour and Maximise Damage. The first manoeuvre means that the goblin's scraps of armour, wherever they might be, will not protect it. Maximise Damage ensures Thrace's long spear will inflict its full 11 points of damage, in addition Thrace also adds his +1D2 Damage Modifier, which he must roll, for a total of 13 damage. The Hit Location he rolls is 11 — Chest. Thrace drives his spear straight between the goblin's ribs: the amount of damage results in a Major Wound which, for the chest, means the goblin must match its Resilience of 38% against Thrace's attack score of 06. To survive, the goblin must roll a critical success on its Resilience and gain a higher roll than 06. As this is plainly impossible to do with a 38% Resilience, the goblin screams as Thrace plunges the spear into its heart and dies instantly.
+The goblin has spent all its CA for this round and so cannot parry Thrace's attack. The Games Master also rules that Thrace is coming at the goblin from the side and awards Thrace a +20% bonus for flanking. Thrace now rolls against an adjusted skill of 78% and scores 06 – a critical success! With the goblin's automatic failure to defend, Thrace has two levels of success, resulting in two Combat Manoeuvres. And, with a critical roll, Thrace can select from those manoeuvres that can only be made on a critical success. Thrace chooses Bypass Armour and Maximise Damage. The first manoeuvre means that the goblin's scraps of armour, wherever they might be, will not protect it. Maximise Damage ensures Thrace's long spear will inflict its full 11 points of damage, in addition Thrace also adds his +1D2 Damage Modifier, which he must roll, for a total of 13 damage. The Hit Location he rolls is 11 – Chest. Thrace drives his spear straight between the goblin's ribs: the amount of damage results in a Major Wound which, for the chest, means the goblin must match its Resilience of 38% against Thrace's attack score of 06. To survive, the goblin must roll a critical success on its Resilience and gain a higher roll than 06. As this is plainly impossible to do with a 38% Resilience, the goblin screams as Thrace plunges the spear into its heart and dies instantly.
 
 The action has now cycled through each participant in Strike Rank order. The Games Master quickly notes CA remaining for each combatant:
 
-Lilina — 3 CA but has spent two and cannot attack on her next Strike Rank due to her wounded arm. She has one CA remaining in this Combat Round.
+Lilina – 3 CA but has spent two and cannot attack on her next Strike Rank due to her wounded arm. She has one CA remaining in this Combat Round.
 
-Alaric — 4 CA and has used three: one attack and two parries.
+Alaric – 4 CA and has used three: one attack and two parries.
 
-Goblins — the one who attacked Lilina is dead. The mean-looking one has its sword pinned to the ground by Alaric's shield but has one CA remaining. The other goblin who dropped its sword has two CA remaining.
+Goblins – the one who attacked Lilina is dead. The mean-looking one has its sword pinned to the ground by Alaric's shield but has one CA remaining. The other goblin who dropped its sword has two CA remaining.
 
-Thrace — has one CA remaining and has saved Lilina in spectacular fashion.
+Thrace – has one CA remaining and has saved Lilina in spectacular fashion.
 
-Alaric can now act with his fourth CA. With one goblin pinned and the second weaponless, Alaric thrusts his spear at the mean goblin. The goblin can only parry with its buckler and uses its last CA to defend itself. Alaric rolls 24, a success, and the goblin fails to parry. Alaric receives one Combat Manoeuvre and chooses Impale. He thrusts his spear into the goblin's abdomen (9 on 1D20). Of the two rolls for damage — 3 on the first and 8 on the second, he naturally chooses the 8 result. His Damage Modifier of +1D2 takes the overall damage to 10 points. With only 2 AP protecting its stomach and 5HP in that location, the goblin is reduced to –3 HP: a Serious Wound. This forces the goblin to immediately make an Opposed Test of its Resilience versus Alaric's successful attack roll of 24. The goblin's Resilience is 38% but it fails with a 69, falling unconscious from the shock and pain. The mean goblin is out of the fight.
+Alaric can now act with his fourth CA. With one goblin pinned and the second weaponless, Alaric thrusts his spear at the mean goblin. The goblin can only parry with its buckler and uses its last CA to defend itself. Alaric rolls 24, a success, and the goblin fails to parry. Alaric receives one Combat Manoeuvre and chooses Impale. He thrusts his spear into the goblin's abdomen (9 on 1D20). Of the two rolls for damage – 3 on the first and 8 on the second, he naturally chooses the 8 result. His Damage Modifier of +1D2 takes the overall damage to 10 points. With only 2 AP protecting its stomach and 5HP in that location, the goblin is reduced to –3 HP: a Serious Wound. This forces the goblin to immediately make an Opposed Test of its Resilience versus Alaric's successful attack roll of 24. The goblin's Resilience is 38% but it fails with a 69, falling unconscious from the shock and pain. The mean goblin is out of the fight.
 
-However the goblin that lost its sword bears down on Alaric and prepares to make an Unarmed Attack. Alaric's spear is still rammed into the mean goblin's chest up to its crossbar but since he has no CA remaining he cannot parry anyway. The goblin's Unarmed is 33% and it scores 09 — a success. Alaric is treated as automatically failing. The goblin selects Disarm Opponent as his offensive manoeuvre and Alaric makes an Opposed Test of his weapon skill against the goblin's original attack of 09. He rolls 98% and is shocked when his shield is ripped out of his grasp, incidentally taking 2 HP damage to his shield arm from the goblin's claws!
+However the goblin that lost its sword bears down on Alaric and prepares to make an Unarmed Attack. Alaric's spear is still rammed into the mean goblin's chest up to its crossbar but since he has no CA remaining he cannot parry anyway. The goblin's Unarmed is 33% and it scores 09 – a success. Alaric is treated as automatically failing. The goblin selects Disarm Opponent as his offensive manoeuvre and Alaric makes an Opposed Test of his weapon skill against the goblin's original attack of 09. He rolls 98% and is shocked when his shield is ripped out of his grasp, incidentally taking 2 HP damage to his shield arm from the goblin's claws!
 
-Action moves back to Thrace and his final CA for the round. He sees that Alaric has his spear jammed into a possibly dead goblin whilst being battered by another. He also has enough room to Charge — but he can't Charge this round, as Charging is a Full-Round Manoeuvre that has to be declared at the start of a round. He could just move up and attack the goblin, but Thrace wants the damage bonus from charging. Instead, he casts a quick Magnitude 2 Bladesharp spell on his spear. As the spell's casting time is equal to half its Magnitude, it takes only one Combat Action to cast, and gives a +10% bonus to hit and a +2 bonus to damage.
+Action moves back to Thrace and his final CA for the round. He sees that Alaric has his spear jammed into a possibly dead goblin whilst being battered by another. He also has enough room to Charge – but he can't Charge this round, as Charging is a Full-Round Manoeuvre that has to be declared at the start of a round. He could just move up and attack the goblin, but Thrace wants the damage bonus from charging. Instead, he casts a quick Magnitude 2 Bladesharp spell on his spear. As the spell's casting time is equal to half its Magnitude, it takes only one Combat Action to cast, and gives a +10% bonus to hit and a +2 bonus to damage.
 
 #### Second Combat Round
 
@@ -795,10 +795,10 @@ Usually Initiative is maintained for a fresh round but given that two goblins ar
 
 Thus, Alaric acts first.
 
-With a goblin bearing down on him and his spear still stuck, Alaric decides to cast a Dragon Breath spell that he recently learned instead of attacking with a weapon. This Common Magic spell only takes 1 CA to cast and so takes effect, if successful, on this CA. Alaric rolls against his Common Magic of 64% and scores 28 — a success. Alaric's chest swells and he exudes a burst of flame at the goblin bearing over him. The goblin unwittingly tries to parry this magical fire with its buckler, immediately failing and thus grants Alaric a combat manoeuvre: he chooses Choose Location and directs the burst of fire straight into the goblin's face. Dragon Breath inflicts 1D10 damage and the result is 3. The goblin is wearing a leather helm which protects for 1 AP, so it sustains only 2 points of damage. It has 4 HP in the head and is thus reduced to 2 — there is the sickly stench of burning skin but the damage is not enough to put the goblin down. Alaric has also just used two Magic Points for the spell.
+With a goblin bearing down on him and his spear still stuck, Alaric decides to cast a Dragon Breath spell that he recently learned instead of attacking with a weapon. This Common Magic spell only takes 1 CA to cast and so takes effect, if successful, on this CA. Alaric rolls against his Common Magic of 64% and scores 28 – a success. Alaric's chest swells and he exudes a burst of flame at the goblin bearing over him. The goblin unwittingly tries to parry this magical fire with its buckler, immediately failing and thus grants Alaric a combat manoeuvre: he chooses Choose Location and directs the burst of fire straight into the goblin's face. Dragon Breath inflicts 1D10 damage and the result is 3. The goblin is wearing a leather helm which protects for 1 AP, so it sustains only 2 points of damage. It has 4 HP in the head and is thus reduced to 2 – there is the sickly stench of burning skin but the damage is not enough to put the goblin down. Alaric has also just used two Magic Points for the spell.
 
-Now the goblin can act. Angered by the burst of fire it lashes out with its buckler and lands Alaric a critical blow on a roll of 02. Lacking any shield Alaric attempts to parry with his Unarmed Combat Skill but rolls 85 — a failure. The goblin has two levels of success now and chooses Maximise Damage and Bash Opponent. It inflicts 3 points of damage and hits Alaric in the abdomen; the force of the blow, with Bash Opponent, means that Alaric is knocked backwards by a metre; Alaric staggers backwards and as his spear is still lodged in the mean goblin, the Games Master rules that he has been forced to release his grip on it, unless he wants to spend a CA now in making a successful Athletics roll to keep hold. Alaric decides to take the consequences and is sent reeling under the force of the blow. The damage is not enough to seriously hurt him since he has 6 HP in his abdomen; but he will have a nasty bruise.
+Now the goblin can act. Angered by the burst of fire it lashes out with its buckler and lands Alaric a critical blow on a roll of 02. Lacking any shield Alaric attempts to parry with his Unarmed Combat Skill but rolls 85 – a failure. The goblin has two levels of success now and chooses Maximise Damage and Bash Opponent. It inflicts 3 points of damage and hits Alaric in the abdomen; the force of the blow, with Bash Opponent, means that Alaric is knocked backwards by a metre; Alaric staggers backwards and as his spear is still lodged in the mean goblin, the Games Master rules that he has been forced to release his grip on it, unless he wants to spend a CA now in making a successful Athletics roll to keep hold. Alaric decides to take the consequences and is sent reeling under the force of the blow. The damage is not enough to seriously hurt him since he has 6 HP in his abdomen; but he will have a nasty bruise.
 
-It is now Thrace's turn and he is charging. With a blood curdling scream Thrace runs at the goblin, spear levelled. The goblin knowing its buckler cannot stop all the damage from a longspear, uses his last CA in an attempt to dive clear using its Evade of 35%. Thrace rolls 13 — a successful Long Spear check and the goblin rolls 49, failing to avoid the attack. Thrace slams into the goblin and gains a Combat Manoeuvre too. He chooses Choose Location, opting for the head. Because he is charging, Thrace's Damage Modifier increases by one step from +1D2 to +1D4: his total damage is 6 points for the spear, 3 points for the Damage Modifier and 2 points for his Bladesharp spell. The goblin takes 11 points of total damage to its head, its 1AP helmet reducing it to 10. Already damaged in the head from Alaric's spell, this is a Major Wound for the goblin and it must make a Resilience roll, opposed by Thrace's 13 attack, to remain conscious: it rolls 55 and expires with the spear rammed into one eye.
+It is now Thrace's turn and he is charging. With a blood curdling scream Thrace runs at the goblin, spear levelled. The goblin knowing its buckler cannot stop all the damage from a longspear, uses his last CA in an attempt to dive clear using its Evade of 35%. Thrace rolls 13 – a successful Long Spear check and the goblin rolls 49, failing to avoid the attack. Thrace slams into the goblin and gains a Combat Manoeuvre too. He chooses Choose Location, opting for the head. Because he is charging, Thrace's Damage Modifier increases by one step from +1D2 to +1D4: his total damage is 6 points for the spear, 3 points for the Damage Modifier and 2 points for his Bladesharp spell. The goblin takes 11 points of total damage to its head, its 1AP helmet reducing it to 10. Already damaged in the head from Alaric's spell, this is a Major Wound for the goblin and it must make a Resilience roll, opposed by Thrace's 13 attack, to remain conscious: it rolls 55 and expires with the spear rammed into one eye.
 
-All three goblins are either dead or incapacitated. Lilina's arm is bleeding badly and Alaric is standing shieldless and weaponless, sore from the punch to the guts but Thrace's fast thinking and skill with his spear have saved the day. Thrace grins as he cleans his spear tip on the goblin's rags and names his spear 'Goblin Smiter' — The Games Master likes the touch and awards Thrace a Hero Point for his actions. Alaric goes over to the injured Lilina and prepares to heal her wounded arm…
+All three goblins are either dead or incapacitated. Lilina's arm is bleeding badly and Alaric is standing shieldless and weaponless, sore from the punch to the guts but Thrace's fast thinking and skill with his spear have saved the day. Thrace grins as he cleans his spear tip on the goblin's rags and names his spear 'Goblin Smiter' – The Games Master likes the touch and awards Thrace a Hero Point for his actions. Alaric goes over to the injured Lilina and prepares to heal her wounded arm…

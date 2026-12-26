@@ -55,7 +55,7 @@ Some examples of Local Time tasks and the typical time required are given in the
 
 Strategic Time is measured in days, weeks, months or even years. Detailed events within Strategic Time do not necessarily need to be described and routine tasks and activities that are generally covered using Local Time are abstracted and presumed to happen automatically and successfully (although this, again, depends on the circumstances).
 
-Use Strategic Time for those periods where it is not necessary to know the detail, just the outcome — 'You sail for 10 days and reach the port by dawn on the 11th day'. 'You travel the moors for two days and spot the village in the distance on the third.' 'You spend a week studying the grimoire but are none the wiser at the end of it.'
+Use Strategic Time for those periods where it is not necessary to know the detail, just the outcome – 'You sail for 10 days and reach the port by dawn on the 11th day'. 'You travel the moors for two days and spot the village in the distance on the third.' 'You spend a week studying the grimoire but are none the wiser at the end of it.'
 
 Long distances and environmental factors may be important to Strategic Time and may also have an effect on Local Time and Combat Rounds. The Games Masters' Chapter offers some additional guidance on weather conditions and their effects.
 
@@ -125,7 +125,7 @@ There is no limit to the score a skill can reach; a skill can reach 100% and exc
 
 _For example Jurgen, a master swordsman, has Sword and Shield at 153% and INT 16. To improve his Sword and Shield he rolls 1D100 and adds 8 (half his INT) to the result. The roll is 94 and Jurgen's INT bonus takes the result to 102 meaning that Jurgen gains a 1D4+1 increase._
 
-_Years later, Jurgen's Sword and Shield has reached a dizzying 203%. To increase it, Jurgen must roll 1D100 and score 100 or more, adding only a quarter of his INT (4) to the roll. The 1D100 roll is 43 and Jurgen's INT bonus of 4 takes it to 47 — nowhere near enough for the skill to increase by 1D4+1% and so it climbs to just 204%._
+_Years later, Jurgen's Sword and Shield has reached a dizzying 203%. To increase it, Jurgen must roll 1D100 and score 100 or more, adding only a quarter of his INT (4) to the roll. The 1D100 roll is 43 and Jurgen's INT bonus of 4 takes it to 47 – nowhere near enough for the skill to increase by 1D4+1% and so it climbs to just 204%._
 
 #### Learning New Skills through Improvement Rolls
 
@@ -134,7 +134,7 @@ An Adventurer can learn a new Advanced Skill through spending Improvement Rolls.
 Some Advanced skills however, cannot be learned through simply spending Improvement Rolls. The following Advanced Skills can _only_ be gained through training (see the Improving Skills Through Training section).
 
   - Craft
-  - Culture — if studying a culture completely alien to one's own.
+  - Culture – if studying a culture completely alien to one's own.
   - Engineering
   - Healing
   - Language
@@ -146,9 +146,9 @@ Once learned with the assistance of a teacher, these skills then become improvab
 
 ### Improving Characteristics
 
-Adventurers can gradually improve their Characteristics, becoming more intelligent, stronger or dextrous over time. Characteristics improve at a much slower rate than skills but can have more of an effect on an Adventurer. The process of increasing a Characteristic through exercise is abstracted through spending Improvement Rolls in a similar way to improving a skill — however the cost to do so is far higher. Improving a Characteristic by one point costs a number of Improvement Rolls equal to the Characteristic's current value; hence, improving a Characteristic from 10 to 11 would cost 10 Improvement Rolls.
+Adventurers can gradually improve their Characteristics, becoming more intelligent, stronger or dextrous over time. Characteristics improve at a much slower rate than skills but can have more of an effect on an Adventurer. The process of increasing a Characteristic through exercise is abstracted through spending Improvement Rolls in a similar way to improving a skill – however the cost to do so is far higher. Improving a Characteristic by one point costs a number of Improvement Rolls equal to the Characteristic's current value; hence, improving a Characteristic from 10 to 11 would cost 10 Improvement Rolls.
 
-Improvement Rolls, when used to improve Characteristics can be stockpiled from one allocation to the next but the player must state that his Adventurer is using these stockpiled Improvement Rolls towards a Characteristic increase — and stipulate which Characteristic is to benefit.
+Improvement Rolls, when used to improve Characteristics can be stockpiled from one allocation to the next but the player must state that his Adventurer is using these stockpiled Improvement Rolls towards a Characteristic increase – and stipulate which Characteristic is to benefit.
 
 _For example, Thrace's player, at the end of a story when the Games Master allocates Improvement Rolls says that he wants to increase his CHA 5 to CHA 6. It will cost him five Improvement Rolls to do this and he knows it will take time. Instead of using the two rolls he gains from the story to enhance skills, he puts them towards his CHA improvement instead. In the next Improvement Roll allocation he can again choose to put his Improvement Rolls towards increasing his CHA or use them for skill improvement._
 
@@ -160,7 +160,7 @@ When a Characteristic increases, all skills that derive their base scores from i
 
 As well as using Improvement Rolls to increase skills, skills can also increase through dedicated training. For this to occur, the following conditions need to be met:
 
-  - The Adventurer has sufficient time to dedicate to training — usually a period of Down Time (see the Down Time section).
+  - The Adventurer has sufficient time to dedicate to training – usually a period of Down Time (see the Down Time section).
   - Access to a teacher or mentor, either one-to-one or via a school, academy or cult.
   - Funds to pay for training.
 
@@ -172,7 +172,7 @@ To achieve any skill increase the Adventurer must spend a week in training and n
 
 Two names for the same thing, anyone can act as a teacher or mentor as long as they have at least 20% more in the skill being taught than the Adventurer.
 
-Teachers also benefit from the Teaching Advanced Skill. Teaching is the ability to train, coach and mentor to best effect, ensuring the right conditions for learning and cementing the knowledge conveyed. The value of the Teaching skill provides a bonus to the skill increase for the student. If the teacher has Teaching, he adds the critical range of the Teaching skill (i.e., one 10th of the skill's score) to the Adventurer's increase — if the Adventurer successfully learns anything from the time in study.
+Teachers also benefit from the Teaching Advanced Skill. Teaching is the ability to train, coach and mentor to best effect, ensuring the right conditions for learning and cementing the knowledge conveyed. The value of the Teaching skill provides a bonus to the skill increase for the student. If the teacher has Teaching, he adds the critical range of the Teaching skill (i.e., one 10th of the skill's score) to the Adventurer's increase – if the Adventurer successfully learns anything from the time in study.
 
 The Teaching skill also confers two other benefits, as follows:
 
@@ -203,7 +203,7 @@ To attempt a skill improvement through training the Adventurer spends a week in 
 The following Advanced Skills can only be learned by an Adventurer if he has a teacher or mentor to teach him:
 
   - Craft
-  - Culture — if studying a culture completely alien to one's own.
+  - Culture – if studying a culture completely alien to one's own.
   - Engineering
   - Healing
   - Language
@@ -215,7 +215,7 @@ It takes one month for the Adventurer to emerge with the Advanced Skill at its b
 
 The teacher of the skill must be a professional, i.e. know the skill at 50% or higher.
 
-Learning a new Advanced Skill does not require a 1D100 roll to be successfully made; all that is necessary is the time and money needed for training. However, if the trainer has the Teaching skill, the time it takes to learn the new Advanced Skill is reduced by one day for every 10% he has in Teaching. Thus, in Alaric's example, if his mentor in Lore (The Thunderer) has Teaching 70%, Alaric would need only 21 days — three weeks — rather than 28 to learn the skill to its starting level.
+Learning a new Advanced Skill does not require a 1D100 roll to be successfully made; all that is necessary is the time and money needed for training. However, if the trainer has the Teaching skill, the time it takes to learn the new Advanced Skill is reduced by one day for every 10% he has in Teaching. Thus, in Alaric's example, if his mentor in Lore (The Thunderer) has Teaching 70%, Alaric would need only 21 days – three weeks – rather than 28 to learn the skill to its starting level.
 
 #### Training Costs
 
@@ -282,9 +282,9 @@ A splash or spray of acid lasts only for a single round before it ceases working
 
 | Acid Type    | Damage per Combat Round | Treatable With…                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | ------------ | :---------------------: | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Weak         | 1D2                     | Water — the residual acid can be washed away by the victim if a source of water, or similar fluid, is available. It takes a minute of washing to remove the acid: whilst being washed away the acid does not inflict any further damage but the victim must focus on treating the affected location with water and cannot undertake any further actions. If he interrupts the washing process he continues to suffer 1 point of damage per round until it can be completed. |
-| Strong       | 1D4                     | First Aid skill — a successful First Aid roll is required to reduce the acid's type from Strong to Weak; the victim continues to sustain damage from the acid whilst the First Aid treatment is being made. Thereafter the weak acid can be treated as noted previously. If the First Aid roll is a critical success, then the acid is neutralised without needing further attention.                                                                                       |
-| Concentrated | 1D6                     | Healing skill — a successful Healing roll is needed to reduce the acid's type from Concentrated to Weak. Thereafter the weak acid can be treated as noted previously. If the Healing roll is a critical success, then the acid is neutralised without needing further attention.                                                                                                                                                                                            |
+| Weak         | 1D2                     | Water – the residual acid can be washed away by the victim if a source of water, or similar fluid, is available. It takes a minute of washing to remove the acid: whilst being washed away the acid does not inflict any further damage but the victim must focus on treating the affected location with water and cannot undertake any further actions. If he interrupts the washing process he continues to suffer 1 point of damage per round until it can be completed. |
+| Strong       | 1D4                     | First Aid skill – a successful First Aid roll is required to reduce the acid's type from Strong to Weak; the victim continues to sustain damage from the acid whilst the First Aid treatment is being made. Thereafter the weak acid can be treated as noted previously. If the First Aid roll is a critical success, then the acid is neutralised without needing further attention.                                                                                       |
+| Concentrated | 1D6                     | Healing skill – a successful Healing roll is needed to reduce the acid's type from Concentrated to Weak. Thereafter the weak acid can be treated as noted previously. If the Healing roll is a critical success, then the acid is neutralised without needing further attention.                                                                                                                                                                                            |
 
 Armour slows the effects of acid but does not stop it. An armoured location has its APs reduced by the acid's damage until it reaches zero Hit Points, at which point the damage is then transferred to the Hit Location that it had been protecting. Armour reduced to zero AP is rendered useless as the acid burns through bindings, straps and joints.
 
@@ -318,10 +318,10 @@ Every disease or poison has a series of Characteristics that govern how it affec
 
 **Application:** How the poison or disease is administered:
 
-  - Ingested — The disease or poison is ingested through either eating or drinking.
-  - Inhaled — The disease or poison is inhaled through breathing or snorting.
-  - Contact — The disease or poison is absorbed through skin contact.
-  - Injected — The disease or poison must be injected directly into the body (via a needle, sting or some other direct means).
+  - Ingested – The disease or poison is ingested through either eating or drinking.
+  - Inhaled – The disease or poison is inhaled through breathing or snorting.
+  - Contact – The disease or poison is absorbed through skin contact.
+  - Injected – The disease or poison must be injected directly into the body (via a needle, sting or some other direct means).
 
 **Onset time:** The time prior to the effects taking hold. Poisons or diseases possessing multiple Conditions may have different onset times for each one.
 
@@ -331,7 +331,7 @@ Every disease or poison has a series of Characteristics that govern how it affec
 
 **Potency:** The disease or poison's Potency, rated between 10 and 100 (or higher).
 
-**Resistance:** How the disease or poison is resisted — either Persistence or Resilience, usually, but another roll may be called for.
+**Resistance:** How the disease or poison is resisted – either Persistence or Resilience, usually, but another roll may be called for.
 
 **Conditions:** Every poison or disease has one or more Conditions. These have specific effects as described in the Conditions table and if a victim fails to resist the poison or disease, he suffers all the Conditions described. See the Conditions table, following.
 
@@ -342,7 +342,7 @@ Every disease or poison has a series of Characteristics that govern how it affec
 | Condition     | Effects                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Agony         | The victim is incapacitated with pain. The affected area, if a location, cannot be used for the poison's duration. If the poison affects the whole body, the Adventurer cannot move save to crawl slowly and scream.                                                                                                                                                                                                       |
-| Asphyxiation  | Victim suffers asphyxiation — he collapses, unable to breathe and is incapacitated. The rules for Asphyxiation, found in the Asphyxiation/Suffocation/Drowning section, are used.                                                                                                                                                                                                                                                                                |
+| Asphyxiation  | Victim suffers asphyxiation – he collapses, unable to breathe and is incapacitated. The rules for Asphyxiation, found in the Asphyxiation/Suffocation/Drowning section, are used.                                                                                                                                                                                                                                                                                |
 | Bleeding      | Victim suffers a further Hit Point of damage every hour, from each location currently wounded, or from internal bleeding. Internal bleeding generally applies damage to all Hit Locations simultaneously.                                                                                                                                                                                                                  |
 | Blindness     | Victim becomes blind.                                                                                                                                                                                                                                                                                                                                                                                                      |
 | Confusion     | Victim cannot use any knowledge, communication or magic skill.                                                                                                                                                                                                                                                                                                                                                             |
@@ -351,7 +351,7 @@ Every disease or poison has a series of Characteristics that govern how it affec
 | Death         | Victim must make a Resistance roll. If the Resistance roll fails then the victim dies immediately. If the Resistance roll is successful then all Hit Locations are reduced to a negative equivalent of their starting value: the victim then has a number of minutes to live equal to his CON Characteristic. It requires either the Healing skill or appropriate disease or poison healing magic to stabilise the victim. |
 | Dumbness      | Victim's vocal chords are paralysed, preventing verbal communication or the casting of spells.                                                                                                                                                                                                                                                                                                                             |
 | Exhaustion    | Victim gains an extra level of Fatigue, on top of any they are currently suffering from.                                                                                                                                                                                                                                                                                                                                   |
-| Fever         | The victim's body temperature fluctuates wildly — from hot to cold — and muscles ache. All skills are halved and the victim also suffers from nausea (see the Nausea entry).                                                                                                                                                                                                                                               |
+| Fever         | The victim's body temperature fluctuates wildly – from hot to cold – and muscles ache. All skills are halved and the victim also suffers from nausea (see the Nausea entry).                                                                                                                                                                                                                                               |
 | Hallucination | Victim experiences delusions and cannot differentiate between real and imaginary experiences. His skills and abilities are unaffected but his ability to relate to the real world is seriously impaired and characterised by fear, panic, hatred and, in extreme circumstances, irrational violence.                                                                                                                       |
 | Maiming       | Victim suffers a permanent loss of one Hit Point in the location(s) affected, due to necrosis of the injured tissue.                                                                                                                                                                                                                                                                                                       |
 | Mania         | Victim is driven to follow some compulsion; such as avoid water, paranoia, attack companions and so forth. The mania induced by the disease or poison will be noted in its description.                                                                                                                                                                                                                                    |
@@ -386,7 +386,7 @@ Carried by the dreaded, chaos-tainted beastmen, Creeping Chills is spread by ski
 
 #### Rabies
 
-Carried by certain animals and transferred by a successful bite, rabies works on the brain, inflaming it and paralysing the throat. Victims begin with flu-like symptoms (muscle pains, coughing, fever) but within a few days the disease moves into its far more painful — and invariably fatal — phase.
+Carried by certain animals and transferred by a successful bite, rabies works on the brain, inflaming it and paralysing the throat. Victims begin with flu-like symptoms (muscle pains, coughing, fever) but within a few days the disease moves into its far more painful – and invariably fatal – phase.
 
 **Application:** Contact
 
@@ -448,7 +448,7 @@ Blade venom comes from many sources: poisons milked from venomous creatures and 
 
 #### Potent Snake Venom
 
-This venom is of the kind typically injected by a poisonous snake such as a cobra or similar. Fangs are used to inject a neurotoxin in a dose sufficient to kill within a few minutes. The potency of the venom is based on either the quantity injected or the concentration — meaning that small snakes with quite small venom glands can often introduce a small amount of venom that is every bit as harmful as a large dose from a larger snake.
+This venom is of the kind typically injected by a poisonous snake such as a cobra or similar. Fangs are used to inject a neurotoxin in a dose sufficient to kill within a few minutes. The potency of the venom is based on either the quantity injected or the concentration – meaning that small snakes with quite small venom glands can often introduce a small amount of venom that is every bit as harmful as a large dose from a larger snake.
 
 **Application:** Injection
 
@@ -501,7 +501,7 @@ Falling can happen for a number of reasons. Failed or fumbled Athletics rolls to
 
 A creature of SIZ 8 to 9 treats the distance fallen as one metre less. A creature of SIZ 6 to 7 treats the distance fallen as three metres less. A creature of SIZ 4 to 5 treats the distance fallen as five metres less. A creature of SIZ 2 to 3 treats the distance fallen as eight metres less. A creature of SIZ 1 or less treats the distance fallen as 10 metres less.
 
-As long as the Adventurer was not surprised, they may attempt an Acrobatics test to mitigate falling damage — a successful test allows the Adventurer to treat the fall as if it were two metres shorter than it actually is. In addition, as long as this test is a success and the Adventurer is not reduced to 0 Hit Points in a location due to the fall, the Adventurer lands relatively safely and is not prone.
+As long as the Adventurer was not surprised, they may attempt an Acrobatics test to mitigate falling damage – a successful test allows the Adventurer to treat the fall as if it were two metres shorter than it actually is. In addition, as long as this test is a success and the Adventurer is not reduced to 0 Hit Points in a location due to the fall, the Adventurer lands relatively safely and is not prone.
 
 Adventurers falling onto soft surfaces (such as thick moss or a hay stack) may treat the distance they fall as halved for the purposes of damage. The Games Master will decide whether this applies or not.
 
@@ -509,7 +509,7 @@ Adventurers falling onto damaging surfaces (such as pit spikes or a concrete flo
 
 ### Falling Objects
 
-A falling object imparts an amount of damage based on its SIZ and the distance of the fall. An object imparts 1D6 damage for every six points of SIZ (or fraction thereof), plus an amount of damage equal to the Damage Taken column of the Falling Distance table — including any adjustments for objects of smaller size.
+A falling object imparts an amount of damage based on its SIZ and the distance of the fall. An object imparts 1D6 damage for every six points of SIZ (or fraction thereof), plus an amount of damage equal to the Damage Taken column of the Falling Distance table – including any adjustments for objects of smaller size.
 
 _For example, an anvil with SIZ 10 inflicts 2D6 damage. If said anvil fell from a height of 10 metres, it would impart an additional 2D6 damage! If a small rock SIZ 1 was dropped from the same height, it would inflict 1D6 damage but would gain no extra damage from the fall._
 
@@ -604,7 +604,7 @@ The amount spent on Cost of Living excludes any dues necessary to cults or guild
 
 Despite their most fervent prayers, Adventurers will be unable to carry every last weapon, piece of armour and treasure chest they discover. There is a limit to what an Adventurer can carry and those who exceed this limit will not be able to move very quickly.
 
-Every piece of equipment in the Equipment chapter has an Encumbrance (ENC) score, though some items are too small or light to have an ENC score. Adventurers can usually ignore the effects on Encumbrance that these have unless they start carrying a lot of them — assume that an average of 20 such items will equal 1 ENC, so long as the Adventurer has a suitable means of carrying them, such as a sack or backpack.
+Every piece of equipment in the Equipment chapter has an Encumbrance (ENC) score, though some items are too small or light to have an ENC score. Adventurers can usually ignore the effects on Encumbrance that these have unless they start carrying a lot of them – assume that an average of 20 such items will equal 1 ENC, so long as the Adventurer has a suitable means of carrying them, such as a sack or backpack.
 
 An Adventurer can carry equipment with a total ENC that is less than or equal to his STR+SIZ without penalty.
 
@@ -724,21 +724,21 @@ An Adventurer can survive for a number of days equal to his CON before becoming 
 
 An Adventurer can survive for a number of hours equal to his CON x4 before becoming chronically thirsty, though particularly arid environments may reduce this to CON x3 or even CON x2.
 
-Whenever an Adventurer is suffering from exposure, starvation or thirst, the Fatigue test penalty immediately doubles to –20%. In addition, the Adventurer will automatically suffer one point of damage to all locations every day, for every condition he is experiencing. Natural or magical healing will not heal this damage — only sufficient shelter, food or water can remedy the problem and allow natural or magical healing to take place.
+Whenever an Adventurer is suffering from exposure, starvation or thirst, the Fatigue test penalty immediately doubles to –20%. In addition, the Adventurer will automatically suffer one point of damage to all locations every day, for every condition he is experiencing. Natural or magical healing will not heal this damage – only sufficient shelter, food or water can remedy the problem and allow natural or magical healing to take place.
 
 ### Abstract Fatigue
 
 The standard Fatigue rules aim for a balance between realism and ease of play. However, at the Games Master's discretion, they can be still further simplified for players who find keeping track of elapsed rounds almost as tiresome as armed combat.
 
-The Games Master can simply call for a Simple (+20%) Athletics test after each major exertion by an Adventurer or antagonist. A major exertion might be: killing a foe, emptying a treasure chamber, fleeing a foe, withstanding a cavalry charge, mounting an infantry charge, swimming a rapid river, climbing a castle wall and so on. He should feel free to adjust the rhythm until he and the players are comfortable — some groups may agree that it takes three kills (or major duels) to induce a Fatigue test. Other groups may decide that the first kill merits a Simple (+20%) Athletics test, the second and third a Normal (+0%) Athletics test, the fourth and fifth a Difficult (–20%) Athletics test and so forth. A rest between combats might 'reset' this clock.
+The Games Master can simply call for a Simple (+20%) Athletics test after each major exertion by an Adventurer or antagonist. A major exertion might be: killing a foe, emptying a treasure chamber, fleeing a foe, withstanding a cavalry charge, mounting an infantry charge, swimming a rapid river, climbing a castle wall and so on. He should feel free to adjust the rhythm until he and the players are comfortable – some groups may agree that it takes three kills (or major duels) to induce a Fatigue test. Other groups may decide that the first kill merits a Simple (+20%) Athletics test, the second and third a Normal (+0%) Athletics test, the fourth and fifth a Difficult (–20%) Athletics test and so forth. A rest between combats might 'reset' this clock.
 
 The effects of abstract Fatigue are the same as those given in the regular rules.
 
 ## Inanimate Objects
 
-Like Adventurers, inanimate objects — such as doors, walls, statues and so forth — can also sustain damage.
+Like Adventurers, inanimate objects – such as doors, walls, statues and so forth – can also sustain damage.
 
-All inanimate objects have Armour Points and Hit Points. Except for the most unusual of circumstances, attacks on inanimate objects will automatically hit — Adventurers simply need to work out how much damage they deal.
+All inanimate objects have Armour Points and Hit Points. Except for the most unusual of circumstances, attacks on inanimate objects will automatically hit – Adventurers simply need to work out how much damage they deal.
 
 The object's Armour Points will be deducted from any damage dealt as normal, with the remainder being applied to its Hit Points. Once an object's Hit Points have been reduced to zero, it is smashed and useless.
 

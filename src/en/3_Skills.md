@@ -1,6 +1,6 @@
 # 3. Skills
 
-Characteristics and Attributes define an Adventurer in terms of what he is — how strong, how fast, how much damage he deals with a well-aimed blow and so on. Skills define what an Adventurer can actually _do_. Ranging from how well an Adventurer can sneak past a guard and how well he can sculpt a statue, to his expertise with a sword. Skills quantify just how good an Adventurer is at specific tasks. The Adventurer Creation process has already introduced Common and Advanced skills; this chapter explores how skills, in general, work and how each skill works specifically.
+Characteristics and Attributes define an Adventurer in terms of what he is – how strong, how fast, how much damage he deals with a well-aimed blow and so on. Skills define what an Adventurer can actually _do_. Ranging from how well an Adventurer can sneak past a guard and how well he can sculpt a statue, to his expertise with a sword. Skills quantify just how good an Adventurer is at specific tasks. The Adventurer Creation process has already introduced Common and Advanced skills; this chapter explores how skills, in general, work and how each skill works specifically.
 
 ## Skill Tests
 
@@ -77,7 +77,7 @@ Games Master dice rolls are, like all game tools, there to increase the enjoymen
 
 ## Critical Success
 
-For many Skill Tests it is only necessary to determine whether one is successful or not. However, there may be certain cases where it is important to know _how_ successful an Adventurer was — did he just skim by or did he achieve an incredible feat? This is determined by critical successes.
+For many Skill Tests it is only necessary to determine whether one is successful or not. However, there may be certain cases where it is important to know _how_ successful an Adventurer was – did he just skim by or did he achieve an incredible feat? This is determined by critical successes.
 
 A roll of 01 is _always_ a critical success.
 
@@ -101,7 +101,7 @@ If one can succeed critically, one can also _fail_ critically: a situation known
 
 Very highly skilled Adventurers, or those in circumstances that make using a skill easier, fail less often than Adventurers with a lower degree of skill, or in situations where circumstances have made a skill more difficult to use.
 
-Essentially, fumbling is the diametric opposite of critical success — the Adventurer has botched the attempt so badly he has experienced a dramatic failure.
+Essentially, fumbling is the diametric opposite of critical success – the Adventurer has botched the attempt so badly he has experienced a dramatic failure.
 
 The precise effects of a fumble depend on the skill and the skill descriptions offer guidance on what effects a fumbling Adventurer experiences. However, as a rule, fumbles normally result in one of the following mishaps:
 
@@ -112,7 +112,7 @@ The precise effects of a fumble depend on the skill and the skill descriptions o
 
 _For Example, Alaric is using his Dance skill to impress Selena, the chieftain's daughter. Rolling 99 when making his Dance skill roll, Alaric trips, stumbles and crashes into the musicians. The gathered clan hoots and jeers in derision and Selena's father, Marius, glares angrily at the red-faced Alaric, upset that such a prize klutz would attempt such a complicated ritual dance in the first place. Alaric's chances of impressing Selena have evaporated and, with it, he has angered her father…_
 
-_Later, Alaric's rival for Selena's affections, Owain, attempts the same dance intending to capitalise on Alaric's spectacular failure. Owain's Dance skill is 92% but the Games Master decides to apply a +10% bonus reflecting the fact that the crowd is behind Owain's attempt following Alaric's fumble. Owain is therefore rolling against a modified skill of 102%. The dice roll is 00 — Owain also fumbles! The Games Master explains that Owain, swaggering around the great hall, fails to spot a spilled mug of mead, slips on it and executes a stumble every bit as bad as Alaric's. At the high table Marius shakes his head sadly and Selena, trying to remain calm as the arrogant Owain climbs to his feet, winks a smile at Alaric. Alaric's heart soars._
+_Later, Alaric's rival for Selena's affections, Owain, attempts the same dance intending to capitalise on Alaric's spectacular failure. Owain's Dance skill is 92% but the Games Master decides to apply a +10% bonus reflecting the fact that the crowd is behind Owain's attempt following Alaric's fumble. Owain is therefore rolling against a modified skill of 102%. The dice roll is 00 – Owain also fumbles! The Games Master explains that Owain, swaggering around the great hall, fails to spot a spilled mug of mead, slips on it and executes a stumble every bit as bad as Alaric's. At the high table Marius shakes his head sadly and Selena, trying to remain calm as the arrogant Owain climbs to his feet, winks a smile at Alaric. Alaric's heart soars._
 
 Weapon Skill Tests are as vulnerable to fumbles as any other test. A fumbled roll on a Bow Skill Test could result in a snapped bowstring, whilst fumbling a melee weapon attack test could mean the weapon has been clumsily broken. The Combat chapter provides more detailed guidance on combat fumble results.
 
@@ -196,7 +196,7 @@ _For example: The cunning thief is attempting to sneak past the vigilant palace 
 
 If both had failed then other circumstances would have intervened. In the previous example, for instance, a chambermaid might have entered the courtyard distracting the guard but interrupting the thief. Once she has passed, the opposed test can be attempted again.
 
-_Example: Alaric and Owain are engaged in a race. This calls for Athletics opposed skills. Alaric's Athletics is 35% and Owain's is 95%. The dice are rolled and Owain scores 94 — a very good roll since it is a high roll and less than his skill percentage. Alaric's roll is 02 — a critical success and this beats Owain's standard success. Alaric's lucky burst of speed clearly overwhelmed Owain's energy-conserving pace. Had Alaric rolled between 05 and 24, Owain would have won because whilst both Adventurers succeed, Owain's is the higher roll whilst still being a normal success._
+_Example: Alaric and Owain are engaged in a race. This calls for Athletics opposed skills. Alaric's Athletics is 35% and Owain's is 95%. The dice are rolled and Owain scores 94 – a very good roll since it is a high roll and less than his skill percentage. Alaric's roll is 02 – a critical success and this beats Owain's standard success. Alaric's lucky burst of speed clearly overwhelmed Owain's energy-conserving pace. Had Alaric rolled between 05 and 24, Owain would have won because whilst both Adventurers succeed, Owain's is the higher roll whilst still being a normal success._
 
 Opposed Skill Tests are extremely useful for many situations where the skills of one party need to be weighed directly against the skills of another.
 
@@ -221,7 +221,7 @@ The Skill Use Combat Action allows Adventurers to use their skills in combat sit
 
 The actual Skill Tests made are performed as described previously. However, in combat it becomes important to know how long a skill takes to perform. Most will take only a single Combat Action and there are some specific examples listed in the skill descriptions later in this chapter.
 
-The greatest problem with using a skill in combat is that it is quite possible to be interrupted in the middle of skill use by a random event (such as being struck by a sword). When an Adventurer must use a skill over a number of Combat Rounds, the final effect of the skill (and the test itself) will not normally take place until the end of the final Combat Action. In the meantime, the Adventurer must concentrate on the skill being used — he cannot suspend his skill use to initiate an attacking Combat Action, for instance.
+The greatest problem with using a skill in combat is that it is quite possible to be interrupted in the middle of skill use by a random event (such as being struck by a sword). When an Adventurer must use a skill over a number of Combat Rounds, the final effect of the skill (and the test itself) will not normally take place until the end of the final Combat Action. In the meantime, the Adventurer must concentrate on the skill being used – he cannot suspend his skill use to initiate an attacking Combat Action, for instance.
 
 Normally, an interruption to the skill user will result in either a penalty to the final test or the test automatically failing.
 
@@ -295,7 +295,7 @@ A fumbled dance is deeply humiliating to both the dancer and those who watch it.
 
 ### Drive (DEX+POW)
 
-If an Adventurer is driving a wagon, chariot or similar vehicle at not more than a walking pace across flat terrain, a Drive roll is not required. Rolls are needed when an Adventurer wants to do something out of the ordinary with a vehicle — traverse treacherous terrain, jump obstacles and so on.
+If an Adventurer is driving a wagon, chariot or similar vehicle at not more than a walking pace across flat terrain, a Drive roll is not required. Rolls are needed when an Adventurer wants to do something out of the ordinary with a vehicle – traverse treacherous terrain, jump obstacles and so on.
 
 A critical result either increases the vehicle's movement by half again, if the skill is being used in a straightforward manner. If being used to perform a special manoeuvre, such as evading an enemy, a critical success allows half the Adventurer's normal Drive skill to be used as a negative modifier against any applicable skills being used by pursuers for the rest of the Combat Round.
 
@@ -309,7 +309,7 @@ Evade is used to escape from impending danger and can be used against ranged wea
 
 For most tasks such as dodging traps or spells, the skill is opposed by the deadliness of the trap (i.e. the skill of its setter) or the casting skill of the sorcerer. Winning the opposed test allows the user to completely escape harm. On the other hand, if they lose they suffer the normal consequences.
 
-_For example, Alaric, investigating a murky old burial mound of (perhaps) Jade Throne Kingdom origin comes across a sarcophagus. He tries to open it and triggers the dart trap set 500 years ago, by the sarcophagus's designers. The trap-setter's skill at the time was 65%; Alaric's Evade is 46% — he must pit this against the trap in an opposed roll. Alaric scores 45 and the Games Master rolls 31. Both are successful but Alaric wins the contest with the higher roll. The trap is sprung as Alaric lifts the sarcophagus lid and a hail of darts whirr towards his face: Alaric, prepared for such an eventuality, ducks deftly to one side and the darts strike the wall behind._
+_For example, Alaric, investigating a murky old burial mound of (perhaps) Jade Throne Kingdom origin comes across a sarcophagus. He tries to open it and triggers the dart trap set 500 years ago, by the sarcophagus's designers. The trap-setter's skill at the time was 65%; Alaric's Evade is 46% – he must pit this against the trap in an opposed roll. Alaric scores 45 and the Games Master rolls 31. Both are successful but Alaric wins the contest with the higher roll. The trap is sprung as Alaric lifts the sarcophagus lid and a hail of darts whirr towards his face: Alaric, prepared for such an eventuality, ducks deftly to one side and the darts strike the wall behind._
 
 Since most quadruped or swimming creatures lack the Evade skill, they may substitute their Athletics skill for these situations instead. In the same way, flying creatures can substitute their Fly skill for Evade when aloft.
 
@@ -367,7 +367,7 @@ A fumbled Influence roll indicates that not only does the Influence attempt fail
 
 Insight is the ability to read a person's verbal and non-verbal behaviours and signals to determine their motives and state of mind. Insight is used to decide if someone is telling a lie, or to predict how someone feels about a particular situation. It is distinct from the Perception skill, since it is used to detect subtle expressions of character and attitude, rather than tangible effects that can be assessed through general observation alone.
 
-Sometimes it may be more effective for the Games Master to roll the outcome of an Adventurer's Insight attempt, keeping the result of the roll secret and revealing information according to the degree of success (or failure) — as the results for a critical success or a fumble suggest.
+Sometimes it may be more effective for the Games Master to roll the outcome of an Adventurer's Insight attempt, keeping the result of the roll secret and revealing information according to the degree of success (or failure) – as the results for a critical success or a fumble suggest.
 
 For a critical success the Adventurer gains the ability to second guess how the person under analysis will react to a given situation. The Games Master should offer private hints to the Adventurer regarding the person's motivations and likely actions.
 
@@ -375,7 +375,7 @@ For a fumble, the Adventurer completely misjudges the analysed person's motives 
 
 > #### Alaric's Tale
 > 
-> _Matvalk the merchant has come to Alaric's village to sell his collection of rare pottery. Alaric is suspicious of the merchant's intentions, sensing that Matvalk believes the barbarians of the village to be unsophisticated half-wits. The Games Master makes an Insight roll for Alaric, concealing the result from Alaric's player: the result is 03 — a critical success against Alaric's Insight 45%. Taking Alaric's player to one side the Games Master tells him that Matvalk, whilst making a convincing and sincere pretence of being an honest trader has all the hallmarks of worshipping the Trickster god — never a good sign in a barbarian settlement. From now on Alaric will be on the look out for Matvalk's cunning plans and schemes to make trouble. However, the Games Master does not tell Alaric's player what the degree of success actually was for the Insight roll: Alaric will find this out for himself in the course of play but the Games Master will ensure that Alaric notices anything Matvalk does that reeks of Trickster worship._
+> _Matvalk the merchant has come to Alaric's village to sell his collection of rare pottery. Alaric is suspicious of the merchant's intentions, sensing that Matvalk believes the barbarians of the village to be unsophisticated half-wits. The Games Master makes an Insight roll for Alaric, concealing the result from Alaric's player: the result is 03 – a critical success against Alaric's Insight 45%. Taking Alaric's player to one side the Games Master tells him that Matvalk, whilst making a convincing and sincere pretence of being an honest trader has all the hallmarks of worshipping the Trickster god – never a good sign in a barbarian settlement. From now on Alaric will be on the look out for Matvalk's cunning plans and schemes to make trouble. However, the Games Master does not tell Alaric's player what the degree of success actually was for the Insight roll: Alaric will find this out for himself in the course of play but the Games Master will ensure that Alaric notices anything Matvalk does that reeks of Trickster worship._
 
 ### Lore (INT x2)
 
@@ -409,7 +409,7 @@ If the fumble concerns a matter of willpower, not only does the Adventurer compl
 
 > #### Alaric's Tale
 > 
-> _During a banquet the boastful Owain is clearly attempting to woo the dazzling Selena. Alaric, having consumed a few mugs of mead, watches the flirting with barely concealed jealousy. The Games Master calls for a Persistence roll, applying a –20% penalty for the mead Alaric has drunk. Alaric has Persistence 58% and rolls 52 — a failure with the penalty taken into account. Alaric can keep his jealousy under control no longer and decides to confront his rival._
+> _During a banquet the boastful Owain is clearly attempting to woo the dazzling Selena. Alaric, having consumed a few mugs of mead, watches the flirting with barely concealed jealousy. The Games Master calls for a Persistence roll, applying a –20% penalty for the mead Alaric has drunk. Alaric has Persistence 58% and rolls 52 – a failure with the penalty taken into account. Alaric can keep his jealousy under control no longer and decides to confront his rival._
 
 ### Resilience (CON x2)
 
@@ -423,13 +423,13 @@ Fumbling when resisting means that the poison or disease has overwhelmed the Adv
 
 Whilst described as skills, both Persistence and Resilience are a combination of natural capability, personal fortitude and training to deal with situations involving mental and physical stress, including pain. All of us have untapped reserves of Persistence and Resilience; these skills measure the Adventurer's ability to draw upon them to resist a variety of different pressures and conditions.
 
-#### Optional Rule — Limits to Persistence and Resilience
+#### Optional Rule – Limits to Persistence and Resilience
 
 There are limits to mental and physical endurance; barriers beyond which the mind and body cannot be pushed and surrender becomes inevitable. To represent this, Games Masters may wish to rule in their campaign that Persistence cannot exceed the value of the POW Characteristic multiplied by 5 and Resilience cannot exceed the CON Characteristic multiplied by five. The starting values for each skill are both calculated as normal but they are now no longer 'limitless' skills. Of course, their limits can be extended through the improvement of their respective Characteristic scores.
 
 ### Ride (DEX+POW)
 
-If an Adventurer is riding a creature (with the help of whatever riding equipment is common to his Cultural Background) at not more than a walking pace across flat terrain, a Riding test will never be required. Tests are required when an Adventurer wants to do something out of the ordinary with a mount — traverse treacherous terrain, jump obstacles, ride bareback and so on.
+If an Adventurer is riding a creature (with the help of whatever riding equipment is common to his Cultural Background) at not more than a walking pace across flat terrain, a Riding test will never be required. Tests are required when an Adventurer wants to do something out of the ordinary with a mount – traverse treacherous terrain, jump obstacles, ride bareback and so on.
 
 Riding an unfamiliar species is at least a Difficult (–20%) test; riding a species in a different medium (a horseman riding a dolphin or a griffin, for example) is at least a Hard (–40%) test.
 
@@ -439,7 +439,7 @@ Fumbling a Ride test means the Adventurer must make an Athletics test to avoid l
 
 ### Sing (POW+CHA)
 
-All Adventurers are gifted with the tools for singing (unless mute), unlike those who play other musical instruments. Few, however, develop the skill beyond their innate talent (or lack of). A successful test with this skill results in the audience being pleased — or even pleasantly surprised — by the Adventurer's performance.
+All Adventurers are gifted with the tools for singing (unless mute), unlike those who play other musical instruments. Few, however, develop the skill beyond their innate talent (or lack of). A successful test with this skill results in the audience being pleased – or even pleasantly surprised – by the Adventurer's performance.
 
 A critical Sing success can have one of several effects. If singing to earn money, increase by half again the amount earned due to the audience's appreciation of the performance. If being used to impress someone, add the Sing's critical score to the Adventurer's Influence skill. Thus, an Adventurer with a Sing skill of 70% would add +7 to his Influence test.
 
@@ -467,7 +467,7 @@ For a fumble the Adventurer stumbles and causes some form of commotion that imme
 
 ### Swim (STR+CON)
 
-Adventurers normally swim at half their usual Movement. Swim rolls are only required when conditions are less than ideal — swimming while heavily encumbered or in strong currents, for example. Failure of a Swim test while swimming will usually result in the Adventurer not moving at all, though repeated failures may result in drowning. See the Asphyxiation/Suffocation/Drowning section of the Game System chapter for more details.
+Adventurers normally swim at half their usual Movement. Swim rolls are only required when conditions are less than ideal – swimming while heavily encumbered or in strong currents, for example. Failure of a Swim test while swimming will usually result in the Adventurer not moving at all, though repeated failures may result in drowning. See the Asphyxiation/Suffocation/Drowning section of the Game System chapter for more details.
 
 A critical Swim test allows the Adventurer to swim at his normal Movement rate.
 
@@ -497,7 +497,7 @@ A fumbled Acrobatics roll means that balance and agility has been lost catastrop
 
 This skill allows an Adventurer to create works of art. Like the Lore and Craft skills, it is actually a large number of skills grouped together under one heading. There are literally dozens of different artistic endeavours an Adventurer may pursue and each of them is its own individual skill. For instance, an Adventurer who wishes to take up the brush and palette would take Art (Painting).
 
-A critical success indicates that the artwork produced is of stunning quality — worth half the standard value again of similar products. If being used as part of an Influence test, to impress a prospective client or ally perhaps, then the Influence test will receive a bonus plus the critical score for the Art skill.
+A critical success indicates that the artwork produced is of stunning quality – worth half the standard value again of similar products. If being used as part of an Influence test, to impress a prospective client or ally perhaps, then the Influence test will receive a bonus plus the critical score for the Art skill.
 
 Conversely a fumble means that the artwork is a disaster and worth only what recoverable raw materials were used in its creation. Such artwork cannot be used to influence another party, without causing insult.
 
@@ -631,7 +631,7 @@ This skill is used when addressing large groups of people, such as a priest addr
 
 On a critical success the Adventurer wins over the audience completely and utterly, gaining their vociferous agreement. He gains a bonus equal to the critical score of his Oratory skill for all immediate tests concerning communication and personal credibility.
 
-If fumbled the Adventurer's arguments come across as shallow and ill-communicated — even insulting. He gains a penalty equal to the critical score of his Oratory skill for all immediate tests concerning communication and personal credibility.
+If fumbled the Adventurer's arguments come across as shallow and ill-communicated – even insulting. He gains a penalty equal to the critical score of his Oratory skill for all immediate tests concerning communication and personal credibility.
 
 ### Play Instrument (DEX+CHA)
 
@@ -665,7 +665,7 @@ A fumbled Streetwise means the Adventurer makes some mistake that causes insult 
 
 This is a broad skill, used whenever the Adventurer has to rely on his own wits to survive outside the comforts of civilisation.
 
-One Survival test will be required every day that an Adventurer lacks either food, water or a safe place to sleep. Success indicates the Adventurer manages to find whatever he is lacking — failure means he will go without which, over several days, could result in very serious consequences. Survival tests are not used when the Adventurer is in a city or town.
+One Survival test will be required every day that an Adventurer lacks either food, water or a safe place to sleep. Success indicates the Adventurer manages to find whatever he is lacking – failure means he will go without which, over several days, could result in very serious consequences. Survival tests are not used when the Adventurer is in a city or town.
 
 Survival tests may be required in other circumstances as well, such as hunting or gathering food for other Adventurers or attempting to locate the best place in the local terrain to permit a group to rest for an extended period.
 
@@ -687,15 +687,15 @@ For a fumble the trail is completely lost and cannot be recovered.
 
 ## Magical Skills
 
-The magical skills here are distinct from Common Magic and apply to the specific magical paths of Divine Magic and Sorcery. These styles use a combination of two skills to govern how magic works — both the power of spells and their casting. A more thorough explanation of how the skills work can be found in the respective magic chapters but a summary of each skill follows:
+The magical skills here are distinct from Common Magic and apply to the specific magical paths of Divine Magic and Sorcery. These styles use a combination of two skills to govern how magic works – both the power of spells and their casting. A more thorough explanation of how the skills work can be found in the respective magic chapters but a summary of each skill follows:
 
 ### Lore (Specific Theology) (INT+POW)
 
 This is the knowledge and understanding of one's cult or religion; its history, myths and context in the world. The skill allows the Adventurer to call upon miracles or magic from his deity and is used in casting Divine Spells (see the Divine Magic chapter).
 
-Critical success — The Divine Spell is not lost when cast and can be cast again.
+Critical success – The Divine Spell is not lost when cast and can be cast again.
 
-Fumble — The spell does not work but is also lost and must be regained as if it had been successfully cast.
+Fumble – The spell does not work but is also lost and must be regained as if it had been successfully cast.
 
 ### Pact (Specific Cult or Deity) (CHA + Dedicated POW)
 

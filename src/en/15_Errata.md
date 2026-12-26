@@ -90,8 +90,8 @@ This chapter is not part of the original book. It lists the errors found in the 
 | Major Wound (Hit Location has lost twice its starting Hit Points) | greater than it's starting     | greater than its starting                   |
 | Optional Combat Rules For Non-Player Characters                   | offers are several             | offers several                              |
 | General Hit Points                                                | 12 General Hits Points         | 12 General Hit Points                       |
-| Alaric's Tale — The Goblin Fight                                  | 1D8+1damage                    | 1D8+1 damage                                |
-| Alaric's Tale — The Goblin Fight                                  | damage, , Size                 | damage, Size                                |
+| Alaric's Tale – The Goblin Fight                                  | 1D8+1damage                    | 1D8+1 damage                                |
+| Alaric's Tale – The Goblin Fight                                  | damage, , Size                 | damage, Size                                |
 | First Combat Round                                                | its scores 09                  | it scores 09                                |
 | Second Combat Round                                               | All three goblin are           | All three goblins are                       |
 
@@ -127,7 +127,7 @@ This chapter is not part of the original book. It lists the errors found in the 
 | Alaric's Tale           | his Lore (The Thunderer percentage.        | his Lore (The Thunderer) percentage.                                        |
 | Casting Divine Magic    | (see the Regaining Divine Spells)          | (see the Regaining Divine Spells section)                                   |
 | Alaric's Tale           | a Pact roll of 16% or less                 | a Pact roll of 14% or less (the Pact in the example is 14%)                 |
-| Regaining Divine Spells | Priests – Lords –May test                  | Priests/Lords — May test (also printed as a bullet, unlike the other ranks) |
+| Regaining Divine Spells | Priests – Lords –May test                  | Priests/Lords – May test (also printed as a bullet, unlike the other ranks) |
 | Breathe Water           | Breath Water allows                        | Breathe Water allows                                                        |
 | Cure Disease/Poison     | as long its POW                            | as long as its POW                                                          |
 | Elemental Summoning     | Combat Rounds and remains in               | Combat Rounds and it remains in                                             |
