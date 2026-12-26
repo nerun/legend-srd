@@ -41,3 +41,4 @@
   * [❌ Heroic Abilities](pt-BR/12_Heroic_Abilities.md)
   * [❌ Gamemastering Legend](pt-BR/13_Gamemastering_Legend.md)
   * [✅ Licença](pt-BR/14_Licença.md)
+  * [Glossário](pt-BR/Glossário.md)
