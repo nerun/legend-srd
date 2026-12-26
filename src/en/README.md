@@ -15,7 +15,7 @@ This project aims to convert to markdown the PDF version of [Legend Core Ruleboo
 | 3 Skills                      |  28  |  28  | 100.0 |
 | 4 Game System                 |  28  |  28  | 100.0 |
 | 5 Equipment                   |  29  |  29  | 100.0 |
-| 6 Combat                      |  30  |   0  |   0   |
+| 6 Combat                      |  30  |  30  | 100.0 |
 | 7 Magic                       |   3  |   3  | 100.0 |
 | 8 Common Magic                |  15  |  15  | 100.0 |
 | 9 Divine Magic                |  19  |  19  | 100.0 |
@@ -24,4 +24,4 @@ This project aims to convert to markdown the PDF version of [Legend Core Ruleboo
 | 12 Heroic Ablities            |   7  |   7  | 100.0 |
 | 13 Gamemastering Legend       |  14  |  14  | 100.0 |
 | 14 License                    |   2  |   2  | 100.0 |
-| TOTAL                         | 239  | 209  |  87.4 |
+| TOTAL                         | 239  | 239  | 100.0 |
