@@ -23,8 +23,8 @@ Please, take the time to read my very short _Apologetic Manifesto of the Univers
 
 #### Conversion to markdown
 
-  - _Legend Core Rulebook_ was converted to markdown language. It is now being correctly formatted.
-  - ❌ Not formatted. &emsp; ✅ Properly formatted.
+  - _Legend Core Rulebook_ was converted to markdown language on Jul 30, 2023.
+  - Formatting and revision of all chapters completed on Dec 25, 2026.
 
 #### Translation to Brazilian Portuguese
 

@@ -1,12 +1,12 @@
 # Legend Core Rulebook
 
-This project aims to convert to markdown the PDF version of [Legend Core Rulebook](https://www.mongoosepublishing.com/products/legend-core-rulebook?variant=42088757854455) published by _Mongoose Publishing_ in 2011. Here you can follow the progress of this work.
+This project aims to convert to markdown the PDF version of [Legend Core Rulebook](https://www.mongoosepublishing.com/products/legend-core-rulebook?variant=42088757854455) published by _Mongoose Publishing_ in 2011. The work is complete.
 
-> Conversion to markdown completed on Jul 30, 2023. Now all files need to be revised and formatted correctly.
+> Conversion to markdown completed on Jul 30, 2023. Formatting and revision of all chapters completed on Dec 25, 2026.
 
 ## Revision progress
 
-❌ Not formatted. &emsp; ✅ Properly formatted.
+✅ All chapters are properly formatted and revised.
 
 | Chapter                       | Pgs. | Rev. |   %   |
 |-------------------------------|:----:|:----:|------:|
