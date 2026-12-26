@@ -1,6 +1,6 @@
 # 7. Magic
 
-Magic is inherent to *Legend*. Access to it is not restricted by culture or profession and, in many cases, magic is a commonplace element used by most people to aid their daily lives. In a high-fantasy setting, for example, most Adventurers begin with some common magic, taught to them along with all the other mundane skills of their society. In other settings magic may be less common but still apparent: it remains, however, as fundamental as the physical laws of the planet or plane of existence.
+Magic is inherent to _Legend_. Access to it is not restricted by culture or profession and, in many cases, magic is a commonplace element used by most people to aid their daily lives. In a high-fantasy setting, for example, most Adventurers begin with some common magic, taught to them along with all the other mundane skills of their society. In other settings magic may be less common but still apparent: it remains, however, as fundamental as the physical laws of the planet or plane of existence.
 
 ## The Pursuit of Magic
 
@@ -34,7 +34,7 @@ The learning of Sorcery may be taboo amongst some cultures and societies because
 
 ## Magic Points
 
-All living creatures possess a basic affinity with magic, whether or not they ever become trained in it. It is this raw magical power that is nursed and improved by spellcasters over time. This nascent magical power fuels spells and other magical or mystical abilities and can also provide protection against magical attacks. In *Legend*, an Adventurer's magical power is measured by Magic Points. All Adventurers start play with Magic Points equal to their POW Characteristic score. An Adventurer's POW score also acts as a maximum limit for the amount of Magic Points an Adventurer can store at any one time. However there are certain things that affect available Magic Points:
+All living creatures possess a basic affinity with magic, whether or not they ever become trained in it. It is this raw magical power that is nursed and improved by spellcasters over time. This nascent magical power fuels spells and other magical or mystical abilities and can also provide protection against magical attacks. In _Legend_, an Adventurer's magical power is measured by Magic Points. All Adventurers start play with Magic Points equal to their POW Characteristic score. An Adventurer's POW score also acts as a maximum limit for the amount of Magic Points an Adventurer can store at any one time. However there are certain things that affect available Magic Points:
 
   - Certain Magic Items or Spells can raise or lower these limits.
   - POW dedicated to a god or cult cannot be used for Magic Points, reducing the available number for fuelling Common Magic, Sorcery spells or other mystical abilities.
