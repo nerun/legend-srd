@@ -251,15 +251,21 @@ Especialidades:
 
 | Inglês                     | pt-BR                             |
 |----------------------------|-----------------------------------|
+| Area (spell trait)         | Área                              |
 | cantrip                    | truque                            |
 | caster / spellcaster       | conjurador                        |
 | casting                    | lançamento                        |
+| Casting Modifiers          | Modificadores de Lançamento       |
+| Casting Time               | Tempo de Lançamento               |
 | Combine (manipulation)     | Combinação                        |
+| Concentration              | Concentração                      |
 | cult                       | culto                             |
+| dismiss (a spell)          | dissipar                          |
 | Divine Magic               | Magia Divina                      |
 | Divine Spell               | feitiço Divino                    |
 | Duration                   | Duração                           |
 | Grimoire                   | Grimório                          |
+| Instant                    | Instantâneo                       |
 | Lore (Specific Theology)   | Saber (Teologia Específica)       |
 | Magical Healing            | Cura Mágica                       |
 | Magical Skills             | Perícias Mágicas                  |
@@ -268,15 +274,21 @@ Especialidades:
 | Magnitude                  | Magnitude                         |
 | Manipulation / Manipulate  | Manipulação                       |
 | Pact (Cult or God / Deity) | Pacto (Culto ou Deus / Divindade) |
+| Progressive                | Progressivo                       |
 | Pursuit of Magic           | Busca pela Magia                  |
+| Ranged (spell trait)       | À Distância                       |
 | Range (spell, weapon)      | Distância                         |
+| Resist                     | Resistir                          |
 | Sorcery                    | Feitiçaria                        |
 | Sorcery (Grimoire)         | Feitiçaria (Grimório)             |
 | sorcery order              | ordem de feitiçaria               |
 | spell                      | feitiço                           |
+| Spell Traits               | Propriedades dos Feitiços         |
 | Target                     | Alvo                              |
+| Touch (spell trait)        | Toque                             |
+| Trigger                    | Gatilho                           |
 | Types of Magic             | Tipos de Magia                    |
-| worship / worshipper       | adorar / adorador                |
+| worship / worshipper       | adorar / adorador                 |
 
 ### Feitiços de Magia Comum
 
