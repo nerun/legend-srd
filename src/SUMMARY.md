@@ -29,7 +29,7 @@
 * [Português](pt-BR/README.md)
   * [✅ Bem-vindo a Lendas](pt-BR/1_Bem-vindo_a_Lendas.md)
   * [✅ Criação de Aventureiro](pt-BR/2_Criação_de_Aventureiro.md)
-  * [❌ Skills](pt-BR/3_Skills.md)
+  * [✅ Perícias](pt-BR/3_Perícias.md)
   * [❌ Game System](pt-BR/4_Game_System.md)
   * [❌ Equipment](pt-BR/5_Equipment.md)
   * [❌ Combat](pt-BR/6_Combat.md)

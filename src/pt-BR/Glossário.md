@@ -11,63 +11,84 @@ Regras:
 
 ## Termos gerais
 
-| Inglês                       | pt-BR                                    |
-| ---------------------------- | ---------------------------------------- |
-| 1H / 2H (armas)              | 1M / 2M                                  |
-| Adventurer                   | Aventureiro                              |
-| Adventurer Advancement       | Avanço de Aventureiro                    |
-| Adventurer Creation          | Criação de Aventureiro                   |
-| Adventurer sheet             | Ficha de Personagem                      |
-| Advanced Adventurers         | Aventureiros Experientes                 |
-| Advanced Skills              | Perícias Avançadas                       |
-| Ally                         | Aliado                                   |
-| Armour Penalty               | Penalidade de Armadura                   |
-| Armour Points (AP)           | Pontos de Armadura (PA)                  |
-| Attributes                   | Atributos                                |
-| Background Events            | Eventos do Passado                       |
-| Characteristic Design Points | Pontos de Característica                 |
-| Characteristics              | Características                          |
-| Close Combat                 | Combate Corpo a Corpo                    |
-| Combat Action (CA)           | Ação de Combate (AC)                     |
-| Combat Round                 | Rodada de Combate                        |
-| Combat Style                 | Estilo de Combate                        |
-| Common Skills                | Perícias Comuns                          |
-| Community                    | Comunidade                               |
-| Connections                  | Conexões                                 |
-| Contact                      | Contato                                  |
-| Cultural Background          | Antecedente Cultural                     |
-| Damage                       | Dano                                     |
-| Damage Modifier              | Modificador de Dano                      |
-| Enemy                        | Inimigo                                  |
-| Family Connections           | Conexões da Família                      |
-| Family Reputation            | Reputação da Família                     |
-| Family Ties                  | Laços de Família                         |
-| Free Skill Points            | Pontos de Perícia Livres                 |
-| Games Master                 | Mestre                                   |
-| Hero Points                  | Pontos Heroicos                          |
-| Heroic Abilities             | Habilidades Heroicas                     |
-| Hit Location                 | Local de Acerto                          |
-| Hit Points (HP)              | Pontos de Vida (PV)                      |
-| Improvement Roll             | Teste de Experiência                     |
-| Improvement Roll Modifier    | Modificador de Teste de Experiência      |
-| Major Wound                  | Ferimento Grave                          |
-| Minor / Serious Wound        | Ferimento Leve / Ferimento Sério         |
-| Movement                     | Movimento                                |
-| Non-Player Character         | Personagem do Mestre (NPC)               |
-| Optional Rule                | Regra Opcional                           |
-| Points Build                 | Distribuição de Pontos                   |
-| Previous Experience          | Experiência Prévia                       |
-| Profession                   | Profissão                                |
-| Random Roll, Assign          | Atribuição Aleatória, Distribuição Livre |
-| Random Roll, In Order        | Atribuição Aleatória, Na Ordem           |
-| Ranged Combat                | Combate à Distância                      |
-| Reach (arma)                 | Alcance                                  |
-| Rival                        | Rival                                    |
-| Silver Pieces                | Peças de Prata                           |
-| Size (arma)                  | Tamanho                                  |
-| Skill Points                 | Pontos de Perícia                        |
-| Strike Rank                  | Categoria de Ataque                      |
-| Unarmed Combat               | Combate Desarmado                        |
+| Inglês                         | pt-BR                                     |
+| ------------------------------ | ----------------------------------------- |
+| 1H / 2H (armas)                | 1M / 2M                                   |
+| Advanced Adventurers           | Aventureiros Experientes                  |
+| Advanced Skills                | Perícias Avançadas                        |
+| Adventurer                     | Aventureiro                               |
+| Adventurer Advancement         | Avanço de Aventureiro                     |
+| Adventurer Creation            | Criação de Aventureiro                    |
+| Adventurer sheet               | Ficha de Personagem                       |
+| Ally                           | Aliado                                    |
+| Armour Penalty                 | Penalidade de Armadura                    |
+| Armour Points (AP)             | Pontos de Armadura (PA)                   |
+| Assistance                     | Auxílio                                   |
+| Attributes                     | Atributos                                 |
+| Automatic Success / Failure    | Sucesso Automático / Falha Automática     |
+| Background Events              | Eventos do Passado                        |
+| Characteristic Design Points   | Pontos de Característica                  |
+| Characteristics                | Características                           |
+| Close Combat                   | Combate Corpo a Corpo                     |
+| Combat Action (CA)             | Ação de Combate (AC)                      |
+| Combat Round                   | Rodada de Combate                         |
+| Combat Style                   | Estilo de Combate                         |
+| Common Skills                  | Perícias Comuns                           |
+| Community                      | Comunidade                                |
+| Connections                    | Conexões                                  |
+| Contact                        | Contato                                   |
+| critical score / value / range | valor crítico                             |
+| Critical Success               | Sucesso Crítico                           |
+| Cultural Background            | Antecedente Cultural                      |
+| Damage                         | Dano                                      |
+| Damage Modifier                | Modificador de Dano                       |
+| Difficulty and Haste           | Dificuldade e Pressa                      |
+| Encumbrance (ENC)              | Carga (CAG)                               |
+| Enemy                          | Inimigo                                   |
+| Failure                        | Falha                                     |
+| Family Connections             | Conexões da Família                       |
+| Family Reputation              | Reputação da Família                      |
+| Family Ties                    | Laços de Família                          |
+| Fatigue                        | Fadiga                                    |
+| Free Skill Points              | Pontos de Perícia Livres                  |
+| Fumble                         | Falha Crítica                             |
+| Games Master                   | Mestre                                    |
+| grapple                        | agarrão                                   |
+| Group Test                     | Teste em Grupo                            |
+| healer's kit                   | kit de curandeiro                         |
+| Hero Points                    | Pontos Heroicos                           |
+| Heroic Abilities               | Habilidades Heroicas                      |
+| Hit Location                   | Local de Acerto                           |
+| Hit Points (HP)                | Pontos de Vida (PV)                       |
+| Improvement Roll               | Teste de Experiência                      |
+| Improvement Roll Modifier      | Modificador de Teste de Experiência       |
+| Level of Success               | Nível de Sucesso                          |
+| Major Wound                    | Ferimento Grave                           |
+| Minor / Serious Wound          | Ferimento Leve / Ferimento Sério          |
+| Movement                       | Movimento                                 |
+| Non-Player Character           | Personagem do Mestre (NPC)                |
+| Normal / standard Success      | Sucesso Normal                            |
+| Opposed Skills                 | Perícias Opostas                          |
+| opposed test                   | teste oposto                              |
+| Optional Rule                  | Regra Opcional                            |
+| Points Build                   | Distribuição de Pontos                    |
+| Potency                        | Potência                                  |
+| Previous Experience            | Experiência Prévia                        |
+| Profession                     | Profissão                                 |
+| Random Roll, Assign            | Atribuição Aleatória, Distribuição Livre  |
+| Random Roll, In Order          | Atribuição Aleatória, Na Ordem            |
+| Ranged Combat                  | Combate à Distância                       |
+| Reach (arma)                   | Alcance                                   |
+| Rival                          | Rival                                     |
+| Silver Pieces (SP)             | Peças de Prata (PP)                       |
+| Size (arma)                    | Tamanho                                   |
+| Skill Points                   | Pontos de Perícia                         |
+| Skill Test                     | Teste de Perícia                          |
+| Skill Use (Combat Action)      | Uso de Perícia                            |
+| Sorting Test                   | Teste de Seleção                          |
+| Strike Rank                    | Categoria de Ataque                       |
+| Team Test / reverse team test  | Teste de Equipe / teste de equipe inverso |
+| Unarmed Combat                 | Combate Desarmado                         |
 
 ## Características
 
@@ -104,6 +125,7 @@ Regras:
 | Evade           | Esquiva            |
 | Evaluate        | Avaliação          |
 | First Aid       | Primeiros Socorros |
+| Fly (creatures) | Voo                |
 | Influence       | Influência         |
 | Insight         | Intuição           |
 | Lore (Regional) | Saber (Regional)   |
@@ -119,65 +141,82 @@ Regras:
 
 ## Perícias Avançadas
 
-| Inglês                    | pt-BR                   |
-| ------------------------- | ----------------------- |
-| Acrobatics                | Acrobacia               |
-| Art                       | Arte                    |
-| Boating                   | Remo                    |
-| Commerce                  | Comércio                |
-| Courtesy                  | Etiqueta                |
-| Craft                     | Ofício                  |
-| Culture (Other)           | Cultura (Outra)         |
-| Disguise                  | Disfarce                |
-| Engineering               | Engenharia              |
-| Gambling                  | Jogatina                |
-| Healing                   | Cura                    |
-| Language (Native / Other) | Idioma (Nativo / Outro) |
-| Lore                      | Saber                   |
-| Mechanisms                | Mecanismos              |
-| Meditation                | Meditação               |
-| Oratory                   | Oratória                |
-| Play Instrument           | Tocar Instrumento       |
-| Seduction                 | Sedução                 |
-| Shiphandling              | Navegação               |
-| Streetwise                | Manha                   |
-| Survival                  | Sobrevivência           |
-| Teaching                  | Ensino                  |
-| Track                     | Rastreamento            |
+| Inglês                     | pt-BR                        |
+| -------------------------- | ---------------------------- |
+| Acrobatics                 | Acrobacia                    |
+| Art                        | Arte                         |
+| Boating                    | Remo                         |
+| Commerce                   | Comércio                     |
+| Courtesy                   | Etiqueta                     |
+| Craft                      | Ofício                       |
+| Culture (Other)            | Cultura (Outra)              |
+| Culture (Specific Culture) | Cultura (Cultura Específica) |
+| Disguise                   | Disfarce                     |
+| Engineering                | Engenharia                   |
+| Gambling                   | Jogatina                     |
+| Healing                    | Cura                         |
+| Language (Native / Other)  | Idioma (Nativo / Outro)      |
+| Lore                       | Saber                        |
+| Mechanisms                 | Mecanismos                   |
+| Meditation                 | Meditação                    |
+| Oratory                    | Oratória                     |
+| Play Instrument            | Tocar Instrumento            |
+| Seduction                  | Sedução                      |
+| Shiphandling               | Navegação                    |
+| Streetwise                 | Manha                        |
+| Survival                   | Sobrevivência                |
+| Teaching                   | Ensino                       |
+| Track                      | Rastreamento                 |
 
 Especialidades:
 
-| Inglês     | pt-BR       |
-| ---------- | ----------- |
-| Alchemy    | Alquimia    |
-| Art        | Arte        |
-| Astronomy  | Astronomia  |
-| Blacksmith | Ferreiro    |
-| Farming    | Agricultura |
-| Geography  | Geografia   |
-| Heraldry   | Heráldica   |
-| Logistics  | Logística   |
-| Mineral    | Minerais    |
-| Philosophy | Filosofia   |
-| Tactics    | Tática      |
+| Inglês             | pt-BR                |
+| ------------------ | -------------------- |
+| Alchemy            | Alquimia             |
+| Armourer           | Armeiro              |
+| Art                | Arte                 |
+| Astronomy          | Astronomia           |
+| Blacksmith         | Ferreiro             |
+| Carpenter          | Carpinteiro          |
+| Farming            | Agricultura          |
+| Geography          | Geografia            |
+| Heraldry           | Heráldica            |
+| Law                | Direito              |
+| Logistics          | Logística            |
+| Mineral            | Minerais             |
+| Painting           | Pintura              |
+| Philosophy         | Filosofia            |
+| Plant              | Plantas              |
+| Poisons            | Venenos              |
+| Potter / Pottery   | Oleiro / Cerâmica    |
+| Tactics            | Tática               |
+| Theology           | Teologia             |
+| Torturer / Torture | Torturador / Tortura |
 
 ## Magia
 
 | Inglês                     | pt-BR                             |
 | -------------------------- | --------------------------------- |
+| casting                    | lançamento                        |
+| Combine (manipulation)     | Combinação                        |
 | cult                       | culto                             |
 | Divine Magic               | Magia Divina                      |
+| Divine Spell               | feitiço Divino                    |
+| Duration                   | Duração                           |
 | Grimoire                   | Grimório                          |
 | Lore (Specific Theology)   | Saber (Teologia Específica)       |
 | Magic Points               | Pontos de Magia                   |
+| Magical Healing            | Cura Mágica                       |
 | Magical Skills             | Perícias Mágicas                  |
 | Magnitude                  | Magnitude                         |
 | Manipulation / Manipulate  | Manipulação                       |
 | Pact (Cult or God / Deity) | Pacto (Culto ou Deus / Divindade) |
+| Range (spell, weapon)      | Distância                         |
 | Sorcery                    | Feitiçaria                        |
 | Sorcery (Grimoire)         | Feitiçaria (Grimório)             |
 | sorcery order              | ordem de feitiçaria               |
 | spell                      | feitiço                           |
+| Target                     | Alvo                              |
 
 ### Feitiços de Magia Comum
 
@@ -255,6 +294,8 @@ Especialidades:
 | Dagger            | Adaga            |
 | Hammer            | Martelo          |
 | Hammer and Shield | Martelo e Escudo |
+| Javelin           | Azagaia          |
+| Longsword         | Espada longa     |
 | Polearm           | Arma de Haste    |
 | Rapier            | Rapieira         |
 | Sling             | Funda            |
@@ -263,6 +304,7 @@ Especialidades:
 | Staff             | Bastão           |
 | Sword             | Espada           |
 | Sword and Shield  | Espada e Escudo  |
+| War sword         | Espada de guerra |
 
 ## Antecedentes Culturais
 
@@ -333,18 +375,59 @@ Especialidades:
 
 ## Nomes e lugares
 
-| Inglês              | pt-BR                |
-| ------------------- | -------------------- |
-| Alaric the Brave    | Alaric, o Bravo      |
-| Alaric's Tale       | A Saga de Alaric     |
-| Bleak Isle          | Ilha Desolada        |
-| Gloaming (idioma)   | Crepuscular          |
-| Gloamwood           | Mata do Crepúsculo   |
-| Legend (o jogo)     | Lendas               |
-| The Thunderer       | O Trovejante         |
-| Thunder Worshippers | Adoradores do Trovão |
+| Inglês                | pt-BR                  |
+| --------------------- | ---------------------- |
+| Alaric the Brave      | Alaric, o Bravo        |
+| Alaric's Tale         | A Saga de Alaric       |
+| Bleak Isle            | Ilha Desolada          |
+| Gloaming (idioma)     | Crepuscular            |
+| Gloamwood             | Mata do Crepúsculo     |
+| Jade Throne Kingdom   | Reino do Trono de Jade |
+| Legend (o jogo)       | Lendas                 |
+| Matvalk the Merchant  | Matvalk, o Mercador    |
+| Nomads of the Wastes  | Nômades dos Ermos      |
+| Shah of Ashan         | Xá de Ashan            |
+| The Thunderer         | O Trovejante           |
+| The Trickster         | O Trapaceiro           |
+| Thunder Worshippers   | Adoradores do Trovão   |
+| Vadrus the Charioteer | Vadrus, o Auriga       |
 
-Lilina, Marius, Selena e Thrace mantêm seus nomes.
+Gustubus, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes.
+
+## Graus de dificuldade
+
+| Inglês     | pt-BR       |
+| ---------- | ----------- |
+| Very Easy  | Muito Fácil |
+| Easy       | Fácil       |
+| Simple     | Simples     |
+| Routine    | Rotineiro   |
+| Difficult  | Difícil     |
+| Hard       | Árduo       |
+| Very Hard  | Muito Árduo |
+| Formidable | Formidável  |
+
+## Competências
+
+| Inglês       | pt-BR        |
+| ------------ | ------------ |
+| Novice       | Novato       |
+| Competent    | Competente   |
+| Professional | Profissional |
+| Expert       | Especialista |
+| Master       | Perito       |
+| Grand Master | Grão-mestre  |
+
+## Seções citadas em outros capítulos
+
+| Inglês                            | pt-BR                          |
+| --------------------------------- | ------------------------------ |
+| Asphyxiation/Suffocation/Drowning | Asfixia/Sufocamento/Afogamento |
+| Damage and Wound Levels           | Dano e Níveis de Ferimento     |
+| General Items                     | Itens Gerais                   |
+| Movement in Armour                | Movimento com Armadura         |
+| Natural Healing                   | Cura Natural                   |
+| Ranged Attacks                    | Ataques à Distância            |
 
 ## Títulos dos capítulos
 
