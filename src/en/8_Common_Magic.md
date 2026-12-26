@@ -20,7 +20,7 @@ Whenever a Common Magic spell is cast there is always a sight and sound that nea
 
 Like any skill, Common Magic is subject to circumstances which may inhibit a spell's chance of success. The Common Magic skill modifiers are as follows:
 
-##### Casting Modifiers Situational Modifiers
+##### Casting Modifiers
 
 | Situation                         | Skill Modifier[^1] |
 |-----------------------------------|---------------------|

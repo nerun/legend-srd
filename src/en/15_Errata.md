@@ -123,19 +123,20 @@ This chapter is not part of the original book. It lists the errors found in the 
 
 ### 8. Common Magic
 
-| Section                      | Original                               | Correction                                                                                         |
-|------------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------|
-| Alaric's Tale                | part of an barbarian clan              | part of a barbarian clan                                                                           |
-| Alaric's Tale                | Vigor 1                                | Vigour 1                                                                                           |
-| Learning Common Magic Spells | the Dragon Breath spell                | the Dragon's Breath spell                                                                          |
-| Boon of Lasting Night        | This radius of the area                | The radius of the area                                                                             |
-| Firearrow                    | Instant 1, Magnitude 1, Touch, Trigger | Instant, Magnitude 1, Touch, Trigger                                                               |
-| Fireblade                    | fire damage atop of its                | fire damage atop its                                                                               |
-| Frostbite                    | dealing 1d3 points                     | dealing 1D3 points                                                                                 |
-| Hand of Death                | the Hand of Death, charges his         | the Hand of Death charges his                                                                      |
-| Hand of Death                | loses 1d3 Hit Points                   | loses 1D3 Hit Points                                                                               |
-| Ignite                       | creating a Flame (see page 88)         | creating a Flame (see the Fire/Cold section in the Game System chapter) (it is on page 83, not 88) |
-| Water Breath                 | Duration 5, Magnitude 2,               | Duration 5, Magnitude 2 (stray comma)                                                              |
+| Section                                | Original                                              | Correction                                                                                         |
+|----------------------------------------|-------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Alaric's Tale                          | part of an barbarian clan                             | part of a barbarian clan                                                                           |
+| Alaric's Tale                          | Vigor 1                                               | Vigour 1                                                                                           |
+| Situational Modifiers for Common Magic | Casting Modifiers Situational Modifiers (table title) | Casting Modifiers                                                                                  |
+| Learning Common Magic Spells           | the Dragon Breath spell                               | the Dragon's Breath spell                                                                          |
+| Boon of Lasting Night                  | This radius of the area                               | The radius of the area                                                                             |
+| Firearrow                              | Instant 1, Magnitude 1, Touch, Trigger                | Instant, Magnitude 1, Touch, Trigger                                                               |
+| Fireblade                              | fire damage atop of its                               | fire damage atop its                                                                               |
+| Frostbite                              | dealing 1d3 points                                    | dealing 1D3 points                                                                                 |
+| Hand of Death                          | the Hand of Death, charges his                        | the Hand of Death charges his                                                                      |
+| Hand of Death                          | loses 1d3 Hit Points                                  | loses 1D3 Hit Points                                                                               |
+| Ignite                                 | creating a Flame (see page 88)                        | creating a Flame (see the Fire/Cold section in the Game System chapter) (it is on page 83, not 88) |
+| Water Breath                           | Duration 5, Magnitude 2,                              | Duration 5, Magnitude 2 (stray comma)                                                              |
 
 ### 9. Divine Magic
 
@@ -220,6 +221,9 @@ The following points look like errors, but the book does not make clear what the
   - **NPC Critical Wound Table** (Combat): in the example the result is 10, which means knocked back 1 metre and Stunned, but the broo is described as dazed and has to make a Resilience test, which results 10–11 do not ask for.
   - **First Combat Round** (Combat): Alaric chooses Pin Weapon with a roll of 59, but this manoeuvre needs a critical success.
   - **Second Combat Round** (Combat): Alaric has Common Magic 64%, but at the end of the Adventurer Creation chapter he has 34%.
+  - **Entertainer's Smile** (Common Magic): the bonus is granted to the caster, but applies to the _target's_ next test, and the spell has neither the Touch nor the Ranged trait.
+  - **Extinguish** (Common Magic): the Magnitudes cover Flame, Small Fire, Large Fire and Inferno, but not the Large Flame of the Fire and Heat table.
+  - **Light** (Common Magic): the radius is one metre per point of Magnitude, but the spell is Magnitude 1 and not Progressive.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
