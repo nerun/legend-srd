@@ -11,7 +11,7 @@ This project aims to convert to markdown the PDF version of [Legend Core Ruleboo
 | Chapter                       | Pgs. | Rev. |   %   |
 |-------------------------------|:----:|:----:|------:|
 | 1 Welcome to Legend           |   3  |   3  | 100.0 |
-| 2 Adventurer Creation         |  33  |   0  |   0   |
+| 2 Adventurer Creation         |  33  |  33  | 100.0 |
 | 3 Skills                      |  28  |   0  |   0   |
 | 4 Game System                 |  28  |   0  |   0   |
 | 5 Equipment                   |  29  |  29  | 100.0 |
@@ -24,4 +24,4 @@ This project aims to convert to markdown the PDF version of [Legend Core Ruleboo
 | 12 Heroic Ablities            |   7  |   7  | 100.0 |
 | 13 Gamemastering Legend       |  14  |  14  | 100.0 |
 | 14 License                    |   2  |   2  | 100.0 |
-| TOTAL                         | 239  | 120  |  50.2 |
+| TOTAL                         | 239  | 153  |  64.0 |
