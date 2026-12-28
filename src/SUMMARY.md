@@ -38,7 +38,7 @@
   * [✅ Magia Divina](pt-BR/9_Magia_Divina.md)
   * [✅ Feitiçaria](pt-BR/10_Feitiçaria.md)
   * [✅ Guildas, Facções e Cultos](pt-BR/11_Guildas,_Facções_e_Cultos.md)
-  * [❌ Heroic Abilities](pt-BR/12_Heroic_Abilities.md)
+  * [✅ Habilidades Heroicas](pt-BR/12_Habilidades_Heroicas.md)
   * [❌ Gamemastering Legend](pt-BR/13_Gamemastering_Legend.md)
   * [✅ Licença](pt-BR/14_Licença.md)
   * [Glossário](pt-BR/Glossário.md)

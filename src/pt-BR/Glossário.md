@@ -80,9 +80,10 @@ Regras:
 | Group Test                                              | Teste em Grupo                                                            |
 | healer's kit                                            | kit de curandeiro                                                         |
 | Healing Rate                                            | Velocidade de Cura                                                        |
+| Hero Points                                             | Pontos Heroicos                                                           |
 | Heroic Abilities                                        | Habilidades Heroicas                                                      |
 | Heroic Last Action                                      | Última Ação Heroica                                                       |
-| Hero Points                                             | Pontos Heroicos                                                           |
+| HeroQuest                                               | Missão Heroica                                                            |
 | Hit Location                                            | Local de Acerto                                                           |
 | Hit Points (HP)                                         | Pontos de Vida (PV)                                                       |
 | Improvement Roll                                        | Teste de Experiência                                                      |
@@ -928,10 +929,26 @@ Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Menakhem Ka, Mikhail, 
 
 | Inglês                     | pt-BR                       |
 |----------------------------|-----------------------------|
+| Arrow Cutting              | Cortar Flechas              |
+| Awesome Smash              | Golpe Arrasador             |
+| Battle Fury                | Fúria de Batalha            |
+| Born to the Saddle         | Nascido na Sela             |
 | Dead Eye                   | Mira Infalível              |
+| Defiant Leap               | Salto Desafiador            |
+| Deflecting Parry           | Defesa Defletora            |
+| Disease Immunity           | Imunidade a Doença          |
+| Duellist                   | Duelista                    |
+| Empathic Wound             | Ferimento Empático          |
+| Heroic Aura                | Aura Heroica                |
+| Linguist                   | Linguista                   |
+| Loremaster                 | Mestre do Saber             |
+| Mighty Blow                | Golpe Poderoso              |
 | Poison Immunity            | Imunidade a Veneno          |
 | Reincarnate as Black Snake | Reencarnar como Cobra Negra |
+| Reincarnation              | Reencarnação                |
 | Severing Slash             | Corte Decepador             |
+| Sundering Strike           | Golpe Fendente              |
+| Tireless                   | Incansável                  |
 | Wall Leaping               | Correr pelas Paredes        |
 
 ## Níveis de Fadiga
