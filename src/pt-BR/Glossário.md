@@ -266,6 +266,8 @@ Especialidades:
 | Dedicated POW                                    | POD Dedicado                                        |
 | Disease Spirit                                   | Espírito da Doença                                  |
 | dismiss (a spell)                                | dissipar                                            |
+| Divine Cult                                      | Culto Divino                                        |
+| Divine Intervention                              | Intervenção Divina                                  |
 | Divine Magic                                     | Magia Divina                                        |
 | Divine Spell                                     | feitiço Divino                                      |
 | Duration                                         | Duração                                             |
@@ -817,29 +819,39 @@ Especialidades:
 
 ## Níveis de experiência e postos
 
-| Inglês                                                        | pt-BR                                |
-|---------------------------------------------------------------|--------------------------------------|
-| abbot                                                         | abade                                |
-| acolyte                                                       | acólito                              |
-| adept                                                         | adepto                               |
-| apprentice                                                    | aprendiz                             |
-| Archmage                                                      | Arquimago                            |
-| brother / elder brother                                       | irmão / irmão ancião                 |
-| grand master                                                  | grão-mestre                          |
-| guild                                                         | guilda                               |
-| High Priest                                                   | Sumo Sacerdote                       |
-| initiate                                                      | iniciado                             |
-| journeyman                                                    | oficial                              |
-| knight / knight captain                                       | cavaleiro / capitão de cavaleiros    |
-| Lay Member                                                    | Membro Leigo                         |
-| Lord (guilda)                                                 | Lorde                                |
-| Mage                                                          | Mago                                 |
-| martial order                                                 | ordem marcial                        |
-| master (guilda)                                               | mestre                               |
-| Pious Member                                                  | Membro Devoto                        |
-| Priest (posto)                                                | Sacerdote                            |
-| Seasoned / Veteran / Master / Hero (Aventureiros Experientes) | Calejado / Veterano / Perito / Herói |
-| squire                                                        | escudeiro                            |
+| Inglês                                                        | pt-BR                                                |
+|---------------------------------------------------------------|------------------------------------------------------|
+| abbot                                                         | abade                                                |
+| acolyte                                                       | acólito                                              |
+| adept                                                         | adepto                                               |
+| apprentice                                                    | aprendiz                                             |
+| Archmage                                                      | Arquimago                                            |
+| brother / elder brother                                       | irmão / irmão ancião                                 |
+| chivalric / monastic (martial order)                          | de cavalaria / monástica                             |
+| Common Member                                                 | Membro Comum                                         |
+| Comparative Rank Titles                                       | Comparação dos Títulos dos Postos                    |
+| faction                                                       | facção                                               |
+| faction / cult / order / guild skills                         | perícias da facção / do culto / da ordem / da guilda |
+| Fervent Member                                                | Membro Fervoroso                                     |
+| grand master                                                  | grão-mestre                                          |
+| guild                                                         | guilda                                               |
+| High Priest                                                   | Sumo Sacerdote                                       |
+| initiate                                                      | iniciado                                             |
+| Initiated Member                                              | Membro Iniciado                                      |
+| journeyman                                                    | oficial                                              |
+| knight / knight captain                                       | cavaleiro / capitão de cavaleiros                    |
+| Lay Member                                                    | Membro Leigo                                         |
+| Lord (guilda)                                                 | Lorde                                                |
+| Mage                                                          | Mago                                                 |
+| Man-at-Arms                                                   | Homem de Armas                                       |
+| martial order                                                 | ordem marcial                                        |
+| master (guilda)                                               | mestre                                               |
+| Masters (facção)                                              | Mestres da Facção                                    |
+| novice                                                        | noviço                                               |
+| Pious Member                                                  | Membro Devoto                                        |
+| Priest (posto)                                                | Sacerdote                                            |
+| Seasoned / Veteran / Master / Hero (Aventureiros Experientes) | Calejado / Veterano / Perito / Herói                 |
+| squire                                                        | escudeiro                                            |
 
 ## Nomes e lugares
 
@@ -847,18 +859,23 @@ Especialidades:
 |---------------------------------|------------------------------|
 | Alaric's Tale                   | A Saga de Alaric             |
 | Alaric the Brave                | Alaric, o Bravo              |
+| Black Serpent Grimoire          | Grimório da Serpente Negra   |
 | Bleak Isle                      | Ilha Desolada                |
 | Book of the Whisperer           | Livro do Sussurrador         |
+| Cult of the Thunderer           | Culto do Trovejante          |
 | Gloaming (idioma)               | Crepuscular                  |
 | Gloamwood                       | Mata do Crepúsculo           |
 | Goblin Smiter (lança de Thrace) | Flagelo dos Goblins          |
 | Great Green Gong                | Grande Gongo Verde           |
+| Grey Mamba                      | Mamba-cinzenta               |
+| Guild of Assassins              | Guilda dos Assassinos        |
 | Jade Circle Schools             | Escolas do Círculo de Jade   |
 | Jade Throne Kingdom             | Reino do Trono de Jade       |
 | Legend (o jogo)                 | Lendas                       |
 | Matvalk the Merchant            | Matvalk, o Mercador          |
 | Moon Goddess / Moon Queen       | Deusa da Lua / Rainha da Lua |
 | Nomads of the Wastes            | Nômades dos Ermos            |
+| Order of the Black Serpent      | Ordem da Serpente Negra      |
 | Seventh Circle                  | Sétimo Círculo               |
 | Seventh Jade Grimoire           | Sétimo Grimório de Jade      |
 | Shah of Ashan                   | Xá de Ashan                  |
@@ -870,8 +887,9 @@ Especialidades:
 | Thunder Worshippers             | Adoradores do Trovão         |
 | Vadrus the Charioteer           | Vadrus, o Auriga             |
 | Vale of Storms                  | Vale das Tempestades         |
+| Ziggurat of the Eclipse         | Zigurate do Eclipse          |
 
-Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
+Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Menakhem Ka, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
 
 ## Graus de dificuldade
 
@@ -905,6 +923,16 @@ Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Mikhail, Owain, Selena
 | Heroic Insight            | Intuição Heroica                 |
 | Last Chance Combat Action | Ação de Combate de Última Chance |
 | Second Chance             | Segunda Chance                   |
+
+## Habilidades Heroicas
+
+| Inglês                     | pt-BR                       |
+|----------------------------|-----------------------------|
+| Dead Eye                   | Mira Infalível              |
+| Poison Immunity            | Imunidade a Veneno          |
+| Reincarnate as Black Snake | Reencarnar como Cobra Negra |
+| Severing Slash             | Corte Decepador             |
+| Wall Leaping               | Correr pelas Paredes        |
 
 ## Níveis de Fadiga
 
