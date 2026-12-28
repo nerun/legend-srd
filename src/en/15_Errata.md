@@ -161,6 +161,7 @@ This chapter is not part of the original book. It lists the errors found in the 
 |------------------------------------|------------------------------------------------|-------------------------------------------------|
 | Sorcery (Grimoire) (INT x2)        | Whisperer's Bookhas only six                   | Whisperer's Book has only six                   |
 | Sorcery (Grimoire) (INT x2)        | Whisperer'sBook                                | Whisperer's Book                                |
+| Sorcery Manipulation Table         | +1 Spells                                      | +1 Spell                                        |
 | Duration                           | to which the spell can be increased to is      | to which the spell can be increased is          |
 | Abjure (Substance/Process)         | without needing to breath.                     | without needing to breathe.                     |
 | Banish                             | magical hold linking it                        | magical hold links it                           |
@@ -228,6 +229,7 @@ The following points look like errors, but the book does not make clear what the
   - **Pact** (Divine Magic): an Initiate can dedicate at most one quarter of his POW, but in Alaric's Tale Alaric dedicates 4 points with POW 14 (14/4 = 3.5). The book does not say whether to round up.
   - **Shield** (Divine Magic): the effects are cumulative with "other Common Magic spells", but Shield is a Divine Magic spell.
   - **Sureshot** (Divine Magic): the text mentions "Precise Attack attempts", but there is no such rule in the book.
+  - **Protective Ward** (Sorcery): the text also calls the spell "Protective Circle", and its area both a circle and a "sphere".
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 

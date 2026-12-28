@@ -36,30 +36,30 @@ The Manipulation skill is never rolled against when casting a spell. Instead, ea
 
 Manipulation of the following components is possible:
 
-- Magnitude: Used to penetrate magical defences or resist magical attacks.
-- Range: Used to increase the distance a spell can be cast over.
-- Duration: Used to extend the period of time the spell's effects last.
-- Targets: Used to increase the number of targets affected by the spell.
-- Combine: Used to fuse together several spells into a single casting.
+  - Magnitude: Used to penetrate magical defences or resist magical attacks.
+  - Range: Used to increase the distance a spell can be cast over.
+  - Duration: Used to extend the period of time the spell's effects last.
+  - Targets: Used to increase the number of targets affected by the spell.
+  - Combine: Used to fuse together several spells into a single casting.
 
 The Sorcery Manipulation Table shows what effect each point of Manipulation has on the different spell components. It takes no Manipulation to cast a Sorcery spell in its basic format (as indicated by the 'None' row).
 
 ##### Sorcery Manipulation Table
 
-| Points of Manipulation | Magnitude | Range | Duration (minutes) | Targets | Combine |
-|:-------------:|:--:|:----------:|:--------:|:--:|:---------:|
-| None          | 1  | Touch      | POW      | 1  | None      |
-| 1             | 2  | 1m x POW   | 2 x POW  | 2  | 2 Spells  |
-| 2             | 3  | 5m x POW   | 3 x POW  | 3  | 3 Spells  |
-| 3             | 4  | 10m x POW  | 4 x POW  | 4  | 4 Spells  |
-| 4             | 5  | 50m x POW  | 5 x POW  | 5  | 5 Spells  |
-| 5             | 6  | 100m x POW | 6 x POW  | 6  | 6 Spells  |
-| 6             | 7  | 500m x POW | 7 x POW  | 7  | 7 Spells  |
-| 7             | 8  | 1km x POW  | 8 x POW  | 8  | 8 Spells  |
-| 8             | 9  | 5km x POW  | 9 x POW  | 9  | 9 Spells  |
-| 9             | 10 | 10km x POW | 10 x POW | 10 | 10 Spells |
-| 10            | 11 | 15km x POW | 11 x POW | 11 | 11 Spells |
-| Each point... | +1 Magnitude | +5km x POW | +1 x POW | +1 | +1 Spells |
+| Points of Manipulation | Magnitude    | Range      | Duration (minutes) | Targets | Combine   |
+|:----------------------:|:------------:|:----------:|:------------------:|:-------:|:---------:|
+| None                   | 1            | Touch      | POW                | 1       | None      |
+| 1                      | 2            | 1m x POW   | 2 x POW            | 2       | 2 Spells  |
+| 2                      | 3            | 5m x POW   | 3 x POW            | 3       | 3 Spells  |
+| 3                      | 4            | 10m x POW  | 4 x POW            | 4       | 4 Spells  |
+| 4                      | 5            | 50m x POW  | 5 x POW            | 5       | 5 Spells  |
+| 5                      | 6            | 100m x POW | 6 x POW            | 6       | 6 Spells  |
+| 6                      | 7            | 500m x POW | 7 x POW            | 7       | 7 Spells  |
+| 7                      | 8            | 1km x POW  | 8 x POW            | 8       | 8 Spells  |
+| 8                      | 9            | 5km x POW  | 9 x POW            | 9       | 9 Spells  |
+| 9                      | 10           | 10km x POW | 10 x POW           | 10      | 10 Spells |
+| 10                     | 11           | 15km x POW | 11 x POW           | 11      | 11 Spells |
+| Each point...          | +1 Magnitude | +5km x POW | +1 x POW           | +1      | +1 Spell  |
 
 ### Magnitude
 
@@ -143,10 +143,10 @@ Like Common Magic, a caster can dismiss any active Sorcery spell(s) he has cast 
 
 Adventurers desiring to learn Sorcery must fulfil certain conditions:
 
-- Have access to the grimoire from which the spell originates.
-- Be able to read the language of the grimoire.
-- Have time to conduct the study in quiet and solitude.
-- Possess enough Improvement Rolls to learn the Sorcery (Grimoire) skill for that grimoire.
+  - Have access to the grimoire from which the spell originates.
+  - Be able to read the language of the grimoire.
+  - Have time to conduct the study in quiet and solitude.
+  - Possess enough Improvement Rolls to learn the Sorcery (Grimoire) skill for that grimoire.
 
 No matter how many spells are contained within, it requires one week of studying a grimoire to gain its specific Sorcery (Grimoire) skill. This is treated as learning a new Advanced Skill and starts at a base percentage of INT x2. Once the theories and philosophy described by the grimoire are understood, the sorcerer may then begin to learn the spell or spells contained within.
 
