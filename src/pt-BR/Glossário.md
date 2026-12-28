@@ -31,11 +31,13 @@ Regras:
 | Automatic Success / Failure                             | Sucesso Automático / Falha Automática                                     |
 | Background Events                                       | Eventos do Passado                                                        |
 | braced weapon                                           | arma firmada                                                              |
+| campaign                                                | campanha                                                                  |
 | Characteristic Design Points                            | Pontos de Característica                                                  |
 | Characteristics                                         | Características                                                           |
 | charge / Charging                                       | investida / Investida                                                     |
 | Close Combat                                            | Combate Corpo a Corpo                                                     |
 | Closing / Disengaging                                   | Aproximação / Afastamento                                                 |
+| Cloud Cover                                             | Cobertura de Nuvens                                                       |
 | Combat Action (CA)                                      | Ação de Combate (AC)                                                      |
 | Combat Manoeuvre                                        | Manobra de Combate                                                        |
 | Combat Round                                            | Rodada de Combate                                                         |
@@ -58,6 +60,7 @@ Regras:
 | Damage Modifier                                         | Modificador de Dano                                                       |
 | Difficulty and Haste                                    | Dificuldade e Pressa                                                      |
 | Down Time                                               | Tempo Livre                                                               |
+| encounter                                               | encontro                                                                  |
 | Encumbrance (ENC)                                       | Carga (CAG)                                                               |
 | Enemy                                                   | Inimigo                                                                   |
 | engagement distance / engaged                           | distância de engajamento / engajado                                       |
@@ -99,6 +102,7 @@ Regras:
 | Light / Medium / Heavy Activity                         | Atividade Leve / Média / Pesada                                           |
 | Load (arma)                                             | Recarga                                                                   |
 | Local Time                                              | Tempo Local                                                               |
+| magical quest                                           | missão mágica                                                             |
 | Major Wound                                             | Ferimento Grave                                                           |
 | Minor / Serious Wound                                   | Ferimento Leve / Ferimento Sério                                          |
 | Mounted Combat                                          | Combate Montado                                                           |
@@ -111,6 +115,7 @@ Regras:
 | Opposed Skills                                          | Perícias Opostas                                                          |
 | opposed test                                            | teste oposto                                                              |
 | Optional Rule                                           | Regra Opcional                                                            |
+| Otherworld                                              | Outro Mundo                                                               |
 | Overloaded / Overloading                                | Sobrecarregado / Sobrecarga                                               |
 | Parry                                                   | Aparar                                                                    |
 | Points Build                                            | Distribuição de Pontos                                                    |
@@ -126,6 +131,9 @@ Regras:
 | Ranged weapon                                           | arma de longa distância                                                   |
 | Reach (arma): Touch / Short / Medium / Long / Very Long | Alcance: Toque (T) / Curto (C) / Médio (M) / Longo (L) / Muito Longo (ML) |
 | Rival                                                   | Rival                                                                     |
+| scenario                                                | aventura                                                                  |
+| scenario seed                                           | semente de aventura                                                       |
+| setting                                                 | cenário                                                                   |
 | Silver Pieces (SP)                                      | Peças de Prata (PP)                                                       |
 | Situational Modifiers                                   | Modificadores Situacionais                                                |
 | Size (arma): Small / Medium / Large / Huge / Enormous   | Tamanho: Pequeno (P) / Médio (M) / Grande (G) / Enorme (E) / Colossal (C) |
@@ -142,8 +150,10 @@ Regras:
 | Team Test / reverse team test                           | Teste de Equipe / teste de equipe inverso                                 |
 | Time Scales                                             | Escalas de Tempo                                                          |
 | Training                                                | Treinamento                                                               |
+| Travel Expenses                                         | Despesas de Viagem                                                        |
 | Unarmed Combat                                          | Combate Desarmado                                                         |
 | Underling                                               | Capanga                                                                   |
+| Weather                                                 | Clima                                                                     |
 
 ## Características
 
@@ -864,11 +874,13 @@ Especialidades:
 | Bleak Isle                      | Ilha Desolada                |
 | Book of the Whisperer           | Livro do Sussurrador         |
 | Cult of the Thunderer           | Culto do Trovejante          |
+| Eternal Champion                | Campeão Eterno               |
 | Gloaming (idioma)               | Crepuscular                  |
 | Gloamwood                       | Mata do Crepúsculo           |
 | Goblin Smiter (lança de Thrace) | Flagelo dos Goblins          |
 | Great Green Gong                | Grande Gongo Verde           |
 | Grey Mamba                      | Mamba-cinzenta               |
+| Grimwood Forest                 | Mata Sombria                 |
 | Guild of Assassins              | Guilda dos Assassinos        |
 | Jade Circle Schools             | Escolas do Círculo de Jade   |
 | Jade Throne Kingdom             | Reino do Trono de Jade       |
@@ -886,6 +898,7 @@ Especialidades:
 | The Trickster                   | O Trapaceiro                 |
 | Thunder God                     | Deus do Trovão               |
 | Thunder Worshippers             | Adoradores do Trovão         |
+| trollkin                        | trollkin                     |
 | Vadrus the Charioteer           | Vadrus, o Auriga             |
 | Vale of Storms                  | Vale das Tempestades         |
 | Ziggurat of the Eclipse         | Zigurate do Eclipse          |
@@ -1009,6 +1022,25 @@ Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Menakhem Ka, Mikhail, 
 | Paralysis     | Paralisia     |
 | Sapping       | Drenagem      |
 | Unconscious   | Inconsciência |
+
+## Clima e encontros
+
+| Inglês                    | pt-BR                          |
+|---------------------------|--------------------------------|
+| Breeze                    | Brisa                          |
+| Calm                      | Calmaria                       |
+| Gale                      | Vendaval                       |
+| Hurricane                 | Furacão                        |
+| Light Wind                | Vento Leve                     |
+| Moderate Wind             | Vento Moderado                 |
+| Nature of Encounter       | Natureza do Encontro           |
+| Rural Encounters          | Encontros Rurais               |
+| Strong Gale               | Vendaval Forte                 |
+| Strong Wind               | Vento Forte                    |
+| Urban and Road Encounters | Encontros Urbanos e na Estrada |
+| Wastelands Encounters     | Encontros nos Ermos            |
+| Wilderness Encounters     | Encontros em Terras Selvagens  |
+| Wind Strength / Wind STR  | Força do Vento / FOR do Vento  |
 
 ## Seções citadas em outros capítulos
 

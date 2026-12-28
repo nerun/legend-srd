@@ -4,7 +4,7 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 
 ## Progresso da Tradução
 
-❌ Não traduzidos. &emsp; ✅ Traduzidos.
+✅ Todos os capítulos estão traduzidos.
 
 | Capítulo                      | Págs. | Trad. |   %   |
 |-------------------------------|:-----:|:-----:|------:|
@@ -20,6 +20,6 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 10 Feitiçaria                 |  19   |  19   | 100,0 |
 | 11 Guildas, Facções e Cultos  |   9   |   9   | 100,0 |
 | 12 Habilidades Heroicas       |   7   |   7   | 100,0 |
-| 13 Gamemastering Legend       |  14   |   0   |   0   |
+| 13 Mestrando Lendas           |  14   |  14   | 100,0 |
 | 14 Licença                    |   2   |   2   | 100,0 |
-| TOTAL                         | 239   |  225  |  94,1 |
+| TOTAL                         | 239   |  239  | 100,0 |
