@@ -253,6 +253,7 @@ Especialidades:
 |--------------------------------------------------|-----------------------------------------------------|
 | allied cult                                      | culto aliado                                        |
 | Area (spell trait)                               | Área                                                |
+| Autonomous                                       | Autônomo                                            |
 | cantrip                                          | truque                                              |
 | caster / spellcaster                             | conjurador                                          |
 | casting                                          | lançamento                                          |
@@ -261,6 +262,7 @@ Especialidades:
 | Combine (manipulation)                           | Combinação                                          |
 | Concentration                                    | Concentração                                        |
 | cult                                             | culto                                               |
+| darksense                                        | sentido do escuro                                   |
 | Dedicated POW                                    | POD Dedicado                                        |
 | Disease Spirit                                   | Espírito da Doença                                  |
 | dismiss (a spell)                                | dissipar                                            |
@@ -268,6 +270,7 @@ Especialidades:
 | Divine Spell                                     | feitiço Divino                                      |
 | Duration                                         | Duração                                             |
 | elemental                                        | elemental                                           |
+| enchantment                                      | encantamento                                        |
 | Gnomes / Salamanders / Shades / Sylphs / Undines | Gnomos / Salamandras / Sombras / Sílfides / Ondinas |
 | great quest / lesser quest                       | grande missão / missão menor                        |
 | Grimoire                                         | Grimório                                            |
@@ -283,6 +286,9 @@ Especialidades:
 | Pact Improvement                                 | Melhoria do Pacto                                   |
 | pantheon                                         | panteão                                             |
 | Permanent                                        | Permanente                                          |
+| phantasm                                         | fantasmagoria                                       |
+| Plane / hero, spirit and essence planes          | Plano / planos heroico, espiritual e das essências  |
+| Points of Manipulation                           | Pontos de Manipulação                               |
 | Prayer Time                                      | Tempo de Oração                                     |
 | Progressive                                      | Progressivo                                         |
 | Pursuit of Magic                                 | Busca pela Magia                                    |
@@ -295,6 +301,7 @@ Especialidades:
 | Shrine / Minor Temple / Major Temple             | Santuário / Templo Menor / Templo Maior             |
 | Sorcery                                          | Feitiçaria                                          |
 | Sorcery (Grimoire)                               | Feitiçaria (Grimório)                               |
+| Sorcery Manipulation Table                       | Tabela de Manipulação de Feitiçaria                 |
 | sorcery order                                    | ordem de feitiçaria                                 |
 | Special (spell trait)                            | Especial                                            |
 | spell                                            | feitiço                                             |
@@ -425,6 +432,51 @@ Especialidades:
 | Sunspear            | Lança Solar            |
 | Sureshot            | Tiro Certeiro          |
 | True (Weapon)       | Arma Verdadeira (Tipo) |
+
+### Feitiços de Feitiçaria
+
+| Inglês                             | pt-BR                                |
+|------------------------------------|--------------------------------------|
+| Abjure (Substance/Process)         | Abjurar (Substância/Processo)        |
+| Animate (Substance)                | Animar (Substância)                  |
+| Attract (Harm)                     | Atrair (Dano)                        |
+| Banish                             | Banir                                |
+| Castback                           | Rebater Feitiço                      |
+| Damage Enhancement                 | Aprimoramento de Dano                |
+| Damage Resistance                  | Resistência a Dano                   |
+| Diminish (Characteristic)          | Diminuir (Característica)            |
+| Dominate (Species)                 | Dominar (Espécie)                    |
+| Enhance (Characteristic)           | Aprimorar (Característica)           |
+| Fly                                | Voar                                 |
+| Form/Set (Substance)               | Moldar/Fixar (Substância)            |
+| Glow                               | Brilho                               |
+| Haste                              | Acelerar                             |
+| Hinder                             | Retardar                             |
+| Holdfast                           | Aderência                            |
+| Intuition                          | Empatia                              |
+| Mystic Vision                      | Visão Mística                        |
+| Neutralise Magic                   | Neutralizar Magia                    |
+| Odour (Phantom)                    | Odor                                 |
+| Palsy                              | Paralisia                            |
+| Phantom (Sense)                    | Fantasmagoria (Sentido)              |
+| Project (Sense)                    | Projetar (Sentido)                   |
+| Protective Ward                    | Barreira Protetora                   |
+| Regenerate                         | Regenerar                            |
+| Restoration                        | Restauração                          |
+| Sense (Object or Substance)        | Sentir (Objeto ou Substância)        |
+| Shapechange (Species) to (Species) | Metamorfosear (Espécie) em (Espécie) |
+| Sight (Phantom)                    | Visão                                |
+| Smother                            | Sufocar                              |
+| Sound (Phantom)                    | Som                                  |
+| Spell Resistance                   | Resistência a Feitiços               |
+| Spirit Resistance                  | Resistência a Espíritos              |
+| Tap (Characteristic)               | Drenar (Característica)              |
+| Taste (Phantom)                    | Sabor                                |
+| Telepathy                          | Telepatia                            |
+| Teleport                           | Teletransporte                       |
+| Touch (Phantom)                    | Tato                                 |
+| Treat Wounds                       | Tratar Ferimentos                    |
+| Wrack                              | Suplício                             |
 
 ## Armas e Estilos de Combate
 
@@ -796,15 +848,19 @@ Especialidades:
 | Alaric's Tale                   | A Saga de Alaric             |
 | Alaric the Brave                | Alaric, o Bravo              |
 | Bleak Isle                      | Ilha Desolada                |
+| Book of the Whisperer           | Livro do Sussurrador         |
 | Gloaming (idioma)               | Crepuscular                  |
 | Gloamwood                       | Mata do Crepúsculo           |
 | Goblin Smiter (lança de Thrace) | Flagelo dos Goblins          |
 | Great Green Gong                | Grande Gongo Verde           |
+| Jade Circle Schools             | Escolas do Círculo de Jade   |
 | Jade Throne Kingdom             | Reino do Trono de Jade       |
 | Legend (o jogo)                 | Lendas                       |
 | Matvalk the Merchant            | Matvalk, o Mercador          |
 | Moon Goddess / Moon Queen       | Deusa da Lua / Rainha da Lua |
 | Nomads of the Wastes            | Nômades dos Ermos            |
+| Seventh Circle                  | Sétimo Círculo               |
+| Seventh Jade Grimoire           | Sétimo Grimório de Jade      |
 | Shah of Ashan                   | Xá de Ashan                  |
 | The Green                       | O Verde                      |
 | The Runefather                  | O Pai das Runas              |
@@ -815,7 +871,7 @@ Especialidades:
 | Vadrus the Charioteer           | Vadrus, o Auriga             |
 | Vale of Storms                  | Vale das Tempestades         |
 
-Gustubus, Illsa Skessa, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
+Gustubus, Illsa Skessa, Jedekiah, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
 
 ## Graus de dificuldade
 
