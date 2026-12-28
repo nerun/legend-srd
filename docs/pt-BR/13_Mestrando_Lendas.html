@@ -1,0 +1,564 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>Mestrando Lendas - Legend SRD</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="shortcut icon" href="../favicon-ff59890b.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../custom-a18d898f.css">
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "rust";
+            window.path_to_searchindex_js = "../searchindex-f9f55d27.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-fae37680.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Legend SRD</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/nerun/legend-srd" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="13-mestrando-lendas"><a class="header" href="#13-mestrando-lendas">13. Mestrando Lendas</a></h1>
+<p>Este capítulo oferece conselhos específicos aos Mestres, tanto novatos quanto veteranos, sobre como conduzir <em>Lendas</em> e tirar o máximo proveito do jogo. Ele inclui conselhos sobre os temas principais de <em>Lendas</em>, regras e orientações para diversas situações que provavelmente surgirão e que podem não ser tratadas por regras específicas nos capítulos anteriores, além de alguma orientação sobre como criar aventuras para <em>Lendas</em>.</p>
+<p>Como acontece com qualquer orientação, o material deste capítulo está aqui para sugerir e estimular ideias e criatividade: ele não pretende ser prescritivo. Um princípio a ter sempre em mente é ‘Forje Suas Próprias Histórias’, o que significa que, como Mestre, a forma como você escolhe usar estas regras e como quer desenvolver seu jogo deve sempre ter precedência. Há poucas regras neste livro que não possam ser modificadas de alguma maneira, e os Mestres são encorajados a mexer nas regras, alterá-las e ignorar as que não se encaixem em seu estilo de jogo ou nos objetivos da campanha.</p>
+<h2 id="temas"><a class="header" href="#temas">Temas</a></h2>
+<p>Uma das marcas registradas de <em>Lendas</em> é a maneira como certos temas são tratados, tanto como parte das regras quanto durante o jogo. A mecânica do sistema gera um certo estilo de jogo que enfatiza o desenvolvimento dos Aventureiros, o uso de perícias e uma abordagem da comunidade mais ampla, acima de simplesmente matar monstros, evitar armadilhas e acumular tesouros. Não que essas coisas sejam desimportantes ou erradas; é que <em>Lendas</em> dá uma ênfase diferente às aventuras. Esta seção examina temas que os Mestres podem querer ter em mente ao desenvolver aventuras e depois conduzi-las com os jogadores.</p>
+<h3 id="comunidade"><a class="header" href="#comunidade">Comunidade</a></h3>
+<p>Comunidade e relacionamentos são parte integrante de <em>Lendas</em>. Os Aventureiros não existem isolados; eles têm passados, famílias, grupos sociais e culturais a que pertencem ou pertenceram, e as regras encorajam a interação contínua com a comunidade por meio da participação em cultos.</p>
+<p>As regras para estabelecer o Antecedente Cultural e a comunidade, no capítulo Criação de Aventureiro, fornecem um modelo para que os Aventureiros estabeleçam certas coisas antes de o jogo começar: de onde vêm, quem é ou era sua família, quem eles conhecem (amigos e inimigos) e coisas importantes que influenciaram suas vidas. Esses detalhes são deliberadamente vagos, para agir como um catalisador para que jogadores e Mestres, trabalhando juntos, construam retratos interessantes das vidas passadas dos Aventureiros por meio de discussão, conjecturas (‘e se meu irmão gêmeo há muito perdido agora for um feiticeiro maligno…?’) e, com sorte, exploração durante o jogo. Usando as ideias fornecidas pelas seções de Antecedente Cultural e Comunidade, os Aventureiros se tornam muito mais do que um conjunto de números em uma Ficha de Personagem: eles têm uma história, um contexto e, em muitos casos, uma razão de ser. A orientação sobre contatos e inimigos fornece um conjunto de ganchos de enredo para desenvolvimento posterior que mantém os Aventureiros envolvidos com sua história. Portanto, vale a pena investir algum tempo nessa parte do processo de Criação de Aventureiro, para obter uma compreensão mais profunda do Aventureiro e de como ele pode se desenvolver durante o jogo.</p>
+<p>Outro aspecto da comunidade que vale a pena explorar é o apego contínuo a ela. Em muitos RPGs, os Aventureiros são criados e partem em suas aventuras com pouca ou nenhuma consideração pelas comunidades que os nutriram. Em <em>Lendas</em>, isso é diferente. Em muitos cenários de <em>Lendas</em>, os Aventureiros permanecem em suas comunidades e continuam a servi-las. Esses atos heroicos locais são um princípio fundamental do jogo em <em>Lendas</em>. Grandes missões certamente são importantes e dizem respeito aos Aventureiros, mas muitas vezes uma aventura ou um conjunto de aventuras se concentra em atender às necessidades diárias do clã, da tribo, da aldeia ou da cidade, com pouca recompensa financeira como incentivo, mas com a gratidão e o prestígio concedidos pela comunidade quando os Aventureiros são bem-sucedidos. Muitas campanhas muito bem-sucedidas de <em>Lendas</em> trataram da vida diária dos Aventureiros, com missões perigosas, batalhas épicas e inimigos implacáveis introduzidos esporadicamente, refletindo a natureza mais provável de tais eventos. À medida que os Aventureiros servem suas comunidades, também crescem com elas. Os relacionamentos se aprofundam, seu lugar na comunidade progride e, por fim, aqueles humildes Aventureiros são chefes, campeões, lordes e reis.</p>
+<h3 id="magia"><a class="header" href="#magia">Magia</a></h3>
+<p>A disponibilidade da magia se reflete nos quatro sistemas de magia apresentados nas regras de <em>Lendas</em>. Em alguns cenários, a magia é onipresente, e até o mais humilde primitivo tem algum amuleto mágico que o protege ou o ajuda em sua vida. Naturalmente, nem todos os cenários de fantasia dependem da magia a esse ponto, e as regras são apresentadas de forma a permitir que os Mestres ajustem a disponibilidade da magia à campanha. Cenários de pouca magia, por exemplo, podem ter apenas a Feitiçaria disponível como sistema mágico do mundo, com o acesso a ela restringido pela cultura ou por tabus. Da mesma forma, se os deuses de um mundo forem seres distantes e indiferentes, a Magia Divina pode ser inexistente ou, na melhor das hipóteses, extremamente rara.</p>
+<p>Portanto, é preciso pensar na disponibilidade da magia, e isso depende do cenário. Seguem alguns exemplos.</p>
+<ul>
+<li>Em cenários realistas de Espada e Feitiçaria, apenas a feitiçaria – que é vista como uma força sombria e malévola – está disponível e, mesmo assim, só para os poucos que estão preparados para se submeter à sua influência corruptora a fim de alcançá-la. A maioria das pessoas teme a magia e tenta limitar sua exposição a ela, por medo do que ela possa fazer às suas almas imortais.</li>
+<li>Em cenários de Alta Fantasia, a Magia Divina e a Feitiçaria podem estar disponíveis, mas apenas para certas raças, cultos ou ordens. A Magia Comum não é algo a que a população em geral esteja exposta, mas está presente e é praticada por aqueles que a usam como porta de entrada para poderes mais refinados.</li>
+<li>Cenários de Fantasia Sombria, como a série Campeão Eterno, dependem de que os magos estejam dispostos a barganhar suas próprias almas por poder mágico – embora todos os tipos de magia estejam disponíveis para aqueles que se dispõem a firmar tais contratos. A magia é sinistra, embora não necessariamente maligna, e os Aventureiros que a usam correm sempre o risco de perder sua humanidade, sejam quais forem os fins que tenham em mente.</li>
+</ul>
+<h3 id="missões"><a class="header" href="#missões">Missões</a></h3>
+<p>Apesar do que foi dito sobre a comunidade, os Aventureiros devem se ver envolvidos em missões – mundanas e mágicas – seja pela emoção da aventura, para derrotar um inimigo ou para promover ou proteger os interesses de sua comunidade.</p>
+<h4 id="missões-mágicas"><a class="header" href="#missões-mágicas">Missões Mágicas</a></h4>
+<p>As missões mágicas são uma característica de <em>Lendas</em>. É provável que os Aventureiros se envolvam em missões mágicas de muitas maneiras, sendo algumas das mais comuns:</p>
+<ul>
+<li>Encontrar um tesouro lendário para o bem da comunidade.</li>
+<li>Ajudar um feiticeiro ou outro mago a criar um tesouro mágico, encontrando componentes.</li>
+<li>Mergulhar em um mito, sonho ou experiência do Outro Mundo, com um tesouro ou poder mágico como prêmio.</li>
+<li>Devolver um tesouro mágico a seu lugar de origem ou levá-lo a um lugar de destruição, para evitar alguma forma de desgraça.</li>
+<li>Buscar poder mágico para avançar dentro de um culto ou para prestígio ou ganho pessoal.</li>
+</ul>
+<p>As missões mágicas, por sua natureza, geralmente envolvem muito risco – seja na forma de magia protetora, de guardiões poderosos ou da natureza do próprio tesouro ou da própria missão. É por essa razão que se deve considerar com cuidado o lugar da magia no cenário. Se a magia for rara, então níveis mais baixos de ameaça mágica podem ser empregados como parte da missão: os Aventureiros, em grande parte pouco familiarizados com a magia, provavelmente acharão intimidante qualquer grau de magia e precisarão enfrentá-la com habilidades mundanas, astúcia e engenhosidade.</p>
+<p>Se a magia for corriqueira, então níveis mais altos e profundos de magia provavelmente serão necessários, e o apoio de um culto ou de uma ordem de feitiçaria é um requisito primordial para completar a missão com sucesso.</p>
+<p>Seja qual for a base, <em>Lendas</em> não é um jogo repleto de itens mágicos a serem encontrados aleatoriamente como parte de um tesouro. Itens mágicos são artefatos estimados, que não são perdidos nem extraviados por descuido, nem guardados em baús e arcas junto com um monte de ouro. A magia nunca é uma mercadoria em <em>Lendas</em>; ela é um recurso valioso e, como tal, precisa ser tratada com cuidado, especialmente no caso de itens mágicos ou dos objetos de missões mágicas. As missões mágicas tendem a ser assuntos bem focados que têm, em sua essência, algum grau de experiência transformadora – mesmo que a natureza básica da missão possa parecer mundana.</p>
+<h3 id="facções"><a class="header" href="#facções">Facções</a></h3>
+<p>Guildas, facções e cultos são uma parte importante de <em>Lendas</em>. Além das vantagens óbvias de acesso a magia, treinamento e informação, as facções oferecem vários benefícios aos Mestres:</p>
+<p>A participação em uma facção oferece uma desculpa pronta para se aventurar. As facções frequentemente precisam se defender de grupos inimigos ou rivais e frequentemente se envolvem em missões de muitos tipos para aumentar seu conhecimento, seu poder e seu status. Até membros de baixo nível podem se envolver em assuntos importantes da facção.</p>
+<p>As facções fornecem uma camada adicional de comunidade aos Aventureiros. Geralmente, ela não estará em conflito com as comunidades existentes dos Aventureiros, mas, dependendo do tipo de facção, pode oferecer um conflito interessante, que leve a boas histórias de facção contra comunidade.</p>
+<p>Por meio das facções, os deuses e outros focos de veneração dos cultos se tornam coisas reais e viscerais, impulsionando e moldando comportamentos e destinos. As facções dão propósito e motivação aos Aventureiros e às aventuras. O simples fato de entrar em uma facção e ser iniciado em seus costumes pode ser o foco de várias sessões de narrativa.</p>
+<p>É claro que as facções não precisam desempenhar um papel tão grande em um jogo de <em>Lendas</em>, mas seu lugar único no coração de <em>Lendas</em> faz delas um mecanismo natural – e muito importante – para desenvolver aventuras que possam se afastar dos clichês habituais da ficção de fantasia e dos RPGs. As facções têm seus próprios objetivos e crenças que, quando explorados, dão uma profundidade satisfatória ao desenvolvimento tanto dos personagens quanto da sociedade.</p>
+<p>Futuros suplementos de <em>Lendas</em> desenvolverão as facções disponíveis – tanto para cenários específicos quanto de forma genérica – permitindo que os Mestres aproveitem ao máximo a diversidade das facções.</p>
+<h2 id="uma-boa-história-bem-contada"><a class="header" href="#uma-boa-história-bem-contada">Uma Boa História, Bem Contada</a></h2>
+<p><em>Lendas</em> se preocupa muito tanto com a narrativa quanto com o desenvolvimento dos Aventureiros. A mecânica de <em>Lendas</em>, embora seja abrangente e sofisticada, é intuitiva o suficiente para desaparecer no pano de fundo do jogo, intrometendo-se apenas quando necessário para resolver um determinado resultado. De fato, a mecânica de <em>Lendas</em> deve fazer parte do pano de fundo tanto quanto possível. Tudo o que é necessário para <em>Lendas</em>, em termos de mecânica, está contido na Ficha de Personagem: valores de perícias, Pontos de Vida, estatísticas de armas e assim por diante. Embora o Mestre inevitavelmente precise consultar as regras durante o jogo, a maioria das questões pode ser resolvida consultando a Ficha de Personagem e jogando 1D100 ou 1D20.</p>
+<p>Isso significa que a sessão de jogo pode se concentrar em desenvolver Uma Boa História, Bem Contada. A mecânica do jogo não conduz a história: os Aventureiros é que a conduzem – e a maior parte das regras encontradas em <em>Lendas</em> é voltada para o investimento no Aventureiro: Características, Atributos, Perícias, Estilos de Combate, Magia e detalhes do Culto, cada elemento é projetado para investir no Aventureiro – não no jogador, no Mestre nem mesmo nos conceitos do jogo – e permitir que os Aventureiros brilhem como indivíduos, apoiados por elementos que os desenvolvem como parte de um grupo ou equipe (comunidade, mais uma vez). O quanto os Aventureiros se desenvolvem junto com os investimentos que o sistema de jogo faz depende muito dos jogadores, mas, em <em>Lendas</em>, as regras são projetadas para trabalhar <em>com</em> os Aventureiros e <em>para</em> eles, auxiliando a imaginação e proporcionando oportunidade e diversidade, em vez de reduzir ambas a uma série de habilidades e opções disponíveis ou indisponíveis, ligadas ou desligadas.</p>
+<p>Para o Mestre, esse tema da narrativa e do foco no Aventureiro significa que vale a pena passar algum tempo com os jogadores e se interessar pela forma como seus Aventureiros são criados. Algumas dicas a considerar são:</p>
+<ul>
+<li>Ajude os jogadores a desenvolver a seção de comunidade da Criação de Aventureiro. Tenha em mente um tema comum que todos os jogadores possam aceitar e ajude a desenvolver relacionamentos próximos entre os Aventureiros desde cedo. Isso estabelece um senso de fraternidade entre os jogadores e cria laços instantâneos antes de o jogo começar.</li>
+<li>Apresente as facções e a participação em facções razoavelmente cedo. Os cultos não são algo a ser retido até que os Aventureiros alcancem um certo nível; eles existem para levar os Aventureiros a um certo nível. E, como em muitos cenários de <em>Lendas</em> as facções estão por toda parte, faz sentido que a participação em uma facção venha mais cedo, e não mais tarde.</li>
+<li>Encoraje os jogadores a pensar em suas perícias na hora de fazer Testes de Experiência. É natural se concentrar em perícias de combate e magia, mas as perícias sociais e de conhecimento são igualmente importantes. Tente encorajar a diversidade entre os jogadores, mas faça-os pensar ‘como o personagem’ ao escolher que perícias melhorar. Um novo iniciado de uma facção realmente procuraria melhorar perícias alheias à facção ou será que se concentraria nas perícias que o ajudarão a ganhar status na facção e provar sua lealdade? Olhar para essas mecânicas de uma perspectiva um pouco diferente, conduzida pelo Aventureiro, contribui para desenvolver Aventureiros diversos e verossímeis.</li>
+</ul>
+<h2 id="campanhas-e-aventuras"><a class="header" href="#campanhas-e-aventuras">Campanhas e Aventuras</a></h2>
+<p>Uma aventura é uma história, jogada em uma ou várias sessões de jogo. Uma campanha é um conjunto interligado de histórias que pode ou não ter uma conclusão definitiva. Uma maneira de diferenciar as duas é considerar as aventuras como contos ou capítulos de um romance, e uma campanha como uma antologia de contos ou como o próprio romance (ou uma trilogia de romances, se a campanha for de grande escala). As campanhas podem levar meses ou anos para ser concluídas – e algumas são sagas contínuas, que refletem as vidas dos Aventureiros.</p>
+<p>O Mestre é responsável por apresentar a aventura e a campanha aos jogadores. As aventuras tendem a se enquadrar em uma das seguintes categorias:</p>
+<p><strong>Publicada</strong> – Uma aventura de <em>Lendas</em> já escrita, oferecida para venda ou download, seja como uma aventura isolada ou como uma campanha completa. Aventuras publicadas tiram grande parte do trabalho preparatório da carga do Mestre, permitindo que o jogo comece rapidamente. No entanto, os Mestres ainda precisam estar familiarizados com o conteúdo, a estrutura, os temas e os objetivos da aventura, e pode ser que o Mestre precise adaptar certos elementos para que se encaixem em sua campanha existente, em seu estilo de jogo e assim por diante. Se usar uma aventura publicada, esteja preparado para adaptar e mudar elementos – talvez alguns bem substanciais!</p>
+<p><strong>Escrita em Casa</strong> – Aqui, o Mestre escreve a aventura, desenvolvendo o enredo, os Aventureiros e as criaturas envolvidos, os eventos, os encontros e assim por diante. Escrever aventuras pode ser demorado, mas permite o melhor ajuste de temas, estilo de jogo e enredo a uma campanha. As restrições vêm em duas formas: a quantidade de detalhes e de tempo que precisa ser investida na aventura e a probabilidade de que os jogadores queiram fazer escolhas que fiquem fora do que o Mestre planejou. Até a aventura mais meticulosamente planejada pode ser posta de lado por jogadores que escolham a opção C quando o Mestre só havia planejado as opções A e B. No entanto, esses desvios podem muitas vezes ser os mais divertidos (ou frustrantes), pois o Mestre, forçado a improvisar, desenvolve enredos novos e interessantes que podem complementar ou até substituir os da aventura planejada. Portanto, muitas vezes é melhor manter os detalhes de uma aventura escrita em casa tão soltos e flexíveis quanto possível, facilitando lidar com as ações e decisões inesperadas dos jogadores.</p>
+<p><strong>Sementes de Aventura</strong> – O germe de uma ideia, muitas vezes não mais longo que um parágrafo ou uma frase, é usado como base da aventura, com o Mestre improvisando a ação e usando estatísticas de criaturas padronizadas, pré-geradas ou típicas para apoiar os encontros. Lidar com uma semente de aventura é sempre um desafio, já que exige que o Mestre pense rápido; no entanto, o investimento que tanto os jogadores quanto o Mestre fazem na história como um todo pode acabar sendo muito mais recompensador do que o uso de uma aventura escrita em casa ou publicada. Isso é a narrativa improvisada em seu melhor – embora o nível de experiência do Mestre seja muitas vezes a chave de seu sucesso.</p>
+<p>No entanto, seja qual for a natureza da aventura, há algumas diretrizes que beneficiam todo Mestre, apresentadas a seguir.</p>
+<h3 id="planejamento-da-campanha"><a class="header" href="#planejamento-da-campanha">Planejamento da Campanha</a></h3>
+<p>Uma campanha é uma série de aventuras interligadas e pode ser tão longa ou tão curta quanto for preciso. Algumas campanhas duram anos, mapeando as vidas inteiras dos mesmos Aventureiros. Outras são mais episódicas, terminando em um ponto combinado e sendo retomadas depois que vários anos de tempo de jogo se passaram. Em outras, novos Aventureiros podem ser criados para se adequar ao estilo ou tema da campanha.</p>
+<p>Seja qual for a natureza da campanha, ela precisa de um estilo. O estilo depende muito de onde a campanha se passa, portanto o cenário também é de extrema importância.</p>
+<p>Cenários publicados fazem grande parte do trabalho de base para o Mestre, mas podem não agradar ao gosto ou ao estilo de jogo de todos. Cenários de autoria própria, sejam históricos ou baseados em fantasia, sempre exigem muito trabalho e pesquisa por parte do Mestre. Coisas a considerar:</p>
+<ul>
+<li>Histórico ou pura fantasia? Se for histórico, então há uma riqueza de material a que recorrer, de enciclopédias e livros didáticos a cenários históricos de outros sistemas de jogo. O principal será ajustar as regras de <em>Lendas</em> às necessidades do cenário ou estar preparado para alterar o contexto histórico para acomodar as regras (a magia é a principal consideração aqui: seu cenário histórico usará magia e, se usar, como ela é racionalizada e explicada? Como ela afetará a natureza do mundo?)</li>
+<li>Se estiver criando seu próprio mundo de fantasia, então você tem carta branca para criar o que quiser, mas lembre-se de que os mundos de fantasia mais bem-sucedidos e convincentes funcionam segundo um certo conjunto de regras que ajudam a fazê-los funcionar e parecer reais. Também é tentador – e pode ser muito divertido – misturar muitos elementos diferentes de fantasia em um único cenário (magia, maquinário da Revolução Industrial, robôs gigantes e assim por diante). Se fizer isso, considere como cada elemento afeta os demais. Tente também resistir a jogar coisas demais na mistura logo no começo: isso pode ser opressivo para os jogadores, que podem não captar a natureza e os conceitos do cenário com tanta facilidade quanto o criador.</li>
+</ul>
+<p>Seja qual for a base do cenário, esteja preparado para investir algum tempo em seus temas, em sua coerência e nos tipos de histórias que ele gerará. Dedicar tempo à preparação ajudará a campanha a se tornar algo memorável, em vez de algo que se esvai depois de algumas sessões de jogo.</p>
+<h3 id="apresentando-a-aventura"><a class="header" href="#apresentando-a-aventura">Apresentando a Aventura</a></h3>
+<p>Como Mestre, é sua tarefa apresentar a aventura aos jogadores. Como você lida com isso é uma questão de estilo pessoal; alguns Mestres gostam de ter notas preparadas sobre todas as coisas importantes que os Aventureiros podem ver, ouvir e sentir, enquanto outros preferem se concentrar em detalhes relativos à história em questão. Com o tempo, você desenvolverá um estilo que é unicamente seu, mas, para ajudar a desenvolver esse estilo, seguem algumas dicas para a apresentação da aventura.</p>
+<p><strong>Preparação:</strong> Alguma preparação é sempre necessária, embora o grau de preparação dependa da confiança do Mestre, da natureza da aventura e da campanha e, na maioria das vezes, do tempo. Se usar uma aventura publicada, você deve tê-la lido pelo menos uma vez e feito notas sobre as mudanças necessárias, com base no que sabe dos jogadores e dos Aventureiros, incluindo, quando necessário, alterações nas estatísticas dos encontros para tornar a aventura recompensadora, mas nem fácil demais nem difícil demais. Se usar seu próprio material, então serão necessárias notas sobre o fluxo geral da história, os encontros e assim por diante, mas elas não precisam ser extensas. Tópicos ou notas de uma linha sobre a importância de um Personagem do Mestre, de um evento, de um encontro e assim por diante podem ser suficientes. É comum que o fluxo do jogo determine que detalhes precisam de uma descrição longa e o que pode ser resumido em uma frase simples: com muita frequência, as áreas em que se esbanjou descrição são as que menos precisam dela – geralmente porque a ação que levou até aquele ponto ajudou a criar uma imagem mental forte o suficiente na mente dos jogadores.</p>
+<p><strong>Estatísticas:</strong> Não é necessário criar do zero monstros, criaturas e Personagens do Mestre. Use exemplos de aventuras publicadas se não tiver tempo para criar os seus, mas, mesmo assim, nem sempre é necessário jogar as Características de cada um dos trollkin de um grupo de 20 – em vez disso, use o valor médio dado na descrição da criatura. Mesmo assim, você pode precisar apenas de um punhado de estatísticas: Pontos de Magia, Ações de Combate, Movimento, Perícias de Combate, Persistência e Resiliência e algumas perícias principais, como Atletismo e Esquiva. Se usar Pontos de Vida Gerais para capangas e Aventureiros menores, como descrito no capítulo Combate, então talvez você nem precise usar os Locais de Acerto. A palavra de ordem é praticidade: no que diz respeito às estatísticas, anote apenas o que tem certeza de que vai usar. Se outros valores forem necessários por algum motivo, então não há nada de errado em um pouco de improvisação, desde que as porcentagens que você usar reflitam a natureza da criatura e se ajustem ao risco geral da aventura. Todas as criaturas são diferentes – assim como os Aventureiros!</p>
+<h3 id="registros"><a class="header" href="#registros">Registros</a></h3>
+<p>Acompanhar como os Aventureiros se desenvolvem e progridem é tão importante para o Mestre quanto para os jogadores. Mantendo uma nota das principais perícias dos Aventureiros, de seus níveis, magias e magnitudes e assim por diante, as aventuras podem ser mais facilmente ajustadas às capacidades dos Aventureiros, mantendo-os desafiados e recompensados. Coisas que os Mestres devem anotar, de alguma forma:</p>
+<ul>
+<li>Ganhos ou perdas de bens e equipamento.</li>
+<li>Comunidade – pais, irmãos, tios e tias: quantos são, onde moram e quem são. Use essa informação como inspiração para aventuras e para dar cor ao pano de fundo. Resgatar um membro da família do perigo é muitas vezes bem mais recompensador emocionalmente do que resgatar um Personagem do Mestre qualquer, inventado só para a aventura.</li>
+<li>Treinamento e tutoria – em que os Aventureiros treinaram recentemente? Como foi o relacionamento com o treinador? O treinamento tem mais do que um custo financeiro? Os Aventureiros precisam provar o que aprenderam antes que mais treinamento esteja disponível?</li>
+<li>Magia – como a magia foi melhorada ou mais feitiços foram aprendidos? Assim como no treinamento, os Aventureiros podem ter a obrigação de fazer algo em troca.</li>
+<li>Grandes adversários, rivais e inimigos. Ter vilões e antagonistas recorrentes ajuda a dar vida a uma aventura e espelha a ficção e o drama populares. Note também como o relacionamento com esses antagonistas muda com as circunstâncias – um inimigo mortal pode precisar se tornar um aliado por um tempo, em certas circunstâncias.</li>
+<li>Perícias – que perícias os Aventureiros melhoram rotineiramente? Como elas estão mudando em comparação com outras perícias e com os outros aventureiros? Os Mestres podem precisar fazer sugestões para ajudar um Aventureiro a se manter equilibrado, e algumas perícias, particularmente as relacionadas a cultos, podem precisar de mais atenção que outras.</li>
+</ul>
+<p>Se a campanha tiver realmente envolvido os jogadores, grande parte dos registros será colaborativa, já que o alcance da campanha será discutido entre aventuras e sessões de jogo. Isso deve ser encorajado, pois ajuda a manter o ímpeto e o envolvimento. Os jogadores passam a ter um interesse real em seus Aventureiros, o que resulta em uma experiência mais rica e mais recompensadora.</p>
+<h3 id="risco"><a class="header" href="#risco">Risco</a></h3>
+<p>Quão difícil é a aventura para os Aventureiros? Se os perigos e encontros que enfrentam forem fáceis demais, então haverá pouco desafio ou ameaça, e os jogadores podem se sentir lesados como resultado. Embora os jogadores gostem de ter sucesso, poucos querem que tudo tenha sido fácil. Da mesma forma, se a aventura for dura demais, resultando em muitos ferimentos ou mortes de Aventureiros, os jogadores podem se sentir injustiçados: o sucesso não deve ser uma certeza, mas, por outro lado, a morte instantânea também não: a aventura precisa equilibrar o risco.</p>
+<p>Uma maneira razoável de abordar o risco é observar as perícias dos Aventureiros – perícias de combate e mágicas, certamente, mas também perícias que ajudem na luta, na fuga e na negociação. Quão altas são as perícias, em geral? Qual é a perícia mais alta que algum dos Aventureiros possui? Quanta magia eles têm e com que Magnitude? Há algo especial que os Aventureiros tenham e que possa ajudá-los – contatos, afiliações a cultos e assim por diante – a que possam recorrer se as coisas ficarem muito difíceis?</p>
+<p>Agora, avalie a força das ameaças, especialmente dos Encontros de Combate que os Aventureiros provavelmente enfrentarão. Se usar uma aventura publicada, ajuste as perícias e a magia dos encontros e, se usar seu próprio material, crie os encontros em um nível adequado.</p>
+<p>O que <em>constitui</em> um nível adequado depende da natureza da recompensa ou do objetivo da aventura, mas, em geral, use a seguinte lista de verificação:</p>
+<ul>
+<li>As perícias dos inimigos não devem ser mais de 20% superiores à média das perícias opostas dos Aventureiros. Cerca de um terço das criaturas deve estar em torno de 20% abaixo, representando desafios fáceis, um terço mais ou menos igual e um terço 20% acima. É claro que determinados Personagens do Mestre podem ter perícias muito mais altas, que reflitam seu status e sua posição, mas pense bem se tais encontros resultarão ou não em um conflito e, se resultarem, que recursos os Aventureiros têm para ajudá-los a lidar com isso.</li>
+<li>Considere que Manobras de Combate os inimigos usarão em combate antes dos encontros. Será que eles têm combinações favoritas ou especialidades? Não dependa o tempo todo de manobras que infligem grandes quantidades de dano – como Contornar Armadura e Maximizar Dano; pense criativamente nos objetivos, nas perícias e na natureza do encontro; nem todas as lutas devem terminar em morte. Anote essas opções ao lado das estatísticas do encontro. Não tenha medo de variá-las de acordo com a natureza da luta, mas também tente se manter coerente com seus planos. Saber que os elfos da Mata Sombria sempre tentam Prender Arma como primeira Manobra de Combate pode ajudar os Aventureiros em suas próprias estratégias e pode encorajá-los a usar táticas diferentes para inimigos diferentes.</li>
+<li>Os inimigos devem ter à sua disposição feitiços de Magnitude aproximadamente igual à dos Aventureiros. Oponentes desafiadores podem ter alguns pontos de Magnitude a mais, mas distribuídos por diferentes feitiços e efeitos. Assim, se os Aventureiros tendem a ter uma Magnitude média de 4 em feitiços típicos de Magia Comum, um oponente pode ter Lâmina Afiada 5 ou 6, mas não Lâmina Afiada 10.</li>
+</ul>
+<h2 id="auxílios-para-aventuras"><a class="header" href="#auxílios-para-aventuras">Auxílios para Aventuras</a></h2>
+<p>Esta seção fornece algumas regras adicionais e materiais de referência para ajudar os Mestres a apresentar e planejar aventuras. Nenhum desses acréscimos às regras nem as tabelas de encontros são obrigatórios; eles estão aqui para servir de inspiração e, quando necessário, como uma maneira rápida de fornecer cor, informações ou estímulos para a ação.</p>
+<h3 id="clima"><a class="header" href="#clima">Clima</a></h3>
+<p>As condições climáticas podem ser importantes em qualquer aventura. Alguns feitiços afetam o clima ou dependem de certos tipos de clima para fazer efeito; o mau tempo pode inibir viagens ou outras atividades. O clima, portanto, inclui a força do vento, a cobertura de nuvens, a temperatura e a chuva (precipitação).</p>
+<h4 id="vento"><a class="header" href="#vento">Vento</a></h4>
+<p>O vento tem uma pontuação de FOR, que determina seu efeito sobre os objetos e a paisagem. Se for necessária uma FOR aleatória para o vento, jogue 1D100 e divida o resultado por dois, arredondando para cima.</p>
+<p>Quando um vento pode agitar e carregar material solto, o que pode afetar a visibilidade, a redução percentual da visibilidade para testes de Percepção e outras perícias que dependam da visão é metade da FOR do vento, e é igual à FOR do vento ao usar Percepção para ouvir ou farejar algo. Um furacão, por exemplo, reduz a visibilidade (e os testes de Percepção) em um mínimo de 23% para fins de visão, mas em 46% para fins de audição e olfato.</p>
+<h4 id="cobertura-de-nuvens"><a class="header" href="#cobertura-de-nuvens">Cobertura de Nuvens</a></h4>
+<p>A quantidade de céu visível é determinada pela cobertura de nuvens. A porcentagem de cobertura de nuvens também determina a chance percentual de chuva em qualquer período de seis horas. Para uma cobertura de nuvens determinada aleatoriamente, jogue 1D100 e ajuste de acordo com a estação:</p>
+<ul>
+<li>Primavera +0</li>
+<li>Verão –20</li>
+<li>Outono +10</li>
+<li>Inverno +20</li>
+</ul>
+<p>Escalas de chuva Muito Forte e acima podem causar enchentes locais, deslizamentos de terra e assim por diante, de acordo com o terreno.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Porcentagem de Cobertura</th><th>Escala de Cobertura</th><th>Duração da Chuva</th><th>Escala da Chuva</th></tr>
+</thead>
+<tbody>
+<tr><td>10 ou menos</td><td>Nenhuma</td><td>—</td><td>—</td></tr>
+<tr><td>11 – 20</td><td>Nuvens escassas</td><td>1D20 minutos</td><td>Muito Leve (0–10mm)</td></tr>
+<tr><td>21 – 30</td><td>Nuvens esparsas</td><td>10+1D20 minutos</td><td>Leve (11–20mm)</td></tr>
+<tr><td>31 – 40</td><td>Levemente Nublado</td><td>1D2 horas</td><td>Moderada (21–30mm)</td></tr>
+<tr><td>41 – 50</td><td>Moderadamente Nublado</td><td>1D3 horas</td><td>Forte (31–40mm)</td></tr>
+<tr><td>51 – 65</td><td>Muito Nublado</td><td>1D6 horas</td><td>Muito Forte (41–50mm)</td></tr>
+<tr><td>66 – 80</td><td>Completamente Nublado</td><td>1D8 horas</td><td>Monção (51–80mm)</td></tr>
+<tr><td>81 – 100+</td><td>Nuvens de tempestade</td><td>1D12 horas</td><td>Dilúvio (81–100mm)</td></tr>
+</tbody>
+</table>
+</div>
+<h5 id="força-do-vento"><a class="header" href="#força-do-vento">Força do Vento</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>FOR do Vento</th><th>Tipo de Vento</th><th>Efeito em Ataques à Distância</th></tr>
+</thead>
+<tbody>
+<tr><td>01 – 03</td><td>Calmaria, com pouco movimento de ar.</td><td>0%</td></tr>
+<tr><td>04 – 07</td><td>Leve movimento de ar; folhas farfalham e velas tremulam, mas não se apagam.</td><td>0%</td></tr>
+<tr><td>08 – 12</td><td>Brisa; velas se apagam.</td><td>0%</td></tr>
+<tr><td>13 – 18</td><td>Vento Leve. O limite inferior para uma boa navegação em um barco a vela.</td><td>–5%</td></tr>
+<tr><td>19 – 24</td><td>Vento Moderado. Perigoso para criaturas voadoras; muitas se abrigam ou se empoleiram.</td><td>–10%</td></tr>
+<tr><td>25 – 30</td><td>Vento Forte. Humanos podem ser derrubados. A FOR do vento tem um valor de 3D6, que é aplicado como se usasse Empurrão, do capítulo Combate.</td><td>–50%</td></tr>
+<tr><td>31 – 36</td><td>Vendaval. Como o anterior, mas a FOR do vento causa um Empurrão de 2D6+12.</td><td>Impossível</td></tr>
+<tr><td>37 – 45</td><td>Vendaval Forte. Humanos não conseguem permanecer de pé. Nada com menos de TAM 21 consegue permanecer ereto. Todos com TAM menor que esse são empurrados 2D6 metros para trás.</td><td>Impossível</td></tr>
+<tr><td>46 – 50</td><td>Furacão. Qualquer coisa com menos de TAM 50 é arremessada no ar e sofre 1D6+6 de dano em 1D6 locais.</td><td>Impossível</td></tr>
+</tbody>
+</table>
+</div>
+<p>Dependendo da época do ano e da temperatura ambiente, a precipitação pode muito bem ser neve em vez de chuva. Nesse caso, as entradas de Escala da Chuva devem ser lidas como Profundidade da Neve, e o valor deve ser dobrado.</p>
+<h3 id="viagens-e-encontros"><a class="header" href="#viagens-e-encontros">Viagens e Encontros</a></h3>
+<p>Os Aventureiros provavelmente passarão boa parte de seu tempo viajando. Muitas vezes basta simplesmente declarar ‘depois de três dias sem incidentes, vocês chegam aos arredores da cidade’, mas, em muitas aventuras ou histórias, a viagem é a história, e o método de viagem e as coisas que acontecem durante o trajeto formam o núcleo da aventura.</p>
+<p>São fornecidas tabelas de encontros para várias situações, úteis para improvisar ou para servir de catalisador para um encontro planejado.</p>
+<h4 id="chegando-lá"><a class="header" href="#chegando-lá">Chegando Lá</a></h4>
+<p>O custo da viagem depende principalmente do padrão de vida mantido. Aventureiros que viajam por terra podem, em princípio, viajar de graça, desde que estejam dispostos a percorrer a pé toda a distância, a coletar ou caçar sua própria comida pelo caminho e a dormir debaixo dos arbustos à noite. Esse método de viagem, porém, é lento e exaustivo, e os Aventureiros muitas vezes precisarão se deslocar às pressas de um lugar para outro.</p>
+<p>Esteja ciente de que as distâncias mostradas na tabela Movimento Comparado representam o ideal para Aventureiros sem carga; mas as condições climáticas, o terreno, a armadura e outros fardos inevitavelmente reduzirão as taxas de viagem. Não há uma regra rígida sobre como as condições locais afetarão as distâncias de viagem, mas use o seguinte como guia:</p>
+<h5 id="condições-de-viagem"><a class="header" href="#condições-de-viagem">Condições de Viagem</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Condições de Viagem</th><th>Reduza a Taxa de Movimento em…</th></tr>
+</thead>
+<tbody>
+<tr><td><em><strong>Clima</strong></em></td><td></td></tr>
+<tr><td>Dia quente ou úmido</td><td>Um Quarto</td></tr>
+<tr><td>Chuva forte</td><td>Um Quarto</td></tr>
+<tr><td>Tempestade</td><td>Metade</td></tr>
+<tr><td>Vendaval</td><td>Três Quartos</td></tr>
+<tr><td>Neve leve</td><td>Um Quarto</td></tr>
+<tr><td>Neve média</td><td>Metade</td></tr>
+<tr><td>Neve pesada</td><td>Três Quartos</td></tr>
+<tr><td><em><strong>Terreno</strong></em></td><td></td></tr>
+<tr><td>Terreno acidentado (poucas estradas, muitas ladeiras e colinas)</td><td>Metade</td></tr>
+<tr><td>Terreno inóspito (florestas densas, desertos, montanhas)</td><td>Três Quartos</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="custos-de-viagem"><a class="header" href="#custos-de-viagem">Custos de Viagem</a></h4>
+<p>Os custos de viagem por terra na tabela Despesas de Viagem pressupõem que os Aventureiros estejam usando um ou mais animais de carga e passando as noites em algum tipo de abrigo. Esses custos devem ser usados como diretrizes pelo Mestre. Há uma variedade de fatores que podem aumentar ou diminuir o custo de qualquer forma de viagem. Se os Aventureiros forem heróis renomados, por exemplo, a caravana mercante provavelmente não lhes cobrará nada (e pode até pagar aos Aventureiros) para que viajem com ela, supondo que os Aventureiros serão capazes de lidar eficientemente com qualquer ameaça. Por outro lado, se for sabido que os Aventureiros têm inimigos que, no passado, atacaram e destruíram navios em que eles viajavam, o capitão de um navio pode se recusar a permitir que embarquem sem acrescentar um zero ao fim do custo diário da passagem.</p>
+<p>Não há variações nos custos dados para diferentes tamanhos de povoados, pois se supõe que Aventureiros que viajem por qualquer período de tempo passarão por vilarejos, cidades pequenas, cidades grandes e terras selvagens.</p>
+<h5 id="despesas-de-viagem"><a class="header" href="#despesas-de-viagem">Despesas de Viagem</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Padrão de Vida</th><th>Custo Diário</th><th>Hospedagem e Comida</th><th>Total</th></tr>
+</thead>
+<tbody>
+<tr><td><em><strong>Terra</strong></em></td><td></td><td></td><td></td></tr>
+<tr><td>Pobre</td><td>6 PC</td><td>3 PC</td><td>9 PC</td></tr>
+<tr><td>Comum</td><td>30 PC</td><td>15 PC</td><td>45 PC</td></tr>
+<tr><td>Superior</td><td>14 PP</td><td>7 PP</td><td>21 PP</td></tr>
+<tr><td>Nobre</td><td>50 PP</td><td>25 PP</td><td>75 PP</td></tr>
+<tr><td><em><strong>Água</strong></em></td><td></td><td></td><td></td></tr>
+<tr><td>Pobre</td><td>4 PC</td><td>3 PC</td><td>7 PC</td></tr>
+<tr><td>Comum</td><td>20 PC</td><td>15 PC</td><td>35 PC</td></tr>
+<tr><td>Superior</td><td>10 PP</td><td>7 PP</td><td>17 PP</td></tr>
+<tr><td>Nobre</td><td>35 PP</td><td>25 PP</td><td>60 PP</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="encontros"><a class="header" href="#encontros">Encontros</a></h4>
+<p>Embora muitos dias possam se passar antes que um viajante encontre outra alma, quando esse encontro acontece, ele pode ser significativo. Os viajantes enfrentam os perigos do banditismo, mas outros viajantes ou encontros feitos na estrada aberta também podem ser uma fonte de notícias, informações ou até novas aventuras.</p>
+<p>Use estes encontros como eventos aleatórios para apimentar um período de viagem ou como base para um encontro elaborado que leve ao próximo evento crucial de uma história. Os encontros são divididos em tipos de terreno, mas a tabela Natureza do Encontro é comum a todas as tabelas de encontros.</p>
+<h4 id="encontros-urbanos-e-na-estrada"><a class="header" href="#encontros-urbanos-e-na-estrada">Encontros Urbanos e na Estrada</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D100</th><th>Resultado</th></tr>
+</thead>
+<tbody>
+<tr><td>01</td><td>1D6 nobres em viagem, cada um com uma comitiva de mais 1D6+1 servos, conselheiros e assim por diante.</td></tr>
+<tr><td>02</td><td>Nobre solitário com seu servo ou escudeiro.</td></tr>
+<tr><td>03</td><td>Como o anterior, mas viajando incógnito ou disfarçado.</td></tr>
+<tr><td>04–05</td><td>2D10 servos de um nobre, mas <em>sem</em> o nobre em questão. Ele está perdido? Eles o mataram?</td></tr>
+<tr><td>06</td><td>Sacerdote de um culto com uma comitiva de 1D6 servos, estudantes ou discípulos.</td></tr>
+<tr><td>07</td><td>Sacerdote solitário de um culto, envolvido em atividades ou assuntos do culto.</td></tr>
+<tr><td>08</td><td>Erudito, bardo ou menestrel solitário, viajando para o próximo povoado.</td></tr>
+<tr><td>09–10</td><td>Feiticeiro, sacerdote ou mago razoavelmente hábil com 1D4 discípulos ou estudantes.</td></tr>
+<tr><td>11–14</td><td>1D4+1 Guerreiros de algum tipo; soldados, milícia, patrulha da guarda e assim por diante.</td></tr>
+<tr><td>15</td><td>Como o anterior, mas parando e interrogando ativamente os viajantes.</td></tr>
+<tr><td>16–17</td><td>Grande número (1D10+10) de carretas ou carroças viajando como uma caravana mercante.</td></tr>
+<tr><td>18–19</td><td>Pequeno número (2D10) de carretas ou carroças viajando como uma caravana mercante.</td></tr>
+<tr><td>20–25</td><td>1D4 mascates ou mendigos que aproveitam a oportunidade para implorar por ajuda.</td></tr>
+<tr><td>26–27</td><td>Artesão viajando de carreta para vender suas mercadorias em um mercado.</td></tr>
+<tr><td>28–29</td><td>Tropeiro levando 1D6 x10 animais de rebanho ao mercado.</td></tr>
+<tr><td>30–35</td><td>Mercador ou comerciante solitário carregando seus bens nas costas.</td></tr>
+<tr><td>36–40</td><td>1D6+1 Fazendeiros a pé, indo para seus campos ou voltando deles.</td></tr>
+<tr><td>41–55</td><td>Como o anterior, mas viajando de carreta ou carroça.</td></tr>
+<tr><td>56–65</td><td>1D8+2 peregrinos viajando para um santuário, templo ou igreja, fervorosos em suas opiniões.</td></tr>
+<tr><td>66–90</td><td>Um movimento geral de moradores locais indo e voltando de seus afazeres.</td></tr>
+<tr><td>91–95</td><td>Ladrão, batedor de carteiras ou bandido.</td></tr>
+<tr><td>96–00</td><td>Os Aventureiros estão perdidos; jogue na tabela Encontros Rurais.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="encontros-rurais"><a class="header" href="#encontros-rurais">Encontros Rurais</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D100</th><th>Resultado</th></tr>
+</thead>
+<tbody>
+<tr><td>01–05</td><td>Perdidos – jogue na tabela Encontros Urbanos e na Estrada.</td></tr>
+<tr><td>06</td><td>Lorde do povoado mais próximo com uma comitiva de 1D6+1 servos, incluindo pelo menos um guarda-costas.</td></tr>
+<tr><td>07</td><td>Homem santo da cidade mais próxima.</td></tr>
+<tr><td>08</td><td>1D4 Guerreiros da cidade mais próxima.</td></tr>
+<tr><td>09</td><td>Habitantes da cidade viajando a negócios locais.</td></tr>
+<tr><td>10</td><td>Uma cidade de 1D8 x1.000 pessoas.</td></tr>
+<tr><td>11</td><td>Ladrão, batedor de carteiras ou bandido.</td></tr>
+<tr><td>12–14</td><td>1D6+1 Fazendeiros a pé, indo para seus campos ou voltando deles.</td></tr>
+<tr><td>15–16</td><td>Uma trilha que parece promissora, mas leva os Aventureiros a se perder. Veja o resultado de 01–05.</td></tr>
+<tr><td>17–26</td><td>Campos cheios de plantações – úteis como comida.</td></tr>
+<tr><td>27–29</td><td>Uma aldeia de 1D10 x20 pessoas.</td></tr>
+<tr><td>30</td><td>Uma casa senhorial ou casa paroquial, cercada por uma pequena comunidade camponesa de 1D10 x20 pessoas.</td></tr>
+<tr><td>31–50</td><td>Campos abertos com animais pastando.</td></tr>
+<tr><td>51–55</td><td>Como o anterior, mas os animais são cuidados por 1D4 pastores que podem ou não gostar da intrusão.</td></tr>
+<tr><td>56–59</td><td>Um herbívoro selvagem de grande porte.</td></tr>
+<tr><td>60</td><td>Um predador de grande porte – faminto, talvez.</td></tr>
+<tr><td>61–65</td><td>1D6 caçadores, caçando um herbívoro ou um predador.</td></tr>
+<tr><td>66–70</td><td>2D4 Arruaceiros locais querendo causar confusão.</td></tr>
+<tr><td>71–75</td><td>1D6+1 Bandidos ou 1D4 salteadores de estrada, de emboscada – seu objetivo é o roubo.</td></tr>
+<tr><td>76–80</td><td>Um bando errante de 1D8+1 degoladores e assassinos – seu objetivo é roubar e matar.</td></tr>
+<tr><td>81–00</td><td>Perdidos – jogue na tabela Encontros em Terras Selvagens.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="encontros-em-terras-selvagens"><a class="header" href="#encontros-em-terras-selvagens">Encontros em Terras Selvagens</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D100</th><th>Resultado</th></tr>
+</thead>
+<tbody>
+<tr><td>01</td><td>Perdidos. Jogue na tabela Encontros Rurais.</td></tr>
+<tr><td>02</td><td>1D6 viajantes seguindo na direção de uma aldeia.</td></tr>
+<tr><td>03–04</td><td>Campos cultivados com plantações – úteis como comida.</td></tr>
+<tr><td>05</td><td>Uma aldeia de 1D10 x20 pessoas.</td></tr>
+<tr><td>06–10</td><td>Grupo de 1D6+3 primitivos ou nômades (grupo familiar).</td></tr>
+<tr><td>11</td><td>Clã de 2D10 x3 primitivos ou nômades.</td></tr>
+<tr><td>12</td><td>Xamã primitivo ou nômade com uma comitiva de 1D6+1 seguidores, incluindo um guerreiro.</td></tr>
+<tr><td>13</td><td>Um eremita que é um vidente, homem santo ou xamã local.</td></tr>
+<tr><td>14–15</td><td>1D6+3 nômades não humanos.</td></tr>
+<tr><td>16–18</td><td>1D6+1 Bandidos.</td></tr>
+<tr><td>19–20</td><td>Cabana de caça. 30% de chance de estar ocupada por 1D6 caçadores, caçando um herbívoro ou um predador.</td></tr>
+<tr><td>21–30</td><td>Pasto vazio.</td></tr>
+<tr><td>31–35</td><td>Campos abertos com animais pastando.</td></tr>
+<tr><td>36–45</td><td>Como o anterior, mas os animais são cuidados por 1D4 pastores que podem ou não gostar da intrusão.</td></tr>
+<tr><td>46–50</td><td>Campos povoados por carnívoros selvagens.</td></tr>
+<tr><td>51–60</td><td>Floresta densa e acidentada.</td></tr>
+<tr><td>61–70</td><td>Matagais com herbívoros selvagens e 30% de chance de haver um predador caçando por perto.</td></tr>
+<tr><td>71–75</td><td>Como o anterior, mas com 70% de chance de haver um predador.</td></tr>
+<tr><td>76–80</td><td>Um monstro ou um enorme predador lendário, com um covil próximo e 20% de chance de haver prisioneiros.</td></tr>
+<tr><td>81–00</td><td>Perdidos. Jogue na tabela Encontros nos Ermos.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="encontros-nos-ermos"><a class="header" href="#encontros-nos-ermos">Encontros nos Ermos</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D100</th><th>Resultado</th></tr>
+</thead>
+<tbody>
+<tr><td>01</td><td>Uma aldeia de 1D10 x20 pessoas.</td></tr>
+<tr><td>02</td><td>Um eremita que é um vidente, homem santo ou xamã local.</td></tr>
+<tr><td>03–05</td><td>1D6+1 Caçadores ou armadilheiros em busca de peles.</td></tr>
+<tr><td>06–10</td><td>1D6+1 membros de uma espécie não humana, mas humanoide, cuidando de assuntos locais.</td></tr>
+<tr><td>11–70</td><td>2D8 herbívoros selvagens. 30% de chance de estarem protegendo seus filhotes.</td></tr>
+<tr><td>71–80</td><td>1D8 carnívoros selvagens protegendo seu território de caça.</td></tr>
+<tr><td>81–90</td><td>Um monstro ou um enorme predador lendário, com um covil próximo e 20% de chance de haver prisioneiros.</td></tr>
+<tr><td>91–95</td><td>Terreno perigoso – areia movediça, desmoronamentos, fossos ou pântanos.</td></tr>
+<tr><td>96–00</td><td>Um inimigo magicamente poderoso: feiticeiro, monstro com habilidades heroicas e assim por diante, com um covil próximo.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="tabela-de-natureza-do-encontro"><a class="header" href="#tabela-de-natureza-do-encontro">Tabela de Natureza do Encontro</a></h4>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>1D100</th><th>Resultado</th></tr>
+</thead>
+<tbody>
+<tr><td>01–10</td><td>Extremamente amigável e disposto a transmitir notícias ou informações importantes aos Aventureiros sem nenhum custo.</td></tr>
+<tr><td>11–30</td><td>Como o anterior, mas busca algum tipo de pagamento (dinheiro, comida, bebida ou proteção).</td></tr>
+<tr><td>31–50</td><td>Amigável, mas com pouco a compartilhar além de fofocas locais.</td></tr>
+<tr><td>51–60</td><td>Amigável, mas reticente. São necessários testes de Influência para obter informações, e ele quer algum tipo de pagamento.</td></tr>
+<tr><td>61–80</td><td>Neutro. O encontro não é nem amigável nem hostil.</td></tr>
+<tr><td>81–85</td><td>Inamistoso. O encontro está zangado por algum motivo, e são necessários testes de Influência para transformar a situação em um encontro Neutro.</td></tr>
+<tr><td>86–90</td><td>Como o anterior, mas os testes de Influência têm –20%.</td></tr>
+<tr><td>91–95</td><td>Hostil. São necessários testes de Influência com –20% para evitar algum tipo de confronto.</td></tr>
+<tr><td>96–00</td><td>Muito Hostil. O encontro lança um ataque sem provocação.</td></tr>
+</tbody>
+</table>
+</div>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../pt-BR/12_Habilidades_Heroicas.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../pt-BR/14_Licença.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../pt-BR/12_Habilidades_Heroicas.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../pt-BR/14_Licença.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
