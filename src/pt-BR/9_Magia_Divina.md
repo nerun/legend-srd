@@ -208,6 +208,12 @@ O conjurador pede que seu deus reforce as habilidades mágicas do beneficiário.
 
 _Por exemplo, Thrace lança uma Lâmina Afiada de Magnitude 3, gastando os 3 Pontos de Magia necessários, e faz o Teste de Perícia de Magia Comum. Como ele está sob os efeitos de um Amplificar de Magnitude 5, lançado por Lilina alguns minutos antes, a Lâmina Afiada conta como se tivesse sido lançada com Magnitude 8 para todos os fins._
 
+### Arma Verdadeira (Tipo)
+
+Duração 15, Posto Iniciado, Toque
+
+Lançado sobre o tipo especificado de Arma de Combate Corpo a Corpo, este feitiço dobra os dados de dano normais daquela arma. Outros bônus, como Modificadores de Dano, não são afetados. Quem empunha a arma deve jogar o dano da arma duas vezes e somar o resultado.
+
 ### Bênção
 
 Duração 15, Posto Iniciado, Toque
@@ -535,12 +541,6 @@ Tiro Certeiro guia magicamente a trajetória dos projéteis arremessados ou disp
 Pela duração do feitiço, qualquer teste de ataque de projétil que falhe é tratado como um sucesso. Falhas críticas, sucessos normais e sucessos críticos não são afetados. O alvo do ataque de projétil ainda pode tentar Aparar ou Esquivar-se normalmente.
 
 Tiro Certeiro não pode ser combinado com Dardo Veloz, Flecha de Fogo ou Projétil Múltiplo – o Tiro Certeiro sempre terá precedência nesses casos. Tentativas de Ataque Preciso não funcionam enquanto este feitiço estiver em operação.
-
-### Verdadeira (Arma)
-
-Duração 15, Posto Iniciado, Toque
-
-Lançado sobre o tipo especificado de Arma de Combate Corpo a Corpo, este feitiço dobra os dados de dano normais daquela arma. Outros bônus, como Modificadores de Dano, não são afetados. Quem empunha a arma deve jogar o dano da arma duas vezes e somar o resultado.
 
 ### Visão da Alma
 

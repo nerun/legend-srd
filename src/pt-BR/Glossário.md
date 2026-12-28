@@ -424,7 +424,7 @@ Especialidades:
 | Spirit Block        | Bloqueio Espiritual    |
 | Sunspear            | Lança Solar            |
 | Sureshot            | Tiro Certeiro          |
-| True (Weapon)       | Verdadeira (Arma)      |
+| True (Weapon)       | Arma Verdadeira (Tipo) |
 
 ## Armas e Estilos de Combate
 
