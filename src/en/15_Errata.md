@@ -235,6 +235,7 @@ The following points look like errors, but the book does not make clear what the
   - **Cult Ranks** (Guilds, Factions and Cults): Fervent Members may call for "Divine Intervention", but there is no such rule in the book.
   - **Order of the Black Serpent** (Guilds, Factions and Cults): the Heroic Ability is called "Reincarnate as Black Snake" and "Black Snake Reincarnation Secret", but the Heroic Abilities chapter has only "Reincarnation".
   - **Alaric's Tale** (Guilds, Factions and Cults): the cult skills in the tale include Lore (The Thunderer), which is not in the list of Cult Skills, and leave out Pact, which is mandatory. Alaric's Pact is 14%, below the 30% required.
+  - **Reincarnation** (Heroic Abilities): the requirement "Pact, Sorcery (Grimoire) 90% or higher" does not make clear whether both skills are needed or only one of them.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
 ## Adaptations

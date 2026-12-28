@@ -2,7 +2,7 @@
 
 What separates a hero from an Adventurer?
 
-Actions, deeds, reputation and history, obviously, but in some cases a hero is defined by his capabilities. A lucky few demonstrate innate talents that distinguish them from the rank and file. These talents and capabilities are known as *Heroic Abilities*.
+Actions, deeds, reputation and history, obviously, but in some cases a hero is defined by his capabilities. A lucky few demonstrate innate talents that distinguish them from the rank and file. These talents and capabilities are known as _Heroic Abilities_.
 
 Heroic Abilities are powers and enhancements available through seeking reclusive masters, HeroQuesting supernatural gifts, divine blessings or progression within a cult. Adventurers gain these abilities, which augment their existing skills and magic, as rewards for heroic aspirations and actions.
 
@@ -12,7 +12,7 @@ Gaining a Heroic Ability is not as simple as training in a skill or buying a spe
   - Undertaking epic or heroic quests, either as part of cult business or some other endeavour decided by the Games Master.
   - Studying with another hero – learning from them, emulating them and, eventually, developing a similar technique.
 
-At their simplest, Heroic Abilities are gained once an Adventurer has accrued enough Hero Points to buy one. However, this should never be the *sole* criterion for gaining a Heroic Ability. Games Masters should bear in mind that a Heroic Ability is not a piece of merchandise that an Adventurer can pick up at the market after accumulating enough 'money' in the form of Hero Points. These are rare and wonderful abilities, not merely an 'Adventurer sheet upgrade'. In order to learn these abilities, an Adventurer must have proved himself heroically and not simply on a one-off endeavour. True heroes continue to live up to their reputations and are prepared to undergo countless hazards with a more or less selfless outlook.
+At their simplest, Heroic Abilities are gained once an Adventurer has accrued enough Hero Points to buy one. However, this should never be the _sole_ criterion for gaining a Heroic Ability. Games Masters should bear in mind that a Heroic Ability is not a piece of merchandise that an Adventurer can pick up at the market after accumulating enough 'money' in the form of Hero Points. These are rare and wonderful abilities, not merely an 'Adventurer sheet upgrade'. In order to learn these abilities, an Adventurer must have proved himself heroically and not simply on a one-off endeavour. True heroes continue to live up to their reputations and are prepared to undergo countless hazards with a more or less selfless outlook.
 
 Thus, although an Adventurer might reach the rank of, say, Priest in a church and thereby become eligible for a Heroic Ability (if his cult offers them) he is not necessarily entitled to add it to his Adventurer sheet. The Games Master may very well require the Adventurer to earn the Heroic Ability through a specific scenario or further adventure.
 
@@ -46,7 +46,7 @@ Your reactions are preternatural, allowing you to parry missile attacks with mel
 
 **Duration:** One melee attack
 
-Invoked whilst wielding a bludgeoning weapon or using Unarmed combat, you cause an automatic knockback of one metre per two points of rolled damage *before* it is reduced by parrying, armour or magic. If the victim strikes any obstacle they smash into it, fall prone and automatically receive the attacker's Damage Modifier to a random location, ignoring any protection.
+Invoked whilst wielding a bludgeoning weapon or using Unarmed combat, you cause an automatic knockback of one metre per two points of rolled damage _before_ it is reduced by parrying, armour or magic. If the victim strikes any obstacle they smash into it, fall prone and automatically receive the attacker's Damage Modifier to a random location, ignoring any protection.
 
 ### Battle Fury
 
@@ -116,7 +116,7 @@ You are immune to all normal diseases. Each time you are exposed to a disease, y
 
 **Duration:** One melee round
 
-Mastery of your chosen duelling weapon allows you, for brief moments, to react with blinding speed. As a free act you can invoke this ability to grant yourself a *single* extra Combat Action for that round. This extra CA may only be used for attacks or parries.
+Mastery of your chosen duelling weapon allows you, for brief moments, to react with blinding speed. As a free act you can invoke this ability to grant yourself a _single_ extra Combat Action for that round. This extra CA may only be used for attacks or parries.
 
 ### Empathic Wound
 
