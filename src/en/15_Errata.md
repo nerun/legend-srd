@@ -2,7 +2,7 @@
 
 This chapter is not part of the original book. It lists the errors found in the text of the _Legend Core Rulebook_ (Mongoose Publishing, 2011) while it was being converted to markdown and revised.
 
-**All the corrections listed under "Corrected Errors" have already been applied to the text of the previous chapters.** Mistakes introduced by the conversion itself are not listed, as they do not exist in the book.
+**All the corrections listed under "Corrected Errors" have already been applied to the text of the previous chapters.**
 
 ## Corrected Errors
 
