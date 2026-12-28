@@ -180,6 +180,7 @@ This chapter is not part of the original book. It lists the errors found in the 
 | Priests                 | Priest of the cult oversee          | Priests of the cult oversee                                              |
 | Magic                   | Immunity to Poison                  | Poison Immunity (the name used in the Heroic Abilities chapter)          |
 | Guild of Assassins      | Lasting Night, Coordination         | Lasting Night, Co-ordination (the name used in the Common Magic chapter) |
+| Alaric's Tale           | Bless (Spear & Shield)              | Blessing (Spear and Shield) (the name used in the Divine Magic chapter)  |
 
 ### 12. Heroic Abilities
 
@@ -231,6 +232,9 @@ The following points look like errors, but the book does not make clear what the
   - **Sureshot** (Divine Magic): the text mentions "Precise Attack attempts", but there is no such rule in the book.
   - **Protective Ward** (Sorcery): the text also calls the spell "Protective Circle", and its area both a circle and a "sphere".
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
+  - **Cult Ranks** (Guilds, Factions and Cults): Fervent Members may call for "Divine Intervention", but there is no such rule in the book.
+  - **Order of the Black Serpent** (Guilds, Factions and Cults): the Heroic Ability is called "Reincarnate as Black Snake" and "Black Snake Reincarnation Secret", but the Heroic Abilities chapter has only "Reincarnation".
+  - **Alaric's Tale** (Guilds, Factions and Cults): the cult skills in the tale include Lore (The Thunderer), which is not in the list of Cult Skills, and leave out Pact, which is mandatory. Alaric's Pact is 14%, below the 30% required.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
 ## Adaptations
