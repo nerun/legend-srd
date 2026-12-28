@@ -425,11 +425,11 @@ Instantâneo, Magnitude 1, Progressivo, Toque
 
 Para cada ponto de Magnitude, este feitiço restaura um nível de Fadiga que o alvo esteja sofrendo no momento.
 
-### Respirar na Água
+### Respiração Aquática
 
 Duração 5, Magnitude 2
 
-Este feitiço permite ao conjurador respirar debaixo d'água pela duração do efeito. Respirar na Água não tem efeito sobre a capacidade do alvo de respirar ar.
+Este feitiço permite ao conjurador respirar debaixo d'água pela duração do efeito. Respiração Aquática não tem efeito sobre a capacidade do alvo de respirar ar.
 
 ### Ruína dos Espíritos
 

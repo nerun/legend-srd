@@ -369,7 +369,7 @@ Especialidades:
 | Understanding         | Compreensão               |
 | Vigour                | Vigor                     |
 | Warmth                | Calor                     |
-| Water Breath          | Respirar na Água          |
+| Water Breath          | Respiração Aquática       |
 
 ### Feitiços de Magia Divina
 
@@ -384,7 +384,7 @@ Especialidades:
 | Berserk             | Fúria                  |
 | Bless Crops         | Abençoar Colheitas     |
 | Blessing            | Bênção                 |
-| Breathe Water       | Respiração Aquática    |
+| Breathe Water       | Respirar Água          |
 | Call Winds          | Invocar Ventos         |
 | Channel Strength    | Canalizar Força        |
 | Clear Skies         | Céu Limpo              |
@@ -409,7 +409,7 @@ Especialidades:
 | Heal Wound          | Curar Ferimento        |
 | Illusion            | Ilusão                 |
 | Laughter            | Riso                   |
-| Lightning Strike    | Golpe de Relâmpago     |
+| Lightning Strike    | Relâmpago              |
 | Madness             | Loucura                |
 | Meditate            | Meditar                |
 | Mindblast           | Explosão Mental        |

@@ -105,7 +105,7 @@ Dependendo do posto no culto, um feitiço pode ser recuperado com um teste bem-s
 
 > #### A Saga de Alaric
 >
-> _Como iniciado do Trovejante, Alaric aprende Golpe de Relâmpago, Bênção (Lança e Escudo), Escudo e Canalizar Força. Isso ocupa todos os seus 4 pontos de POD Dedicado para armazenar. Os feitiços são lançados com o Saber (O Trovejante) de Alaric, de 52%. Seu Pacto (O Trovejante) de 14% rege a Magnitude de todos os feitiços Divinos que ele pode lançar: com um décimo de seu Pacto, arredondado para cima, cada um de seus quatro feitiços Divinos pode ser lançado com Magnitude 2 (14/10 = 1,4, arredondado para 2)._
+> _Como iniciado do Trovejante, Alaric aprende Relâmpago, Bênção (Lança e Escudo), Escudo e Canalizar Força. Isso ocupa todos os seus 4 pontos de POD Dedicado para armazenar. Os feitiços são lançados com o Saber (O Trovejante) de Alaric, de 52%. Seu Pacto (O Trovejante) de 14% rege a Magnitude de todos os feitiços Divinos que ele pode lançar: com um décimo de seu Pacto, arredondado para cima, cada um de seus quatro feitiços Divinos pode ser lançado com Magnitude 2 (14/10 = 1,4, arredondado para 2)._
 >
 > _Durante uma aventura, Alaric lança Escudo com sucesso. Como o feitiço foi um sucesso comum, ele não pode usá-lo novamente até que tenha voltado a um santuário do Trovejante e tido sucesso em um teste de Pacto com 14% ou menos._
 >
@@ -405,12 +405,6 @@ Pela duração do feitiço, as perícias de Combate Corpo a Corpo do beneficiár
 
 Alvos que não estejam dispostos recebem uma chance de resistir. Normalmente, o beneficiário permanece em estado de Fúria por toda a duração do feitiço, mas os Mestres podem permitir que um Aventureiro em Fúria se livre dos efeitos com um teste de Persistência sem oposição. No fim do feitiço, o beneficiário cai imediatamente dois níveis de Fadiga. Fúria não pode ser combinada com Fanatismo – a Fúria sempre terá precedência nesses casos.
 
-### Golpe de Relâmpago
-
-Instantâneo, À Distância, Posto Iniciado, Resistir (Esquiva)
-
-Este feitiço faz com que um raio crepitante dispare da mão do conjurador em direção ao alvo. Se o alvo não se esquivar do raio, o feitiço causará 3D6 de dano em um Local de Acerto especificado. A armadura natural ou vestida não oferece nenhuma proteção contra esse dano, mas a proteção mágica oferece. No entanto, quaisquer Pontos de Armadura _mágicos_ que o alvo possua são reduzidos em 1 PA por ponto de Magnitude.
-
 ### Ilusão
 
 Duração 15, À Distância, Posto Iniciado, Resistir (Especial)
@@ -490,11 +484,17 @@ Este feitiço faz com que um local decepado ou mutilado por um Ferimento Grave s
 
 Regenerar Membro leva um número de rodadas igual aos PV do local para religá-lo ou repará-lo, tempo durante o qual o conjurador deve manter a concentração no feitiço. O Local de Acerto é imediatamente restaurado a 1 Ponto de Vida no fim desse período. Regenerar um local decepado funciona da mesma maneira, mas leva minutos em vez de rodadas.
 
-### Respiração Aquática
+### Relâmpago
+
+Instantâneo, À Distância, Posto Iniciado, Resistir (Esquiva)
+
+Este feitiço faz com que um raio crepitante dispare da mão do conjurador em direção ao alvo. Se o alvo não se esquivar do raio, o feitiço causará 3D6 de dano em um Local de Acerto especificado. A armadura natural ou vestida não oferece nenhuma proteção contra esse dano, mas a proteção mágica oferece. No entanto, quaisquer Pontos de Armadura _mágicos_ que o alvo possua são reduzidos em 1 PA por ponto de Magnitude.
+
+### Respirar Água
 
 Duração Especial, Posto Iniciado, Toque
 
-Respiração Aquática permite que uma criatura que respira ar respire debaixo d'água (ela ainda poderá respirar ar também), por até uma hora por ponto de Magnitude. Este feitiço não pode ser recuperado nem liberado até que termine.
+Respirar Água permite que uma criatura que respira ar respire debaixo d'água (ela ainda poderá respirar ar também), por até uma hora por ponto de Magnitude. Este feitiço não pode ser recuperado nem liberado até que termine.
 
 ### Ressuscitar
 
