@@ -846,7 +846,7 @@ Especialidades:
 | Man-at-Arms                                                   | Homem de Armas                                       |
 | martial order                                                 | ordem marcial                                        |
 | master (guilda)                                               | mestre                                               |
-| Masters (facção)                                              | Mestres da Facção                                    |
+| Masters (facção)                                              | Mestres                                              |
 | novice                                                        | noviço                                               |
 | Pious Member                                                  | Membro Devoto                                        |
 | Priest (posto)                                                | Sacerdote                                            |
