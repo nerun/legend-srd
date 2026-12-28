@@ -475,7 +475,7 @@ A perícia Saber é, na verdade, muitas perícias diferentes, cada uma das quais
 
 Todo Aventureiro tem, como Perícia Comum, Saber (Regional). Ela é uma medida da familiaridade do Aventureiro com a geografia, a flora e a fauna da área onde ele cresceu ou passou a maior parte do tempo antes de sua carreira de aventuras. Tentar usar esta perícia em circunstâncias desconhecidas estará em desvantagem. Por exemplo, um Aventureiro criado em uma cordilheira ártica sofrerá uma penalidade em Saber (Regional) em um deserto equatorial.
 
-Com um sucesso crítico, o Aventureiro obteve alguma percepção específica ou fez uma descoberta surpreendente graças à perícia Saber. O Aventureiro deve receber um fato específico, relevante para o cenário ou a campanha, que ele poderá então usar como achar melhor.
+Com um sucesso crítico, o Aventureiro obteve alguma percepção específica ou fez uma descoberta surpreendente graças à perícia Saber. O Aventureiro deve receber um fato específico, relevante para a aventura ou a campanha, que ele poderá então usar como achar melhor.
 
 Uma falha crítica em Saber indica uma completa incompreensão dos princípios do Saber em questão. No caso de Saber (Regional), por exemplo, isso pode significar confundir um fungo venenoso com um comestível ou situar a capital de um país a mil milhas de sua verdadeira posição.
 

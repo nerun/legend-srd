@@ -507,7 +507,7 @@ Jogue 1D100 para cada coluna da tabela Laços de Família para determinar a situ
 | 61–80 | Apenas um dos pais – Pai                        | 1D8    | 1D8 Tios e Tias de cada lado da família  |
 | 81–00 | Apenas um dos pais – Mãe                        | 2D6    | 1D10 Tios e Tias de cada lado da família |
 
-Para famílias grandes, recomenda-se deixar os detalhes deliberadamente vagos. Parte da diversão é introduzir aquele tio ou primo malandro ou bem relacionado em pontos estratégicos de uma campanha ou cenário, e manter os detalhes da família em linhas gerais permite uma flexibilidade considerável para desenvolver reviravoltas interessantes e intrigantes na trama.
+Para famílias grandes, recomenda-se deixar os detalhes deliberadamente vagos. Parte da diversão é introduzir aquele tio ou primo malandro ou bem relacionado em pontos estratégicos de uma campanha ou aventura, e manter os detalhes da família em linhas gerais permite uma flexibilidade considerável para desenvolver reviravoltas interessantes e intrigantes na trama.
 
 Quão bem relacionada é a família? Ela é importante ou comum? Ela é benquista ou o nome da família carrega um estigma? As tabelas a seguir ajudam a decidir quão conhecida é a família e que tipo de peso ela tem nos níveis local, regional e nacional.
 

@@ -543,7 +543,7 @@ O frio pode ser tão mortal quanto o fogo, embora geralmente seja mais difícil 
 
 ## Tempo Livre
 
-O tempo livre é o período entre aventuras em que os Aventureiros passam suas horas relaxando, treinando, farreando, pesquisando ou simplesmente seguindo com suas vidas comuns. Ele não é, deliberadamente, um período que exija que o Mestre invista em grandes detalhes, mas pode ser interessante e divertido descobrir o que os Aventureiros andaram fazendo em seu tempo livre e, talvez, usar algumas de suas atividades como base para um cenário ou como parte de um.
+O tempo livre é o período entre aventuras em que os Aventureiros passam suas horas relaxando, treinando, farreando, pesquisando ou simplesmente seguindo com suas vidas comuns. Ele não é, deliberadamente, um período que exija que o Mestre invista em grandes detalhes, mas pode ser interessante e divertido descobrir o que os Aventureiros andaram fazendo em seu tempo livre e, talvez, usar algumas de suas atividades como base para uma aventura ou como parte de uma.
 
 ### Atividades
 
