@@ -16,10 +16,10 @@ Esse é o projeto de tradução do [Legend Core Rulebook](https://www.mongoosepu
 | 6 Combate                     |  30   |  30   | 100,0 |
 | 7 Magia                       |   3   |   3   | 100,0 |
 | 8 Magia Comum                 |  15   |  15   | 100,0 |
-| 9 Divine Magic                |  19   |   0   |   0   |
+| 9 Magia Divina                |  19   |  19   | 100,0 |
 | 10 Sorcery                    |  19   |   0   |   0   |
 | 11 Guilds, Factions and Cults |   9   |   0   |   0   |
 | 12 Heroic Abilities           |   7   |   0   |   0   |
 | 13 Gamemastering Legend       |  14   |   0   |   0   |
 | 14 Licença                    |   2   |   2   | 100,0 |
-| TOTAL                         | 239   |  171  |  71,5 |
+| TOTAL                         | 239   |  190  |  79,5 |

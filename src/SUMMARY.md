@@ -35,7 +35,7 @@
   * [✅ Combate](pt-BR/6_Combate.md)
   * [✅ Magia](pt-BR/7_Magia.md)
   * [✅ Magia Comum](pt-BR/8_Magia_Comum.md)
-  * [❌ Divine Magic](pt-BR/9_Divine_Magic.md)
+  * [✅ Magia Divina](pt-BR/9_Magia_Divina.md)
   * [❌ Sorcery](pt-BR/10_Sorcery.md)
   * [❌ Guilds, Factions and Cults](pt-BR/11_Guilds,_Factions_and_Cults.md)
   * [❌ Heroic Abilities](pt-BR/12_Heroic_Abilities.md)

@@ -249,46 +249,63 @@ Especialidades:
 
 ## Magia
 
-| Inglês                     | pt-BR                             |
-|----------------------------|-----------------------------------|
-| Area (spell trait)         | Área                              |
-| cantrip                    | truque                            |
-| caster / spellcaster       | conjurador                        |
-| casting                    | lançamento                        |
-| Casting Modifiers          | Modificadores de Lançamento       |
-| Casting Time               | Tempo de Lançamento               |
-| Combine (manipulation)     | Combinação                        |
-| Concentration              | Concentração                      |
-| cult                       | culto                             |
-| dismiss (a spell)          | dissipar                          |
-| Divine Magic               | Magia Divina                      |
-| Divine Spell               | feitiço Divino                    |
-| Duration                   | Duração                           |
-| Grimoire                   | Grimório                          |
-| Instant                    | Instantâneo                       |
-| Lore (Specific Theology)   | Saber (Teologia Específica)       |
-| Magical Healing            | Cura Mágica                       |
-| Magical Skills             | Perícias Mágicas                  |
-| Magic Item                 | Item Mágico                       |
-| Magic Points               | Pontos de Magia                   |
-| Magnitude                  | Magnitude                         |
-| Manipulation / Manipulate  | Manipulação                       |
-| Pact (Cult or God / Deity) | Pacto (Culto ou Deus / Divindade) |
-| Progressive                | Progressivo                       |
-| Pursuit of Magic           | Busca pela Magia                  |
-| Ranged (spell trait)       | À Distância                       |
-| Range (spell, weapon)      | Distância                         |
-| Resist                     | Resistir                          |
-| Sorcery                    | Feitiçaria                        |
-| Sorcery (Grimoire)         | Feitiçaria (Grimório)             |
-| sorcery order              | ordem de feitiçaria               |
-| spell                      | feitiço                           |
-| Spell Traits               | Propriedades dos Feitiços         |
-| Target                     | Alvo                              |
-| Touch (spell trait)        | Toque                             |
-| Trigger                    | Gatilho                           |
-| Types of Magic             | Tipos de Magia                    |
-| worship / worshipper       | adorar / adorador                 |
+| Inglês                                           | pt-BR                                               |
+|--------------------------------------------------|-----------------------------------------------------|
+| allied cult                                      | culto aliado                                        |
+| Area (spell trait)                               | Área                                                |
+| cantrip                                          | truque                                              |
+| caster / spellcaster                             | conjurador                                          |
+| casting                                          | lançamento                                          |
+| Casting Modifiers                                | Modificadores de Lançamento                         |
+| Casting Time                                     | Tempo de Lançamento                                 |
+| Combine (manipulation)                           | Combinação                                          |
+| Concentration                                    | Concentração                                        |
+| cult                                             | culto                                               |
+| Dedicated POW                                    | POD Dedicado                                        |
+| Disease Spirit                                   | Espírito da Doença                                  |
+| dismiss (a spell)                                | dissipar                                            |
+| Divine Magic                                     | Magia Divina                                        |
+| Divine Spell                                     | feitiço Divino                                      |
+| Duration                                         | Duração                                             |
+| elemental                                        | elemental                                           |
+| Gnomes / Salamanders / Shades / Sylphs / Undines | Gnomos / Salamandras / Sombras / Sílfides / Ondinas |
+| great quest / lesser quest                       | grande missão / missão menor                        |
+| Grimoire                                         | Grimório                                            |
+| Instant                                          | Instantâneo                                         |
+| Lore (Specific Theology)                         | Saber (Teologia Específica)                         |
+| Magic Item                                       | Item Mágico                                         |
+| Magic Points                                     | Pontos de Magia                                     |
+| Magical Healing                                  | Cura Mágica                                         |
+| Magical Skills                                   | Perícias Mágicas                                    |
+| Magnitude                                        | Magnitude                                           |
+| Manipulation / Manipulate                        | Manipulação                                         |
+| Pact (Cult or God / Deity)                       | Pacto (Culto ou Deus / Divindade)                   |
+| Pact Improvement                                 | Melhoria do Pacto                                   |
+| pantheon                                         | panteão                                             |
+| Permanent                                        | Permanente                                          |
+| Prayer Time                                      | Tempo de Oração                                     |
+| Progressive                                      | Progressivo                                         |
+| Pursuit of Magic                                 | Busca pela Magia                                    |
+| Range (spell, weapon)                            | Distância                                           |
+| Ranged (spell trait)                             | À Distância                                         |
+| Rank (cult)                                      | Posto (no culto)                                    |
+| regain (a spell)                                 | recuperar                                           |
+| release (a spell)                                | liberar                                             |
+| Resist                                           | Resistir                                            |
+| Shrine / Minor Temple / Major Temple             | Santuário / Templo Menor / Templo Maior             |
+| Sorcery                                          | Feitiçaria                                          |
+| Sorcery (Grimoire)                               | Feitiçaria (Grimório)                               |
+| sorcery order                                    | ordem de feitiçaria                                 |
+| Special (spell trait)                            | Especial                                            |
+| spell                                            | feitiço                                             |
+| Spell Traits                                     | Propriedades dos Feitiços                           |
+| Spirit Combat                                    | Combate Espiritual                                  |
+| spirit world                                     | mundo espiritual                                    |
+| Target                                           | Alvo                                                |
+| Touch (spell trait)                              | Toque                                               |
+| Trigger                                          | Gatilho                                             |
+| Types of Magic                                   | Tipos de Magia                                      |
+| worship / worshipper                             | adorar / adorador                                   |
 
 ### Feitiços de Magia Comum
 
@@ -353,6 +370,61 @@ Especialidades:
 | Vigour                | Vigor                     |
 | Warmth                | Calor                     |
 | Water Breath          | Respirar na Água          |
+
+### Feitiços de Magia Divina
+
+| Inglês              | pt-BR                  |
+|---------------------|------------------------|
+| Absorption          | Absorção               |
+| Alter Target        | Alterar Alvo           |
+| Amplify             | Amplificar             |
+| Aphrodisiac         | Afrodisíaco            |
+| Beast Form          | Forma Bestial          |
+| Behold              | Contemplar             |
+| Berserk             | Fúria                  |
+| Bless Crops         | Abençoar Colheitas     |
+| Blessing            | Bênção                 |
+| Breathe Water       | Respiração Aquática    |
+| Call Winds          | Invocar Ventos         |
+| Channel Strength    | Canalizar Força        |
+| Clear Skies         | Céu Limpo              |
+| Consecrate          | Consagrar              |
+| Crash of Thunder    | Estrondo do Trovão     |
+| Cure Disease/Poison | Curar Doença/Veneno    |
+| Disarm              | Desarmar               |
+| Dismiss Elemental   | Dissipar Elemental     |
+| Dismiss Magic       | Dissipar Magia         |
+| Ebb and Flow        | Fluxo e Refluxo        |
+| Eclipse             | Eclipse                |
+| Elemental Summoning | Invocação de Elemental |
+| Evergreen           | Sempre-verde           |
+| Excommunicate       | Excomungar             |
+| Exorcism            | Exorcismo              |
+| Extension           | Extensão               |
+| Fear                | Medo                   |
+| Fog                 | Nevoeiro               |
+| Gleam               | Fulgor                 |
+| Heal Body           | Curar Corpo            |
+| Heal Mind           | Curar Mente            |
+| Heal Wound          | Curar Ferimento        |
+| Illusion            | Ilusão                 |
+| Laughter            | Riso                   |
+| Lightning Strike    | Golpe de Relâmpago     |
+| Madness             | Loucura                |
+| Meditate            | Meditar                |
+| Mindblast           | Explosão Mental        |
+| Mindlink            | Elo Mental             |
+| Rain                | Chuva                  |
+| Reflection          | Reflexão               |
+| Regenerate Limb     | Regenerar Membro       |
+| Resurrect           | Ressuscitar            |
+| Sever Spirit        | Romper Espírito        |
+| Shield              | Escudo                 |
+| Soul Sight          | Visão da Alma          |
+| Spirit Block        | Bloqueio Espiritual    |
+| Sunspear            | Lança Solar            |
+| Sureshot            | Tiro Certeiro          |
+| True (Weapon)       | Verdadeira (Arma)      |
 
 ## Armas e Estilos de Combate
 
@@ -695,7 +767,6 @@ Especialidades:
 
 | Inglês                                                        | pt-BR                                |
 |---------------------------------------------------------------|--------------------------------------|
-| Seasoned / Veteran / Master / Hero (Aventureiros Experientes) | Calejado / Veterano / Perito / Herói |
 | abbot                                                         | abade                                |
 | acolyte                                                       | acólito                              |
 | adept                                                         | adepto                               |
@@ -704,35 +775,45 @@ Especialidades:
 | brother / elder brother                                       | irmão / irmão ancião                 |
 | grand master                                                  | grão-mestre                          |
 | guild                                                         | guilda                               |
+| High Priest                                                   | Sumo Sacerdote                       |
 | initiate                                                      | iniciado                             |
 | journeyman                                                    | oficial                              |
 | knight / knight captain                                       | cavaleiro / capitão de cavaleiros    |
+| Lay Member                                                    | Membro Leigo                         |
 | Lord (guilda)                                                 | Lorde                                |
 | Mage                                                          | Mago                                 |
 | martial order                                                 | ordem marcial                        |
 | master (guilda)                                               | mestre                               |
 | Pious Member                                                  | Membro Devoto                        |
+| Priest (posto)                                                | Sacerdote                            |
+| Seasoned / Veteran / Master / Hero (Aventureiros Experientes) | Calejado / Veterano / Perito / Herói |
 | squire                                                        | escudeiro                            |
 
 ## Nomes e lugares
 
-| Inglês                          | pt-BR                  |
-|---------------------------------|------------------------|
-| Alaric's Tale                   | A Saga de Alaric       |
-| Alaric the Brave                | Alaric, o Bravo        |
-| Bleak Isle                      | Ilha Desolada          |
-| Gloaming (idioma)               | Crepuscular            |
-| Gloamwood                       | Mata do Crepúsculo     |
-| Goblin Smiter (lança de Thrace) | Flagelo dos Goblins    |
-| Jade Throne Kingdom             | Reino do Trono de Jade |
-| Legend (o jogo)                 | Lendas                 |
-| Matvalk the Merchant            | Matvalk, o Mercador    |
-| Nomads of the Wastes            | Nômades dos Ermos      |
-| Shah of Ashan                   | Xá de Ashan            |
-| The Thunderer                   | O Trovejante           |
-| The Trickster                   | O Trapaceiro           |
-| Thunder Worshippers             | Adoradores do Trovão   |
-| Vadrus the Charioteer           | Vadrus, o Auriga       |
+| Inglês                          | pt-BR                        |
+|---------------------------------|------------------------------|
+| Alaric's Tale                   | A Saga de Alaric             |
+| Alaric the Brave                | Alaric, o Bravo              |
+| Bleak Isle                      | Ilha Desolada                |
+| Gloaming (idioma)               | Crepuscular                  |
+| Gloamwood                       | Mata do Crepúsculo           |
+| Goblin Smiter (lança de Thrace) | Flagelo dos Goblins          |
+| Great Green Gong                | Grande Gongo Verde           |
+| Jade Throne Kingdom             | Reino do Trono de Jade       |
+| Legend (o jogo)                 | Lendas                       |
+| Matvalk the Merchant            | Matvalk, o Mercador          |
+| Moon Goddess / Moon Queen       | Deusa da Lua / Rainha da Lua |
+| Nomads of the Wastes            | Nômades dos Ermos            |
+| Shah of Ashan                   | Xá de Ashan                  |
+| The Green                       | O Verde                      |
+| The Runefather                  | O Pai das Runas              |
+| The Thunderer                   | O Trovejante                 |
+| The Trickster                   | O Trapaceiro                 |
+| Thunder God                     | Deus do Trovão               |
+| Thunder Worshippers             | Adoradores do Trovão         |
+| Vadrus the Charioteer           | Vadrus, o Auriga             |
+| Vale of Storms                  | Vale das Tempestades         |
 
 Gustubus, Illsa Skessa, Kortek, Lilina, Marius, Mikhail, Owain, Selena e Thrace mantêm seus nomes. Broo, goblin e troll também não se traduzem.
 
