@@ -1,0 +1,392 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>✅ Guildas, Facções e Cultos - Legend SRD</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="shortcut icon" href="../favicon-ff59890b.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../custom-a18d898f.css">
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "rust";
+            window.path_to_searchindex_js = "../searchindex-ae26086c.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-75b819f6.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Legend SRD</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/nerun/legend-srd" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="11-guildas-facções-e-cultos"><a class="header" href="#11-guildas-facções-e-cultos">11. Guildas, Facções e Cultos</a></h1>
+<p>Em <em>Lendas</em>, poucos Aventureiros estão sozinhos. A maioria é membro de alguma facção, ordem ou culto. As guildas são as guardiãs de conhecimentos secretos e do artesanato e muitas vezes têm um foco comercial aliado a seus aspectos espirituais ou sociais. As ordens mágicas transmitem os segredos da feitiçaria à próxima geração de aprendizes e protegem zelosamente seus grimórios e seu saber oculto. As facções podem ser qualquer coisa, de uma ordem de nobres cavaleiros a uma quadrilha de ladrões, enquanto os cultos vão de religiões estabelecidas a cultos marginais e lojas que adoram espíritos. No fim das contas, o nome que uma facção dá a si mesma não é importante – o que importa é a crença e a lealdade.</p>
+<h2 id="por-que-entrar-em-uma-facção"><a class="header" href="#por-que-entrar-em-uma-facção">Por Que Entrar em uma Facção?</a></h2>
+<p>Os Aventureiros entram em facções por muitas razões, mas as mais comuns são:</p>
+<ul>
+<li>Influência cultural: todos os membros de um determinado clã adoram um determinado deus, e sempre foi assim. A participação na facção não é apenas esperada, mas obrigatória.</li>
+<li>Avanço social: a participação em uma determinada guilda ou ordem é necessária para dominar um ofício ou uma forma de feitiçaria.</li>
+<li>Reforçar crenças e comportamentos: os membros da facção se apegam a um determinado ideal ou modo de se comportar e, na facção, encontram uma maneira tanto de expressá-lo quanto de ser recompensados por ele.</li>
+<li>Poder, Glória e Status: subir pelos postos da facção traz poder mágico, como explorado anteriormente em Magia Divina, mas, além disso, as facções oferecem recompensas na forma de treinamento e, talvez, outros presentes.</li>
+</ul>
+<h3 id="cultos"><a class="header" href="#cultos">Cultos</a></h3>
+<p>Um culto é qualquer grupo de pessoas que se reúnem em veneração a um símbolo comum. Pode ser um deus, um espírito ou ancestral, um ideal ou até uma personalidade heroica. Os cultos cumprem muitos propósitos: proteção, progresso e instrução, iluminação e, com muita frequência, são o foco de uma comunidade inteira.</p>
+<p>No que diz respeito aos cultos divinos, um deus pode ter vários cultos dedicados a diferentes aspectos de sua personalidade. Assim, um único deus pode ter muitos cultos ou apenas um, que abrace todos os aspectos de sua natureza.</p>
+<p>Os cultos não se limitam a deuses ou espíritos: um culto pode se formar em torno de um herói ou de uma heroína, ou até em torno de um ideal religioso ou filosófico.</p>
+<h3 id="guildas"><a class="header" href="#guildas">Guildas</a></h3>
+<p>As guildas são associações daqueles que praticam uma determinada profissão ou ofício. Todos os joalheiros de uma cidade podem pertencer à guilda dos joalheiros, todos os ferreiros à guilda dos ferreiros e assim por diante. Cada guilda possui certas técnicas e métodos secretos que são revelados apenas àqueles que se mostram dignos de aprendê-los.</p>
+<p>As guildas exercem vasto poder político e econômico. Qualquer artesão ou mercador que tente trabalhar sem a aprovação da guilda será evitado e levado à falência por ela. Os mestres de guilda têm tanta influência quanto qualquer lorde ou sumo sacerdote. Muitas guildas estabelecidas há muito tempo adotam uma abordagem mística de seu ofício ou profissão, adorando deuses ou espíritos associados ao ofício e praticando técnicas mágicas.</p>
+<p>Nem todas as guildas são conhecidas ou toleradas publicamente – ladrões, mercenários ou assassinos também podem formar guildas secretas do submundo.</p>
+<h3 id="ordens-de-feitiçaria"><a class="header" href="#ordens-de-feitiçaria">Ordens de Feitiçaria</a></h3>
+<p>As ordens de feitiçaria são reuniões de feiticeiros e eruditos. Aprender a arte da Feitiçaria leva muitos anos de estudo árduo, por isso a feitiçaria geralmente é passada de um mestre para um pequeno punhado de aprendizes dedicados. As ordens de feitiçaria são definidas, em grande parte, pelos grimórios que possuem – as ordens mais poderosas têm uma extensa biblioteca de livros ocultos. Uma biblioteca dessas pode conter até cinco ou seis grimórios únicos, junto com centenas de comentários, glosas, histórias e livros de saber relacionados.</p>
+<p>Ao contrário das guildas, a maioria das ordens de feitiçaria existe às margens da sociedade. Os feiticeiros dobram as leis da realidade e invocam horrores pavorosos de além das estrelas, por isso são muitas vezes temidos e abominados pelas pessoas de bem.</p>
+<h3 id="ordens-marciais"><a class="header" href="#ordens-marciais">Ordens Marciais</a></h3>
+<p>Bravas ordens marciais podem ser dedicadas a um determinado reino, a uma divindade ou a um ideal. Fazer parte de uma ordem de cavalaria é o sonho de todo guerreiro nobre e escudeiro, mas nem todas as ordens marciais são compostas de cavaleiros em armaduras reluzentes. Uma ordem marcial também pode ser um mosteiro de monges lutadores em uma montanha distante ou um bando de mercenários calejados. As ordens marciais podem controlar vastos territórios e grandes castelos e possuir considerável riqueza e poder político. Algumas ordens têm até bênçãos divinas ou técnicas secretas de luta.</p>
+<h2 id="facções-e-magia"><a class="header" href="#facções-e-magia">Facções e Magia</a></h2>
+<p>Os tipos de magia oferecidos variam de acordo com a natureza da facção.</p>
+<p><strong>Cultos Divinos</strong> oferecem Magia Divina e Magia Comum a seus membros. Os cultos divinos têm como foco um deus ou um panteão de deuses – seres de poder Divino que, por meio de uma relação com seus fiéis, estendem aos membros tanto sua magia quanto suas características.</p>
+<p><strong>Ordens de Feitiçaria</strong> podem ter um deus ou uma determinada personalidade como objeto de veneração, mas a ordem em si não obtém sua magia de uma fonte Divina, como faria um culto Divino. Em vez disso, a ordem obtém seu poder mágico do estudo direto da Feitiçaria, formulando grimórios que refletem as necessidades, os feitos e os mitos de seu objeto de veneração. Fazer parte de uma Ordem de Feitiçaria dá acesso a um ou mais dos Grimórios da ordem.</p>
+<p><strong>Guildas</strong> controlam o acesso aos segredos mais elevados de um determinado ofício ou profissão. Um Aventureiro que procure um mestre capaz de ensinar os níveis mais altos (75%) de uma perícia pode ser obrigado a entrar na guilda apropriada. Algumas guildas ensinam Magia Comum relacionada à sua especialidade – por exemplo, uma guilda de ferreiros poderia ensinar Dádiva do Armeiro, Lâmina Afiada e Reparar, enquanto uma guilda de ladrões poderia ensinar Ábaco e Manto do Bandido.</p>
+<p><strong>Ordens Marciais</strong> podem ensinar Magia Comum ou Magia Divina, dependendo de sua abordagem do combate. Elas muitas vezes também possuem Habilidades Heroicas especiais, disponíveis apenas a seus membros.</p>
+<h4 id="comparação-dos-títulos-dos-postos"><a class="header" href="#comparação-dos-títulos-dos-postos">Comparação dos Títulos dos Postos</a></h4>
+<p>Embora as diferentes facções tenham, por uma questão de simplicidade, a mesma estrutura de postos, os nomes dados a cada posto diferem entre os tipos de facção. A tabela Comparação dos Títulos dos Postos fornece as equivalências:</p>
+<h5 id="comparação-dos-títulos-dos-postos-1"><a class="header" href="#comparação-dos-títulos-dos-postos-1">Comparação dos Títulos dos Postos</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Título do Posto</th><th>Culto Divino</th><th>Ordem de Feitiçaria</th><th>Guilda</th><th>Ordem Marcial (de cavalaria)</th><th>Ordem Marcial (monástica)</th></tr>
+</thead>
+<tbody>
+<tr><td>Nível 0</td><td>Membro Leigo</td><td>Noviço</td><td>Noviço</td><td>Homem de Armas</td><td>Noviço</td></tr>
+<tr><td>Nível 1</td><td>Iniciado</td><td>Aprendiz</td><td>Aprendiz</td><td>Escudeiro</td><td>Iniciado</td></tr>
+<tr><td>Nível 2</td><td>Acólito</td><td>Adepto</td><td>Oficial</td><td>Cavaleiro</td><td>Irmão</td></tr>
+<tr><td>Nível 3</td><td>Sacerdote</td><td>Mago</td><td>Mestre</td><td>Capitão de Cavaleiros</td><td>Irmão Ancião</td></tr>
+<tr><td>Nível 4</td><td>Sumo Sacerdote</td><td>Arquimago</td><td>Grão-Mestre</td><td>Grão-Mestre</td><td>Abade</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="postos"><a class="header" href="#postos">Postos</a></h2>
+<p>Parte da estrutura do culto é determinar que postos estão disponíveis e como os Aventureiros progridem de um para outro. A estrutura básica de postos é resumida aqui, junto com os requisitos de avanço e os benefícios apropriados. Se o culto tiver deveres específicos que os membros devam cumprir, eles serão delineados na descrição do posto.</p>
+<h3 id="nível-0-membros-comuns"><a class="header" href="#nível-0-membros-comuns">Nível 0: Membros Comuns</a></h3>
+<p>O primeiro passo para entrar em uma facção e subir por seus postos é se tornar um Membro Comum.</p>
+<p>Um Aventureiro pode pertencer a várias facções como Membro Comum, desde que elas não sejam diametralmente opostas. A grande maioria dos membros de uma facção é de Membros Comuns, seguidores ocasionais que apoiam e ajudam a facção.</p>
+<h3 id="nível-1-membros-iniciados"><a class="header" href="#nível-1-membros-iniciados">Nível 1: Membros Iniciados</a></h3>
+<p>Este é o começo da participação interna na facção, e os Membros Iniciados têm de doar uma quantidade substancial de tempo e dinheiro à organização. Em troca, eles recebem benefícios negados aos Membros Comuns. É possível que um Aventureiro seja Membro Iniciado de mais de uma facção ao mesmo tempo.</p>
+<h3 id="nível-2-membros-fervorosos"><a class="header" href="#nível-2-membros-fervorosos">Nível 2: Membros Fervorosos</a></h3>
+<p>Poucos membros da facção chegam à posição de Membro Fervoroso, um posto que exige dedicação e serviço, mas em que os segredos internos da facção começam a ser revelados. Membros Fervorosos podem ser Membros Comuns e até Membros Iniciados de outras facções, mas não podem ser Membros Fervorosos de mais de uma facção.</p>
+<h3 id="nível-3-mestres"><a class="header" href="#nível-3-mestres">Nível 3: Mestres</a></h3>
+<p>Os Mestres são os líderes respeitados e estabelecidos da facção e têm domínio completo de suas perícias ou feitiços secretos. Geralmente há apenas um único mestre em cada congregação da facção.</p>
+<h3 id="nível-4-grão-mestres"><a class="header" href="#nível-4-grão-mestres">Nível 4: Grão-Mestres</a></h3>
+<p>Líderes do culto, os Grão-Mestres encarnam tudo o que a facção representa e têm acesso a seus segredos mais profundos. Quando há ameaça de problemas, são os Grão-Mestres que lutarão por sua sobrevivência e prosperidade.</p>
+<h5 id="postos-no-culto--requisitos-e-benefícios"><a class="header" href="#postos-no-culto--requisitos-e-benefícios">Postos no Culto – Requisitos e Benefícios</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th></th><th>Requisitos</th><th>Benefícios</th></tr>
+</thead>
+<tbody>
+<tr><td>Membros Comuns</td><td>O candidato deve ter pelo menos uma compreensão básica das crenças da facção e fazer uma pequena doação ou prestar um serviço à facção.</td><td>O Aventureiro conseguirá automaticamente encontrar tutores para quaisquer perícias que o culto ensine. Ele ainda deve pagar as taxas normais por esses serviços.</td></tr>
+<tr><td>Membros Iniciados</td><td>Os candidatos serão testados para determinar seu conhecimento da facção, sua sinceridade ao entrar e até sua reputação atual. O Aventureiro deve conhecer cinco das perícias da facção. Membros iniciados também podem ser obrigados a doar parte de sua renda à facção.</td><td>Além de todos os benefícios desfrutados pelos Membros Comuns, o Membro Iniciado terá acesso automático a feitiços de Magia Comum (apenas os ensinados por seu culto). Membros Devotos pagam metade do preço normal para aprender perícias da facção.<br /><br />Se um Aventureiro for Membro Iniciado de uma facção, ele geralmente será considerado Membro Comum de todas as facções aliadas, sem ser obrigado a fazer nenhuma doação.</td></tr>
+<tr><td>Membros Fervorosos</td><td>Os candidatos devem ter sido Membros Iniciados da facção por pelo menos dois anos e devem ter pelo menos cinco perícias da facção com no mínimo 50%. Um presente valioso deve ser dado à facção, de acordo com seus preceitos e seu status. Por exemplo, em uma guilda, o Membro Fervoroso deve concluir uma obra-prima e apresentá-la aos mestres; em uma ordem marcial, o aspirante a cavaleiro deve completar uma missão.</td><td>Membros Fervorosos podem pedir Intervenção Divina.</td></tr>
+<tr><td>Mestres</td><td>Os candidatos devem ter sido Membros Fervorosos da facção por pelo menos dois anos e devem ter pelo menos cinco perícias do culto com no mínimo 75%.</td><td>As perícias da facção são aprendidas de graça.<br /><br />Além disso, os Mestres têm à sua disposição os recursos de todos os seus seguidores, embora sejam aconselhados a não abusar da confiança dos membros da facção.</td></tr>
+<tr><td>Grão-Mestres</td><td>Os candidatos devem ter sido Mestres do culto por pelo menos três anos e devem ter pelo menos cinco perícias do culto com no mínimo 90%.</td><td>As perícias da facção são aprendidas de graça.</td></tr>
+</tbody>
+</table>
+</div>
+<h4 id="magia-comum"><a class="header" href="#magia-comum">Magia Comum</a></h4>
+<p>As facções podem oferecer Magia Comum. A gama de Magia Comum disponível pode ser muito mais ampla que seu repertório de magia Divina, Espiritual ou de Feitiçaria; ou se limitar a um punhado de feitiços que a facção considere especialmente úteis. Portanto, não é incomum ver uma facção listada como fornecendo ‘Todos’ os feitiços de Magia Comum – o que significa todos os feitiços encontrados no capítulo Magia Comum. Da mesma forma, algumas facções podem fornecer apenas uma lista de feitiços nomeados – ou podem ter feitiços especiais de Magia Comum que elas mesmas desenvolveram.</p>
+<h4 id="magia-divina"><a class="header" href="#magia-divina">Magia Divina</a></h4>
+<p>O deus que uma facção adora determina que Magia Divina é oferecida. De um deus da guerra, por exemplo, pode-se esperar que tenha feitiços Divinos relacionados ao combate e à batalha; enquanto de uma deusa da fertilidade pode-se esperar que tenha feitiços relacionados à cura e ao crescimento. Mais uma vez, não há regras rígidas aqui, salvo a descrição do culto e a natureza da divindade.</p>
+<p>O número de feitiços Divinos que um culto oferece depende do tamanho e da posição do culto. No entanto, a maioria dos cultos oferecerá cerca de quatro ou cinco feitiços Divinos a Membros Devotos ou superiores.</p>
+<h4 id="feitiçaria"><a class="header" href="#feitiçaria">Feitiçaria</a></h4>
+<p>As ordens que seguem uma tradição de feitiçaria podem ter um ideal ou uma filosofia como foco da veneração, ou um determinado deus, semideus ou santo. Os feitiços de Feitiçaria oferecidos são conhecidos coletivamente como um grimório, e os membros da ordem têm acesso ao grimório ou aos grimórios da ordem, como descrito no capítulo Feitiçaria.</p>
+<h4 id="perícias-da-facção"><a class="header" href="#perícias-da-facção">Perícias da Facção</a></h4>
+<p>Estas são as perícias dominadas pelo culto e consideradas importantes para ele. O treinamento nessas perícias é mais ou menos garantido, já que os membros da facção conseguem encontrar acesso a um professor por meio de um templo, academia, escola, santuário ou de contatos da facção. As perícias da facção geralmente são treinadas com desconto e, se for assim, isso será mencionado na descrição da facção.</p>
+<p>Além disso, aumentar a competência nas perícias da facção geralmente é obrigatório para que os Aventureiros progridam de um posto para o próximo. Assim, ao considerar o treinamento e o gasto de Testes de Experiência, os Aventureiros precisam levar em conta e então equilibrar os requisitos de avanço da facção.</p>
+<h2 id="exemplos-de-cultos"><a class="header" href="#exemplos-de-cultos">Exemplos de Cultos</a></h2>
+<p>Três cultos são apresentados aqui como exemplos.</p>
+<h3 id="o-culto-do-trovejante-culto-divino"><a class="header" href="#o-culto-do-trovejante-culto-divino">O Culto do Trovejante (Culto Divino)</a></h3>
+<p>O deus guerreiro das tribos da floresta é o Trovejante, que sacode os galhos e repele a escuridão. As tribos da floresta aprenderam a adorar o Trovejante e o resto de seu panteão com os bárbaros navegadores do norte; nas montanhas do norte, o Trovejante é associado a um martelo de ferro mágico, mas as tribos da floresta têm poucos ferreiros. Em seus ritos, portanto, a arma sagrada do Trovejante é a lança, que simboliza seus raios celestiais.</p>
+<p>Os guerreiros do Trovejante têm o dever de honra de defender a tribo e caçar monstros. As tempestades são seu momento sagrado, e batalhas ou cerimônias conduzidas em meio ao trovão e à chuva uivante são especialmente abençoadas.</p>
+<p><strong>Magia Divina:</strong> Bênção (qualquer Perícia do Culto), Canalizar Força, Escudo, Estrondo do Trovão, Relâmpago.</p>
+<h4 id="membros-oficiantes-e-postos"><a class="header" href="#membros-oficiantes-e-postos">Membros, Oficiantes e Postos</a></h4>
+<h5 id="membros-leigos"><a class="header" href="#membros-leigos">Membros Leigos</a></h5>
+<p>Membros Leigos são todos aqueles que apoiam os guerreiros e estão dispostos a oferecer adoração nos santuários do Trovejante.</p>
+<h5 id="iniciados"><a class="header" href="#iniciados">Iniciados</a></h5>
+<p>Os Iniciados devem ter cinco perícias do culto com um mínimo de 30%. Todos eles devem dedicar pelo menos 1 de POD a seu Pacto com o Trovejante.</p>
+<h5 id="acólitos"><a class="header" href="#acólitos">Acólitos</a></h5>
+<p>Os Acólitos do Trovejante são guerreiros veteranos e protetores da tribo. Os Acólitos devem ter matado um inimigo da tribo e ter cinco perícias do culto com no mínimo 50%, dedicando pelo menos 3 de POD a seu Pacto com o Trovejante. A perícia Pacto também deve ter um mínimo de 50%.</p>
+<h5 id="sacerdotes"><a class="header" href="#sacerdotes">Sacerdotes</a></h5>
+<p>Os Sacerdotes do culto supervisionam as cerimônias e mantêm o fogo sagrado do Trovejante. Eles também devem dedicar pelo menos 5 de POD a seu Pacto com o Trovejante. Cinco perícias do culto devem ter 80% ou mais, e a perícia Pacto também deve ter 80% ou mais. Como heróis do culto, espera-se que eles desafiem todos os inimigos do Trovejante onde quer que sejam encontrados.</p>
+<h5 id="sumos-sacerdotes"><a class="header" href="#sumos-sacerdotes">Sumos Sacerdotes</a></h5>
+<p>Os Sumos Sacerdotes recebem o dom da profecia e podem ouvir o futuro nas palavras do trovão. Eles devem dedicar pelo menos 7 de POD a seu pacto e ter cinco perícias do culto, incluindo Pacto, com 100%. Só pode haver três Sumos Sacerdotes por vez.</p>
+<h4 id="perícias-do-culto"><a class="header" href="#perícias-do-culto">Perícias do Culto</a></h4>
+<p>O culto oferece treinamento nas seguintes perícias. Pacto é obrigatória como uma das cinco perícias para entrar no culto e avançar nele: <em>Acrobacia, Atletismo, Esquiva, Magia Comum, Pacto (O Trovejante), Percepção, Resiliência, qualquer estilo de Lança.</em></p>
+<h3 id="ordem-da-serpente-negra-ordem-de-feitiçaria"><a class="header" href="#ordem-da-serpente-negra-ordem-de-feitiçaria">Ordem da Serpente Negra (Ordem de Feitiçaria)</a></h3>
+<p>A Ordem da Serpente Negra segue os ensinamentos de Menakhem Ka, o semideus insano do Zigurate do Eclipse. Seu desejo de se tornar um verdadeiro deus foi articulado em seu grimório blasfemo antes que ele partisse para as profundezas do grande deserto.</p>
+<p>Desde então, a ordem cresceu a partir dos oito discípulos originais e agora conta com cerca de 800 ávidos aspirantes a deuses, que buscam derrubar a ordem estabelecida onde quer que fundem uma de suas escolas heréticas.</p>
+<h4 id="magia"><a class="header" href="#magia">Magia</a></h4>
+<p><strong>Magia Comum:</strong> Dardo Veloz, Mobilidade e Ruptura</p>
+<p><strong>Feitiçaria (Grimório da Serpente Negra):</strong> Animar (Areia), Dominar (Serpente), Metamorfosear (Humano) em (Serpente), Moldar/Fixar (Areia).</p>
+<p><strong>Habilidades Heroicas:</strong> Imunidade a Veneno; Reencarnar como Cobra Negra.</p>
+<h4 id="membros"><a class="header" href="#membros">Membros</a></h4>
+<h5 id="noviço"><a class="header" href="#noviço">Noviço</a></h5>
+<p>Os Noviços devem se deixar picar por uma das temidas Mambas-cinzentas da ordem. Aqueles que sobrevivem têm sua entrada permitida!</p>
+<h5 id="aprendiz"><a class="header" href="#aprendiz">Aprendiz</a></h5>
+<p>Os Aprendizes devem ter cinco das perícias da ordem com no mínimo 30% e devem ter matado pelo menos um inimigo do culto usando veneno ou um dos feitiços de Feitiçaria do culto.</p>
+<h5 id="adepto"><a class="header" href="#adepto">Adepto</a></h5>
+<p>Os Adeptos devem ter cinco das perícias da ordem com no mínimo 50% e a Habilidade Heroica Imunidade a Veneno.</p>
+<h5 id="mago"><a class="header" href="#mago">Mago</a></h5>
+<p>Os Magos da ordem devem ter cinco das perícias da ordem com 75% e o Segredo da Reencarnação da Cobra Negra.</p>
+<h4 id="perícias-da-ordem"><a class="header" href="#perícias-da-ordem">Perícias da Ordem</a></h4>
+<p>A ordem oferece treinamento em: Feitiçaria (Grimório da Serpente Negra), Furtividade, Manipulação, Ofício (Veneno), Resiliência, qualquer estilo de Adaga e qualquer estilo de Arco.</p>
+<h2 id="guilda-dos-assassinos"><a class="header" href="#guilda-dos-assassinos">Guilda dos Assassinos</a></h2>
+<p>Desça uma certa rua em uma certa cidade do deserto e bata na porta branca. Um velho o receberá, lhe oferecerá chá de hortelã e conversará com você por um tempo. Conte-lhe suas mágoas e seus problemas e descreva-lhe certos indivíduos que lhe causaram aflição. Ele o ouvirá sem dizer nada, talvez até pareça dormir, mas, quando você se levantar para sair, o velho lhe entregará uma pedrinha. Se ela for preta, então nada mais acontecerá; mas, se for branca, aqueles indivíduos incômodos morrerão – e o velho o encontrará, algum dia, e exigirá o pagamento por essas mortes.</p>
+<p>A Guilda dos Assassinos não é um bando de capangas contratados ou de homicidas. Eles são os que ajustam a balança da vida, pesando as virtudes de um homem contra as de outro. A cidade ficaria melhor se o jovem príncipe governasse no lugar do velho rei? Qual sacerdotisa deveria liderar o templo? Eles só matam se sua vítima merecer a morte de acordo com sua metodologia enigmática.</p>
+<p>Nos postos mais baixos da guilda, os Assassinos estão dispostos a empregar ladrões, patifes e Aventureiros como assassinos; no entanto, apenas aqueles dedicados à causa da morte podem ascender aos postos mais altos.</p>
+<p><strong>Magia Comum:</strong> Coordenação, Dádiva da Noite Duradoura, Detectar Inimigo, Fala Mental, Mão da Morte, Manto do Bandido</p>
+<p><strong>Habilidades Heroicas:</strong> Correr pelas Paredes, Corte Decepador, Mira Infalível</p>
+<h4 id="membros-1"><a class="header" href="#membros-1">Membros</a></h4>
+<h5 id="noviço-1"><a class="header" href="#noviço-1">Noviço</a></h5>
+<p>Os Noviços devem matar um alvo da guilda sem questionar nem hesitar.</p>
+<h5 id="aprendiz-1"><a class="header" href="#aprendiz-1">Aprendiz</a></h5>
+<p>Os Aprendizes devem ter cinco das perícias da guilda com no mínimo 30% e devem se colocar à disposição para uma missão por ano.</p>
+<h5 id="oficiais"><a class="header" href="#oficiais">Oficiais</a></h5>
+<p>Os Oficiais assassinos devem ter cinco das perícias da guilda com no mínimo 50%. Eles devem estar disponíveis para uma missão a cada três meses.</p>
+<h5 id="mestres"><a class="header" href="#mestres">Mestres</a></h5>
+<p>Os Mestres Assassinos devem ter cinco das perícias da guilda com 75% e pelo menos uma das três Habilidades Heroicas ensinadas pela guilda. Eles devem passar pelo menos seis meses do ano residindo em uma das fortalezas secretas da guilda.</p>
+<h5 id="grão-mestre"><a class="header" href="#grão-mestre">Grão-Mestre</a></h5>
+<p>O Grão-Mestre deve ter pelo menos cinco das perícias da guilda com 90% e obter todas as três Habilidades Heroicas. O Grão-Mestre mora na sede da guilda.</p>
+<h4 id="perícias-da-guilda"><a class="header" href="#perícias-da-guilda">Perícias da Guilda</a></h4>
+<p>A guilda oferece treinamento em: Feitiçaria (Grimório da Serpente Negra), Furtividade, Manipulação, Ofício (Veneno), Resiliência, qualquer estilo de Adaga e qualquer estilo de Arco.</p>
+<blockquote>
+<h4 id="a-saga-de-alaric--o-culto-do-trovejante"><a class="header" href="#a-saga-de-alaric--o-culto-do-trovejante">A Saga de Alaric – O Culto do Trovejante</a></h4>
+<p>Alaric vive na Mata do Crepúsculo, em meio a tribos bárbaras.</p>
+<p>Aos 21 anos, espera-se que todos os guerreiros da tribo se tornem iniciados do culto do Trovejante, e Alaric não é exceção. Em seu 21º aniversário, ele é levado ao santuário mais sagrado da tribo, onde deve passar por certos rituais de prova – de sua coragem, de sua magia e de sua compreensão do Trovejante.</p>
+<p>As perícias do culto são luta com Lança, Saber (O Trovejante), Esquiva, Percepção e Magia Comum. Alaric tem cada uma dessas perícias com mais de 30% e, assim, passa nas provas que envolvem suas perícias.</p>
+<p>Em seguida vem seu compromisso com o culto: ele é selado quando Alaric estabelece um Pacto com o Trovejante. Em uma cerimônia profundamente mística, Alaric é provado com fogo e palavras e, no ato final, sobe a colina nua acima do santuário para ficar de pé e se deleitar com a força total de uma tempestade que se aproxima. Esse rito cria o Pacto (O Trovejante), e o jogador de Alaric o anota em sua ficha de personagem. Alaric dedica 4 de POD ao Pacto, o que torna seu Pacto (O Trovejante) 14% (CAR + 4 de POD dedicado). Ele agora é um iniciado do culto e está vinculado a seus ensinamentos.</p>
+<p>Os benefícios que Alaric obtém de seu culto são os seguintes:</p>
+<ul>
+<li>Alaric pode aprender os feitiços de Magia Divina do culto e lançá-los com Saber (O Trovejante) 52%. A Magnitude inerente de qualquer feitiço Divino que ele lançar é igual a seu Pacto dividido por 10 e arredondado para cima, portanto os feitiços Divinos de Alaric terão Magnitude 2. À medida que seu Pacto se aprofundar, aumentará também a potência de sua Magia Divina. Ele também pode orar por até quatro feitiços Divinos – a quantidade de POD que dedicou. Alaric aprende, por meio de sua iniciação e de seu progresso posterior no culto, Relâmpago, Escudo, Bênção (Lança e Escudo) e Canalizar Força.</li>
+<li>Ele pode obter acesso a treinamento nas perícias do culto a um custo muito reduzido, com professores dedicados. O culto também se especializa em vários feitiços de Magia Comum, que, mais uma vez, Alaric pode aprender a um custo reduzido e com professores dedicados.</li>
+<li>O mais importante é que Alaric tem por trás de si o apoio de todo o culto. Como Iniciado, espera-se que ele trabalhe longa e arduamente pelo culto, mas, em troca, ele poderá recorrer a colegas e companheiros de culto em busca de ajuda ou conselhos. Além disso, a iniciação no culto marca Alaric como um guerreiro dentro da tribo, e esse é um momento de grande orgulho para o jovem Aventureiro.</li>
+</ul>
+</blockquote>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../pt-BR/10_Feitiçaria.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../pt-BR/12_Heroic_Abilities.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../pt-BR/10_Feitiçaria.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../pt-BR/12_Heroic_Abilities.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>

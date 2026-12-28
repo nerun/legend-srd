@@ -1,0 +1,571 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR" class="rust sidebar-visible" dir="ltr">
+    <head>
+        <!-- Book generated using mdBook -->
+        <meta charset="UTF-8">
+        <title>✅ Magia Divina - Legend SRD</title>
+
+
+        <!-- Custom HTML head -->
+
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#ffffff">
+
+        <link rel="shortcut icon" href="../favicon-ff59890b.png">
+        <link rel="stylesheet" href="../css/variables-8adf115d.css">
+        <link rel="stylesheet" href="../css/general-e96d0476.css">
+        <link rel="stylesheet" href="../css/chrome-d279d366.css">
+        <link rel="stylesheet" href="../css/print-9e4910d8.css" media="print">
+
+        <!-- Fonts -->
+        <link rel="stylesheet" href="../fonts/fonts-9644e21d.css">
+
+        <!-- Highlight.js Stylesheets -->
+        <link rel="stylesheet" id="mdbook-highlight-css" href="../highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="../tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="../ayu-highlight-3fdfc3ac.css">
+
+        <!-- Custom theme stylesheets -->
+        <link rel="stylesheet" href="../custom-a18d898f.css">
+
+        <!-- MathJax -->
+        <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+
+        <!-- Provide site root and default themes to javascript -->
+        <script>
+            const path_to_root = "../";
+            const default_light_theme = "rust";
+            const default_dark_theme = "rust";
+            window.path_to_searchindex_js = "../searchindex-ae26086c.js";
+        </script>
+        <!-- Start loading toc.js asap -->
+        <script src="../toc-75b819f6.js"></script>
+    </head>
+    <body>
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
+        <!-- Work around some values being stored in localStorage wrapped in quotes -->
+        <script>
+            try {
+                let theme = localStorage.getItem('mdbook-theme');
+                let sidebar = localStorage.getItem('mdbook-sidebar');
+
+                if (theme.startsWith('"') && theme.endsWith('"')) {
+                    localStorage.setItem('mdbook-theme', theme.slice(1, theme.length - 1));
+                }
+
+                if (sidebar.startsWith('"') && sidebar.endsWith('"')) {
+                    localStorage.setItem('mdbook-sidebar', sidebar.slice(1, sidebar.length - 1));
+                }
+            } catch (e) { }
+        </script>
+
+        <!-- Set the theme before any content is loaded, prevents flash -->
+        <script>
+            const default_theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? default_dark_theme : default_light_theme;
+            let theme;
+            try { theme = localStorage.getItem('mdbook-theme'); } catch(e) { }
+            if (theme === null || theme === undefined) { theme = default_theme; }
+            const html = document.documentElement;
+            html.classList.remove('rust')
+            html.classList.add(theme);
+            html.classList.add("js");
+        </script>
+
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
+
+        <!-- Hide / unhide sidebar before it is displayed -->
+        <script>
+            let sidebar = null;
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
+            if (document.body.clientWidth >= 1080) {
+                try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
+                sidebar = sidebar || 'visible';
+            } else {
+                sidebar = 'hidden';
+                sidebar_toggle.checked = false;
+            }
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
+        </script>
+
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
+            <!-- populated by js -->
+            <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
+            <noscript>
+                <iframe class="sidebar-iframe-outer" src="../toc.html"></iframe>
+            </noscript>
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
+                <div class="sidebar-resize-indicator"></div>
+            </div>
+        </nav>
+
+        <div id="mdbook-page-wrapper" class="page-wrapper">
+
+            <div class="page">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
+                    <div class="left-buttons">
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
+                        </label>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
+                        </button>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
+                        </ul>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
+                        </button>
+                    </div>
+
+                    <h1 class="menu-title">Legend SRD</h1>
+
+                    <div class="right-buttons">
+                        <a href="../print.html" title="Print this book" aria-label="Print this book">
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
+                        </a>
+                        <a href="https://github.com/nerun/legend-srd" title="Git repository" aria-label="Git repository">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
+                    </form>
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
+                <script>
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
+                        link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
+                    });
+                </script>
+
+                <div id="mdbook-content" class="content">
+                    <main>
+                        <h1 id="9-magia-divina"><a class="header" href="#9-magia-divina">9. Magia Divina</a></h1>
+<p>Enquanto a Magia Comum está diretamente disponível aos Aventureiros, a Magia Divina não está. A Magia Divina é concedida pelos deuses e geralmente só está disponível por meio da participação em um culto – e, mesmo assim, apenas para os membros do culto que tenham alcançado uma posição apropriada dentro dele. Membros Leigos de um culto – aqueles que seguem os preceitos do culto e em geral aderem à fé, mas não assumem nenhum compromisso formal com ela – não têm acesso à Magia Divina. Iniciados e postos superiores – aqueles que optaram por servir diretamente ao culto e a seu deus – têm acesso à Magia Divina, e os feitiços Divinos muitas vezes são um atrativo grande o bastante para garantir essa profundidade de compromisso.</p>
+<h2 id="como-a-magia-divina-funciona"><a class="header" href="#como-a-magia-divina-funciona">Como a Magia Divina Funciona</a></h2>
+<p>A Magia Divina tem uma série de particularidades essenciais que a separam dos outros tipos de magia:</p>
+<p>Os feitiços oferecidos refletem o deus. Ao contrário de outras formas de magia, em que o Aventureiro pode procurar quaisquer feitiços que desejar, a Magia Divina está inextricavelmente ligada ao deus de que provém. Por maior que seja sua fé, uma sacerdotisa da Rainha da Lua nunca será capaz de lançar uma rajada de fogo, já que sua patrona divina não tem autoridade sobre o fogo.</p>
+<p>Os feitiços Divinos são significativamente mais poderosos que os feitiços de Magia Comum, pois não é preciso nenhum Ponto de Magia para lançá-los; em vez disso, eles são canalizados diretamente do deus. No entanto, a quantidade e a força da Magia Divina que qualquer Aventureiro pode usar dependem de quão profunda é a relação que esse Aventureiro cultivou com seu deus, por meio da dedicação de POD e do aumento do pacto com a divindade.</p>
+<p>A Magia Divina depende de duas perícias: a perícia Pacto, que reflete a força e a profundidade da relação divina e é usada tanto para obter quanto para recuperar feitiços; e Saber (Teologia Específica), para lançar o feitiço.</p>
+<h3 id="pacto-carpod-dedicado"><a class="header" href="#pacto-carpod-dedicado">Pacto (CAR+POD Dedicado)</a></h3>
+<p>Em essência, um Pacto é um compromisso de servir a um deus devotando-lhe a própria alma por meio da adoração. A realização de um Pacto é representada pela <em>dedicação</em> de um ou mais pontos de POD ao deus. O Aventureiro ainda possui o POD para calcular perícias, mas é o deus quem colhe os Pontos de Magia do POD dedicado.</p>
+<p>Fazer um Pacto é simples: o Aventureiro, no momento da iniciação no culto, declara quantos pontos de POD pretende dedicar ao Pacto. Ele deve dedicar um mínimo de um ponto e um máximo de um quarto de seu POD disponível. O POD dedicado então forma a base de sua perícia Pacto.</p>
+<p>Um Aventureiro pode ser iniciado em mais de um culto e, assim, ter várias perícias Pacto simultâneas.</p>
+<p>Os Pontos de Magia disponíveis para o Aventureiro são limitados à quantidade de seu POD <em>não dedicado</em>. Assim, um Aventureiro com POD 12 que dedique 7 pontos a seu culto teria apenas 5 Pontos de Magia disponíveis para usar em outras coisas. Uma vez que um ponto de POD tenha sido dedicado a um culto, ele não pode ser usado para nenhum outro Pacto <em>até que se renuncie à participação naquele culto</em>. Assim, um seguidor do Deus do Trovão com POD 10 poderia dedicar seis pontos ao culto do Trovejante, mas isso deixaria apenas mais quatro pontos para dedicar a outro culto. Deixar um culto reduz a zero a perícia Pacto relacionada e impede o Aventureiro de usar qualquer Magia Divina daquele deus – mas libera o POD anteriormente dedicado àquele Pacto.</p>
+<p>O POD dedicado forma a base de uma ‘reserva’ de pontos usada para alimentar os feitiços de Magia Divina. <em>Por exemplo, um sacerdote com 4 de POD dedicados a seu deus tem 4 de POD para investir em feitiços Divinos.</em></p>
+<p>O valor inicial da perícia Pacto é igual a CAR + POD Dedicado. Como qualquer outra perícia, ela pode ser desenvolvida gastando Testes de Experiência, melhorando a Característica CAR ou dedicando mais POD. O Pacto também pode ser aumentado de outras maneiras, como demonstra a tabela Melhoria do Pacto, a seguir. Quanto maior a perícia Pacto, mais dedicado é o seguidor. Ela não é uma medida do quanto um Aventureiro sabe sobre o culto ou o deus; isso ainda é medido pela perícia Saber (Teologia Específica).</p>
+<h4 id="vários-pactos"><a class="header" href="#vários-pactos">Vários Pactos</a></h4>
+<p>Aventureiros podem entrar em mais de um culto, estabelecendo assim mais de um Pacto com uma divindade – desde que os diferentes cultos sejam compatíveis (sendo aliados de alguma forma ou um subculto de uma organização maior). A única restrição a participar de vários cultos é a quantidade de POD que o Aventureiro está disposto ou é capaz de devotar a cada Pacto: um Pacto sempre exige a dedicação de pelo menos um ponto de POD.</p>
+<h5 id="melhoria-do-pacto"><a class="header" href="#melhoria-do-pacto">Melhoria do Pacto</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Circunstância</th><th>Melhoria do Pacto</th></tr>
+</thead>
+<tbody>
+<tr><td>Empreender e completar uma grande missão para seu deus ou culto.</td><td>1D10+1</td></tr>
+<tr><td>Empreender uma grande missão malsucedida.</td><td>1D6</td></tr>
+<tr><td>Empreender uma missão menor bem-sucedida para seu deus ou culto.</td><td>1D4+1</td></tr>
+<tr><td>Empreender uma missão menor malsucedida para seu deus ou culto.</td><td>1D2</td></tr>
+<tr><td>Dedicar mais POD ao Pacto.</td><td>1 por ponto de POD dedicado</td></tr>
+<tr><td>Imitar o comportamento de seu deus em circunstâncias extremas.</td><td>1 ponto por ocasião</td></tr>
+</tbody>
+</table>
+</div>
+<p>Essas melhorias são adicionais a quaisquer Testes de Experiência que um Aventureiro queira usar para desenvolver a relação com seu deus.</p>
+<p>À medida que o Pacto aumenta, aumenta também a propensão a agir da maneira ou das maneiras como age o deus ou o foco da veneração. <em>Quanto maior o Pacto, mais parecido com o deus, ou objeto de veneração, o personagem se torna</em>. Assim, seu caráter, seus julgamentos, seus feitos e suas ações refletem os de seu deus, porque o personagem está, em essência, ficando cada vez mais parecido com seu deus. Esse tipo de comportamento exige interpretação para ser eficaz, e os Mestres devem ficar atentos a situações em que a força do Pacto se imporá nas ações de um Aventureiro. Aventureiros podem, à medida que seu Pacto aumenta, passar por mudanças completas de personalidade como resultado, embora as circunstâncias em que isso acontece fiquem a critério do Mestre.</p>
+<h3 id="missões"><a class="header" href="#missões">Missões</a></h3>
+<p>Os deuses exigem serviço de seus seguidores, na forma de missões. A natureza e o alcance da missão variam de divindade para divindade. Um servo do Trovejante, por exemplo, pode ser enviado para matar um terrível verme do gelo que habita o topo de uma montanha distante. Aqueles que adoram o Verde podem ser encarregados de levar água às terras desérticas, para que elas floresçam com nova vida. A maioria das missões envolve promover os objetivos do deus, proteger outros adoradores, reunir novos seguidores ou frustrar inimigos. Nem toda missão envolve viagem ou aventura; o deus do conhecimento pode exigir que um suplicante resolva um antigo enigma ou obtenha uma cópia de um livro perdido de sabedoria secreta.</p>
+<p>Muitos cultos têm rituais ou ciclos míticos que devem ser encenados repetidas vezes como missões menores. Por exemplo, para avançar no culto do Trovejante, Alaric deve entrar nos fossos subterrâneos do Vale das Tempestades e abrir caminho lutando contra os homens-serpente que lá habitam até encontrar o Grande Gongo Verde e fazê-lo soar. Completar essa missão menor aumenta seu Pacto em 1D4+1%. Todo aspirante a seguidor do Trovejante na tribo de Alaric empreende essa missão.</p>
+<p>Em contraste, toda grande missão é única e extremamente perigosa. Grandes missões não reencenam velhos e gastos mitos antigos – elas forjam novas e audazes lendas!</p>
+<h4 id="limites-do-pod-dedicado"><a class="header" href="#limites-do-pod-dedicado">Limites do POD Dedicado</a></h4>
+<p>A quantidade de POD que pode ser dedicada a um determinado Pacto depende do posto e do próprio culto. Alguns cultos terão uma dedicação mínima, mas todos os cultos têm uma dedicação máxima, baseada no posto. O capítulo Guildas, Facções e Cultos fornece mais detalhes sobre os diferentes postos.</p>
+<ul>
+<li>Membro Leigo (Nível 0) – Nenhum POD Dedicado</li>
+<li>Iniciado (Nível 1) – ¼ do POD</li>
+<li>Acólito (Nível 2) – ½ do POD</li>
+<li>Sacerdote (Nível 3) – ¾ do POD</li>
+<li>Sumo Sacerdote (Nível 4) – Todo o POD</li>
+</ul>
+<h3 id="saber-teologia-específica-int-x2"><a class="header" href="#saber-teologia-específica-int-x2">Saber (Teologia Específica) (INT x2)</a></h3>
+<p>Uma perícia de teologia específica está associada a cada deus. Assim, Saber (O Trovejante) existe separadamente de Saber (Deusa da Lua). A perícia é usada de duas maneiras: primeiro, como uma medida do conhecimento que o Aventureiro tem dos mitos, aspectos, comportamento e assim por diante do deus e dos rituais, cerimônias e práticas associados ao culto do deus. Em segundo lugar, Saber (Teologia Específica) é usada como o teste de perícia para lançar com sucesso quaisquer feitiços Divinos associados ao deus. Assim, um Aventureiro com Saber (O Trovejante) 60% tem uma chance de 60% de lançar qualquer um dos feitiços Divinos que obteve por sua adoração ao Deus do Trovão.</p>
+<p>Se uma divindade fizer parte de um panteão maior, então o Aventureiro compreende o Saber dos deuses associados ao panteão com metade de seu valor de Saber (Teologia Específica), mas não pode usar isso para lançar feitiços Divinos. Cultos panteístas frequentemente ensinam os feitiços de um deus membro aos membros de um culto aliado e, onde isso for permitido, o Aventureiro usa seu Saber (Teologia Específica) completo para lançar os feitiços.</p>
+<h3 id="lançando-magia-divina"><a class="header" href="#lançando-magia-divina">Lançando Magia Divina</a></h3>
+<p>O adorador ora pelos feitiços de Magia Divina antes que eles possam ser invocados. Cada feitiço Divino ocupa um único ponto de <em>POD Dedicado</em> para ser armazenado. No entanto, os feitiços Divinos não custam nenhum Ponto de Magia quando lançados, já que o conjurador está canalizando o poder de seu deus e não está alimentando o feitiço com suas próprias reservas mágicas pessoais.</p>
+<blockquote>
+<h4 id="a-saga-de-alaric"><a class="header" href="#a-saga-de-alaric">A Saga de Alaric</a></h4>
+<p><em>Alaric se tornou um Iniciado do Trovejante, um culto fortemente representado em sua própria comunidade.</em></p>
+<p><em>Ao se tornar um Iniciado, Alaric dedicou 4 de POD ao Pacto, o que lhe dá Pacto (O Trovejante) 14%. Seu POD, para fins de Pontos de Magia disponíveis, é reduzido de 14 para 10, mas isso também significa que Alaric tem quatro pontos que podem ser dedicados à Magia Divina do Deus do Trovão.</em></p>
+<p><em>Alaric também tem Saber (O Trovejante) 52%. A perícia significa que quaisquer feitiços de Magia Divina que Alaric obtenha como iniciado do culto são lançados com 52%. Também significa que Alaric conhece o saber do culto associado, o do Pai das Runas, com 26%, porque o Trovejante e o Pai das Runas são filho e pai no mesmo panteão. No entanto, Alaric não pode lançar nenhum feitiço Divino do Pai das Runas, a menos que lhe seja ensinado como parte de rituais de cultos aliados. Se ele obtiver algum feitiço de um culto aliado, então ele funcionará com 52%, sua porcentagem de Saber (O Trovejante).</em></p>
+<p><em>Assim, neste ponto de sua vida, a compreensão que Alaric tem do Trovejante é razoavelmente forte, já que ele passou a maior parte da vida exposto a seus rituais e práticas. No entanto, sua relação direta com o Trovejante, representada por seu Pacto, ainda é muito fraca. Alaric acaba de iniciar a estrada da devoção a seu deus e precisará fortalecer e aprofundar seu Pacto com o tempo.</em></p>
+</blockquote>
+<p>Como medida da fé do adorador, quando um feitiço Divino é lançado, ele possui uma Magnitude inerente igual a um décimo da perícia Pacto do conjurador. Sacerdotes e Sumos Sacerdotes são capazes de canalizar tanto do poder de seu deus que seus feitiços são excepcionalmente difíceis de bloquear ou dissipar.</p>
+<p>O mesmo feitiço Divino pode ser aprendido várias vezes.</p>
+<p>Para lançar o feitiço, o Aventureiro deve ter sucesso em um teste de seu Saber (Teologia Específica). Anote o resultado da jogada.</p>
+<p><strong>Sucesso Crítico:</strong> O feitiço é lançado e pode ser lançado novamente. Ele não fica indisponível.</p>
+<p><strong>Sucesso:</strong> O feitiço é lançado com sucesso e então fica indisponível até que o Aventureiro possa recuperá-lo, conforme seu posto no culto (veja a seção Recuperando Feitiços Divinos).</p>
+<p><strong>Falha:</strong> O feitiço não funciona, mas o Aventureiro pode tentar lançá-lo novamente mais tarde.</p>
+<p><strong>Falha Crítica:</strong> O feitiço não funciona e também fica indisponível até que o Aventureiro possa recuperá-lo, conforme seu posto no culto (veja a seção Recuperando Feitiços Divinos).</p>
+<p>Quando um feitiço fica indisponível, ele não é esquecido; acontece apenas que o Aventureiro não pode canalizar o poder de seu deus por meio daquele feitiço novamente até que tenha reconquistado com sucesso a confiança contínua do deus em sua relação.</p>
+<h4 id="recuperando-feitiços-divinos"><a class="header" href="#recuperando-feitiços-divinos">Recuperando Feitiços Divinos</a></h4>
+<p>Dependendo do posto no culto, um feitiço pode ser recuperado com um teste bem-sucedido de Pacto, o que mostra que o Aventureiro restabeleceu sua fé com o deus e é capaz de canalizar mais uma vez o poder daquele deus por meio do feitiço Divino.</p>
+<blockquote>
+<h4 id="a-saga-de-alaric-1"><a class="header" href="#a-saga-de-alaric-1">A Saga de Alaric</a></h4>
+<p><em>Como iniciado do Trovejante, Alaric aprende Relâmpago, Bênção (Lança e Escudo), Escudo e Canalizar Força. Isso ocupa todos os seus 4 pontos de POD Dedicado para armazenar. Os feitiços são lançados com o Saber (O Trovejante) de Alaric, de 52%. Seu Pacto (O Trovejante) de 14% rege a Magnitude de todos os feitiços Divinos que ele pode lançar: com um décimo de seu Pacto, arredondado para cima, cada um de seus quatro feitiços Divinos pode ser lançado com Magnitude 2 (14/10 = 1,4, arredondado para 2).</em></p>
+<p><em>Durante uma aventura, Alaric lança Escudo com sucesso. Como o feitiço foi um sucesso comum, ele não pode usá-lo novamente até que tenha voltado a um santuário do Trovejante e tido sucesso em um teste de Pacto com 14% ou menos.</em></p>
+<p><em>Mais tarde, na mesma aventura, Alaric obtém um sucesso crítico ao lançar Canalizar Força. Isso significa que ele pode usar Canalizar Força novamente sem ter de tentar um teste de Pacto para restabelecer sua relação com o Trovejante. Ele é forçado a lançar Canalizar Força mais uma vez, mas desta vez obtém uma falha crítica na tentativa; não só o feitiço não funciona, como esse nível de falha põe o feitiço fora do alcance de Alaric até que ele possa voltar a um santuário e tentar um teste de Pacto para recuperá-lo.</em></p>
+</blockquote>
+<p><strong>Membros Leigos</strong> – Sem acesso a feitiços Divinos.</p>
+<p><strong>Iniciados</strong> – Podem fazer um teste para recuperar um feitiço Divino no dia seguinte ao seu uso, mas devem voltar a um santuário ou templo para orar pelo feitiço. A recuperação exige um teste bem-sucedido de Pacto; uma falha exige que tentem novamente no dia seguinte.</p>
+<p><strong>Acólitos</strong> – Podem fazer um teste para recuperar um feitiço Divino no dia seguinte ao seu uso; no entanto, se o teste falhar, devem voltar a um santuário ou templo e recuperar o feitiço lá.</p>
+<p><strong>Sacerdotes/Lordes</strong> – Podem fazer um teste para recuperar um feitiço Divino uma hora depois de seu uso; no entanto, se o teste falhar, devem voltar a um santuário ou templo e recuperar o feitiço lá.</p>
+<p><strong>Sumos Sacerdotes</strong> – Podem fazer um teste para recuperar feitiços Divinos uma hora depois de seu uso; falhar no teste apenas acarreta um atraso de mais uma hora antes que possam tentar novamente, enquanto uma falha crítica significa que o feitiço deve ser recuperado em um templo.</p>
+<h4 id="dissipando-feitiços-de-magia-divina"><a class="header" href="#dissipando-feitiços-de-magia-divina">Dissipando Feitiços de Magia Divina</a></h4>
+<p>Assim como na Magia Comum, um conjurador pode dissipar qualquer feitiço ou feitiços de Magia Divina que tenha lançado com uma única Ação de Combate. Deixar de manter um feitiço de Concentração é imediato e não é uma Ação de Combate.</p>
+<p>Um Aventureiro também pode liberar voluntariamente um feitiço de Magia Divina de seu POD Dedicado. Isso liberta imediatamente o feitiço de sua psique, desfazendo sem danos o elo divino e liberando o ponto de POD Dedicado para armazenar um feitiço diferente, se desejado.</p>
+<h3 id="adquirindo-magia-divina"><a class="header" href="#adquirindo-magia-divina">Adquirindo Magia Divina</a></h3>
+<p>Aprender Magia Divina exige um sacrifício de tempo e esforço. Para adquirir um <em>novo</em> feitiço de Magia Divina, o Aventureiro deve possuir a perícia Saber (Teologia Específica) apropriada à religião a que o feitiço é pedido e ter posto suficiente dentro do culto.</p>
+<h5 id="aprendendo-um-novo-feitiço-de-magia-divina"><a class="header" href="#aprendendo-um-novo-feitiço-de-magia-divina">Aprendendo um Novo Feitiço de Magia Divina</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Posto Mínimo no Culto para o Feitiço</th><th>Templo Mínimo Exigido</th><th>Custo</th><th>Tempo de Oração</th></tr>
+</thead>
+<tbody>
+<tr><td>Iniciado</td><td>Santuário</td><td>1 Teste de Experiência</td><td>1 dia</td></tr>
+<tr><td>Acólito</td><td>Templo Menor</td><td>2 Testes de Experiência</td><td>2 dias</td></tr>
+<tr><td>Sacerdote ou Sumo Sacerdote</td><td>Templo Maior</td><td>3 Testes de Experiência</td><td>3 dias</td></tr>
+</tbody>
+</table>
+</div>
+<p>O Posto Mínimo no Culto indica o posto que o Aventureiro deve ter dentro do culto para receber acesso àquele feitiço. A Magia Divina mais poderosa é reservada àqueles que provaram sua fé e sua bravura.</p>
+<p>O Templo Mínimo Exigido representa o fato de que o personagem deve estar em um local suficientemente sagrado para que o deus em questão conceda o feitiço ao Aventureiro. Esses templos também terão Acólitos ou Sacerdotes experientes que podem ajudar o Aventureiro em suas súplicas religiosas. Uma vez aprendido o feitiço, o Aventureiro deve voltar a um templo de categoria semelhante para recuperá-lo.</p>
+<p>O Custo do feitiço é quantos Testes de Experiência são necessários para aprender um novo feitiço Divino. Uma vez ensinado, não há mais nenhum custo para recuperar o feitiço por meio da oração.</p>
+<p>Dependendo do cenário, os cultos raramente cobram um custo monetário pelo aprendizado de Magia Divina, embora às vezes imponham provas para que os adoradores se mostrem dignos de receber esses feitiços. Isso acontece pela simples razão de que qualquer um que aprenda Magia Divina de um culto já é um membro ativo, e beneficia o culto tornar mais poderosos os membros ativos.</p>
+<h2 id="propriedades-e-descrições-dos-feitiços-de-magia-divina"><a class="header" href="#propriedades-e-descrições-dos-feitiços-de-magia-divina">Propriedades e Descrições dos Feitiços de Magia Divina</a></h2>
+<p>Todo feitiço de Magia Divina é definido por uma série de propriedades que descrevem o feitiço e como ele é usado no jogo. Segue-se então uma descrição dos efeitos precisos do feitiço. Por padrão, a Magnitude de qualquer feitiço Divino é igual a um décimo do Pacto do conjurador. A menos que seja especificamente declarado em sua descrição, os feitiços Divinos levam uma Ação de Combate para ser invocados. As outras propriedades usadas pelos feitiços de Magia Divina são detalhadas aqui.</p>
+<p><strong>À Distância:</strong> Feitiços À Distância podem ser lançados sobre alvos até uma distância máxima, em metros, igual ao POD do Aventureiro x 10.</p>
+<p><strong>Área (X):</strong> O feitiço afeta todos os alvos dentro de um raio especificado em metros.</p>
+<p><strong>Concentração:</strong> Os efeitos do feitiço permanecem enquanto o Aventureiro se concentrar nele. Concentrar-se em um feitiço funciona exatamente como lançá-lo, exigindo que o conjurador continue a gesticular com os dois braços, a entoar e a ignorar distrações.</p>
+<p><strong>Duração (X):</strong> Os efeitos do feitiço permanecem pelo número de minutos indicado.</p>
+<p><strong>Instantâneo:</strong> Os efeitos do feitiço acontecem instantaneamente. O feitiço então desaparece.</p>
+<p><strong>Posto:</strong> O posto mínimo no culto para o qual o feitiço está disponível.</p>
+<p><strong>Resistir (Esquiva/Persistência/Resiliência):</strong> Os efeitos do feitiço não ocorrem automaticamente. O alvo pode fazer um Teste Oposto de Esquiva, Persistência ou Resiliência (conforme especificado pelo feitiço) para evitar totalmente o efeito do feitiço. Observe que feitiços com Resistir (Esquiva) exigem que o alvo possa usar uma Ação de Combate para se esquivar.</p>
+<p><strong>Toque:</strong> Feitiços de Toque exigem que o personagem realmente toque seu alvo para que o feitiço faça efeito. O conjurador deve permanecer em contato físico com o alvo durante todo o lançamento.</p>
+<h3 id="abençoar-colheitas"><a class="header" href="#abençoar-colheitas">Abençoar Colheitas</a></h3>
+<p>Duração Especial, Posto Sacerdote, Toque</p>
+<p>Lançado sobre terra cultivada, Abençoar Colheitas afeta um número de quilômetros quadrados igual à Magnitude do feitiço. Ele garante uma colheita se for mantido por um ano, independentemente do clima ou de outras condições. Este feitiço não pode ser recuperado nem liberado enquanto for mantido.</p>
+<h3 id="absorção"><a class="header" href="#absorção">Absorção</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço absorve feitiços recebidos que sejam dirigidos ao alvo ou a seu equipamento, convertendo sua energia mágica em Pontos de Magia, que ficam então disponíveis para o alvo. Uma vez lançada sobre alguém, a Absorção tentará absorver os efeitos de quaisquer feitiços lançados contra o alvo. Ela não terá nenhum efeito sobre feitiços que já estejam afetando um Aventureiro. Os efeitos da Absorção dependem da Magnitude relativa dela mesma e do feitiço recebido – veja a tabela Resultados da Absorção para mais detalhes. Qualquer feitiço absorvido por este feitiço é cancelado e não tem efeito.</p>
+<h5 id="resultados-da-absorção"><a class="header" href="#resultados-da-absorção">Resultados da Absorção</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>A Magnitude do Feitiço Recebido é…</th><th>Efeito</th></tr>
+</thead>
+<tbody>
+<tr><td>Igual à Magnitude da Absorção ou mais fraca que ela.</td><td>O feitiço recebido é absorvido, e a Absorção permanece.</td></tr>
+<tr><td>1 ou mais pontos mais forte que a Magnitude da Absorção.</td><td>A Absorção é eliminada, e o feitiço recebido faz efeito.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Um Aventureiro não pode acumular mais Pontos de Magia que seu POD não dedicado enquanto a Absorção estiver em efeito – os Pontos de Magia em excesso obtidos por meio da Absorção simplesmente desaparecem. Absorção é incompatível com Bloqueio Espiritual, Escudo e Reflexão.</p>
+<h3 id="afrodisíaco"><a class="header" href="#afrodisíaco">Afrodisíaco</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço aumenta a atração sexual do alvo. Quaisquer testes de Influência ou Manha que falhem, dirigidos a membros do sexo oposto (ou àqueles do mesmo sexo que achariam o alvo sexualmente atraente), são tratados como sucessos. Falhas críticas, sucessos normais e sucessos críticos não são afetados. Afrodisíaco torna todos os indivíduos do sexo oposto ao redor do alvo mais amigáveis e mais concentrados nele – o que pode ser uma coisa muito boa ou muito ruim, dependendo das circunstâncias.</p>
+<h3 id="alterar-alvo"><a class="header" href="#alterar-alvo">Alterar Alvo</a></h3>
+<p>Duração 15, Posto Iniciado, À Distância</p>
+<p>O conjurador deste feitiço tem a capacidade de redirecionar ataques à distância para longe de seu alvo pretendido. Cada ataque de projétil ou feitiço de Magnitude menor exige uma Ação de Combate para ser desviado, afastando-o de seu alvo original e lançando-o contra outra vítima à escolha do conjurador. Esse novo destinatário tem de ser um alvo viável para a origem do ataque e não pode ser a própria origem do ataque.</p>
+<h3 id="amplificar"><a class="header" href="#amplificar">Amplificar</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>O conjurador pede que seu deus reforce as habilidades mágicas do beneficiário. Enquanto o feitiço estiver em efeito, todos os lançamentos de Magia Comum com a propriedade Progressivo têm sua Magnitude aumentada pela Magnitude deste feitiço. Nenhum feitiço de Magia Comum pode ter sua Magnitude aumentada para além de 10. Esse aumento de Magnitude não custa ao beneficiário mais Pontos de Magia que o normal.</p>
+<p><em>Por exemplo, Thrace lança uma Lâmina Afiada de Magnitude 3, gastando os 3 Pontos de Magia necessários, e faz o Teste de Perícia de Magia Comum. Como ele está sob os efeitos de um Amplificar de Magnitude 5, lançado por Lilina alguns minutos antes, a Lâmina Afiada conta como se tivesse sido lançada com Magnitude 8 para todos os fins.</em></p>
+<h3 id="arma-verdadeira-tipo"><a class="header" href="#arma-verdadeira-tipo">Arma Verdadeira (Tipo)</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Lançado sobre o tipo especificado de Arma de Combate Corpo a Corpo, este feitiço dobra os dados de dano normais daquela arma. Outros bônus, como Modificadores de Dano, não são afetados. Quem empunha a arma deve jogar o dano da arma duas vezes e somar o resultado.</p>
+<h3 id="bênção"><a class="header" href="#bênção">Bênção</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço concede um bônus a uma perícia do culto. O alvo recebe um bônus de +5% por Magnitude do feitiço. A perícia específica é determinada pelo conjurador, mas deve ser uma das perícias do culto. Por exemplo, um Culto da Terra poderia conceder um bônus a Ofício (Alvenaria), mas um Culto da Guerra poderia conceder o bônus a todas as Perícias com Armas. Esse bônus não pode se acumular com nenhum outro bônus de efeito de feitiço.</p>
+<h3 id="bloqueio-espiritual"><a class="header" href="#bloqueio-espiritual">Bloqueio Espiritual</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Bloqueio Espiritual é uma das maneiras mais poderosas de bloquear a influência maligna de fantasmas, aparições e outras criaturas do mundo espiritual. O beneficiário do Bloqueio Espiritual só pode ser afetado por espíritos com um POD maior que a Magnitude do feitiço ao quadrado.</p>
+<h5 id="eficácia-do-bloqueio-espiritual"><a class="header" href="#eficácia-do-bloqueio-espiritual">Eficácia do Bloqueio Espiritual</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Magnitude do Bloqueio Espiritual</th><th>O Beneficiário Só Pode Ser Ferido por Espíritos com…</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>POD 2 ou mais</td></tr>
+<tr><td>2</td><td>POD 5 ou mais</td></tr>
+<tr><td>3</td><td>POD 10 ou mais</td></tr>
+<tr><td>4</td><td>POD 17 ou mais</td></tr>
+<tr><td>5</td><td>POD 26 ou mais</td></tr>
+<tr><td>6</td><td>POD 37 ou mais</td></tr>
+<tr><td>7</td><td>POD 50 ou mais</td></tr>
+<tr><td>8</td><td>POD 65 ou mais</td></tr>
+<tr><td>9</td><td>POD 82 ou mais</td></tr>
+<tr><td>10</td><td>POD 101 ou mais</td></tr>
+</tbody>
+</table>
+</div>
+<p>Bloqueio Espiritual é incompatível com Absorção, Escudo e Reflexão.</p>
+<h3 id="canalizar-força"><a class="header" href="#canalizar-força">Canalizar Força</a></h3>
+<p>Duração Especial, Posto Iniciado, Toque</p>
+<p>Por meio deste feitiço, o conjurador pode ajudar a impedir que o alvo sofra os efeitos nocivos da Fadiga. O alvo deste feitiço não receberá outro nível de Fadiga por até uma hora por ponto de Magnitude. Este feitiço não pode ser recuperado nem liberado até que termine.</p>
+<h3 id="céu-limpo"><a class="header" href="#céu-limpo">Céu Limpo</a></h3>
+<p>Área Especial, Duração 15, Posto Acólito</p>
+<p>Este feitiço concede uma breve trégua do mau tempo. O conjurador cria condições climáticas amenas e agradáveis em uma área com um diâmetro, em quilômetros, igual à Magnitude do feitiço. A chuva para, o calor sufocante se transforma em brisas frescas, e as nuvens escuras se separam para revelar o sol brilhante e aconchegante. Este feitiço não pode alterar efeitos climáticos criados por magia de Magnitude maior.</p>
+<h3 id="chuva"><a class="header" href="#chuva">Chuva</a></h3>
+<p>Área Especial, Duração 15, Posto Acólito</p>
+<p>Este feitiço concede ao conjurador a capacidade de trazer chuva de um céu limpo. Pela duração do feitiço, a chuva cai do céu em uma área cujo diâmetro, em quilômetros, é igual à Magnitude do feitiço. A chuva pode ser tão forte ou fraca quanto o conjurador desejar; não forte o bastante para causar inundações graves, mas pode ser a diferença entre a vida e a morte para plantas e homens sedentos. Se Chuva for lançado em temperaturas abaixo de zero, cria-se neve em vez disso.</p>
+<h3 id="consagrar"><a class="header" href="#consagrar">Consagrar</a></h3>
+<p>Área Especial, Duração Especial, Posto Sacerdote</p>
+<p>Este feitiço é tão parte da fundação de um templo quanto sua pedra angular, mas pode, na verdade, ser lançado quase em qualquer lugar. Ele cria uma esfera com um raio de 10 metros por ponto de Magnitude. A esfera consagrada é sagrada para o deus do conjurador. Consagrar, por si só, não faz nada para manter estranhos afastados, mas o conjurador do feitiço saberá imediatamente se um feitiço, um espírito ou alguém que não seja membro de seu culto cruzar os limites do feitiço Consagrar.</p>
+<p>Enquanto estiver dentro da área de um feitiço Consagrar, um Iniciado da mesma religião ganha um bônus nos testes de Saber (Teologia Específica) feitos para lançar feitiços de Magia Divina igual a 5% por ponto de Magnitude. Iniciados de outros deuses sofrem uma penalidade igual nesses testes.</p>
+<p>Consagrar exige uma hora por ponto de Magnitude para ser lançado. Este feitiço não pode ser recuperado nem liberado enquanto for mantido. Geralmente é dever do Sacerdote encarregado de um templo ou santuário manter o feitiço.</p>
+<h3 id="contemplar"><a class="header" href="#contemplar">Contemplar</a></h3>
+<p>Duração 15, Posto Iniciado</p>
+<p>O conjurador vê o que outro membro do culto, de posto igual ou inferior, está vivenciando no momento. A imagem é do ponto de vista do membro do culto contemplado, portanto pode haver alguma confusão sobre o que está acontecendo em certas circunstâncias (o membro está dormindo, vendado e assim por diante). Este feitiço não transmite som, apenas imagem e, se o membro estiver morto ou protegido magicamente contra vidência por um feitiço de Magnitude maior, o conjurador ficará efetivamente cego pela duração.</p>
+<h3 id="curar-corpo"><a class="header" href="#curar-corpo">Curar Corpo</a></h3>
+<p>Instantâneo, Posto Acólito, Toque</p>
+<p>Este poderoso feitiço cura instantaneamente um número de Locais de Acerto igual à sua Magnitude. Cada Local de Acerto assim curado é restaurado a seu máximo de Pontos de Vida. O conjurador pode escolher que Locais de Acerto são curados. Curar Corpo cura até locais mutilados, ou religa os decepados, se for lançado dentro de uma hora depois de recebido o Ferimento Grave. Além desse período, é necessário o feitiço Regenerar Membro.</p>
+<h3 id="curar-doençaveneno"><a class="header" href="#curar-doençaveneno">Curar Doença/Veneno</a></h3>
+<p>Instantâneo, Posto Acólito, Toque</p>
+<p>Este feitiço remove os efeitos de qualquer doença ou veneno mundano que aflija o alvo; ou dos mágicos cuja Potência seja menor que a % de Pacto do conjurador.</p>
+<p>Se a doença for resultado de um Espírito da Doença e, portanto, de natureza mágica, o feitiço exorciza o Espírito, desde que seu POD não passe de três vezes a Magnitude do feitiço. <em>Por exemplo, um Curar Doença/Veneno de Magnitude 5 exorcizará qualquer Espírito da Doença com POD 15 ou menos</em>.</p>
+<h3 id="curar-ferimento"><a class="header" href="#curar-ferimento">Curar Ferimento</a></h3>
+<p>Instantâneo, Posto Iniciado, Toque</p>
+<p>Cura um local, devolvendo-lhe todos os seus Pontos de Vida, mas não faz com que um membro decepado se religue ou se regenere.</p>
+<h3 id="curar-mente"><a class="header" href="#curar-mente">Curar Mente</a></h3>
+<p>Instantâneo, Posto Iniciado, Toque</p>
+<p>Este feitiço dá ao conjurador a capacidade de remover perturbações mentais de um único alvo. No caso de loucura induzida por magia ou instabilidades semelhantes, o feitiço funciona de forma permanente se sua Magnitude for igual ou maior que a do distúrbio mágico.</p>
+<h3 id="desarmar"><a class="header" href="#desarmar">Desarmar</a></h3>
+<p>Instantâneo, À Distância, Posto Acólito, Resistir (Persistência)</p>
+<p>Este feitiço dá ao conjurador uma poderosa capacidade de arrancar armas das mãos de um número de alvos igual à Magnitude do feitiço. Quando lançado, o alvo faz um teste de resistência para cada arma ou escudo que tenha nas mãos no momento. Cada teste que falhe significa que o item é arremessado ou arrancado do alvo e cai a 1D6 metros de distância, na direção do conjurador. Ele obviamente não tem efeito sobre armas naturais de nenhum tipo.</p>
+<h3 id="dissipar-elemental"><a class="header" href="#dissipar-elemental">Dissipar Elemental</a></h3>
+<p>Instantâneo, À Distância, Posto Iniciado, Resistir (Resiliência)</p>
+<p>Dissipar Elemental pode ser lançado contra Gnomos, Ondinas, Salamandras, Sílfides ou Sombras. O feitiço afeta um elemental de até um metro cúbico de tamanho por ponto de Magnitude. Falhar em resistir ao feitiço faz com que o elemental seja dissipado e deixa no lugar a substância material de seu corpo.</p>
+<h3 id="dissipar-magia"><a class="header" href="#dissipar-magia">Dissipar Magia</a></h3>
+<p>Instantâneo, À Distância, Posto Iniciado</p>
+<p>Dissipar Magia pode ser lançado contra um alvo geral ou contra um feitiço específico. Dissipar Magia eliminará uma Magnitude combinada de feitiços igual à sua própria Magnitude, começando pelo mais poderoso que esteja afetando o alvo. Se não conseguir eliminar algum feitiço (porque a Magnitude do feitiço é alta demais), então seus efeitos terminam imediatamente e nenhum outro feitiço será eliminado. Um feitiço não pode ser parcialmente eliminado; portanto, um alvo sob os efeitos de um feitiço cuja Magnitude seja maior que a de Dissipar Magia não terá eliminado nenhum dos feitiços que o estejam afetando no momento. O conjurador também pode dirigir Dissipar Magia contra um único feitiço específico.</p>
+<p>Desde que a Magnitude de Dissipar Magia seja igual ou superior à do feitiço-alvo, o feitiço-alvo é eliminado. Dissipar Magia pode ser disparado <em>defensivamente</em> para neutralizar feitiços ofensivos recebidos, usando a Ação de Combate <em>Lançar Feitiço</em>.</p>
+<h3 id="eclipse"><a class="header" href="#eclipse">Eclipse</a></h3>
+<p>Área Especial, Duração 15, Posto Acólito</p>
+<p>Este feitiço transforma o dia em noite por um curto período de tempo. Os animais fogem confusos, as pessoas tendem a questionar o que estão vendo, e o medo se espalha. Qualquer que seja a razão para fazê-lo, o conjurador pode escolher se há crepúsculo ou o negrume da meia-noite em uma área cujo diâmetro, em quilômetros, é igual à Magnitude do feitiço.</p>
+<h3 id="elo-mental"><a class="header" href="#elo-mental">Elo Mental</a></h3>
+<p>Duração 15, À Distância, Posto Iniciado</p>
+<p>Este feitiço permite a transmissão de pensamentos conscientes, do conhecimento de feitiços e de Pontos de Magia entre os participantes. Cada ponto de Magnitude do Elo Mental permite a comunicação de mente para mente entre duas pessoas, seja criando vários pares separados de pessoas ligadas pelo Elo Mental, seja tornando o conjurador o ponto central de uma pequena rede de Elo Mental. No segundo caso, apenas o Aventureiro ‘central’ está ligado diretamente aos outros participantes. Assim, se Alaric estiver ligado a Lilina e a Thrace, Lilina e Thrace não estão ligados entre si.</p>
+<p>O Elo Mental deve ser lançado sobre todos os participantes ao mesmo tempo e se limita a participantes que consintam. Aqueles que participam de um Elo Mental podem usar os feitiços e os Pontos de Magia dos outros a quem estão ligados sem consentimento, mas apenas se tiverem a perícia apropriada para lançá-los; ou seja, para usar um dos feitiços Divinos de Alaric, Lilina deve possuir a perícia Saber (O Trovejante). Feitiços Divinos usados dessa maneira devem ser recuperados normalmente pelo dono original.</p>
+<p>Os participantes de um Elo Mental têm uma vulnerabilidade especial a feitiços que afetem INT, POD, CAR e o moral. Um feitiço desses lançado contra qualquer membro de um Elo Mental afetará todos os que estiverem conectados, embora todos os participantes tenham o direito de resistir individualmente.</p>
+<p>Embora os participantes de um Elo Mental compartilhem Pontos de Magia e pensamentos conscientes, eles continuam a ser entidades próprias. O Elo Mental não inclui pensamentos ocultos, memórias, impulsos inconscientes, perícias ou o conhecimento permanente de feitiços. Qualquer participante pode cortar sua conexão com o Elo Mental com uma Ação de Combate ou saindo da distância do feitiço.</p>
+<h3 id="escudo"><a class="header" href="#escudo">Escudo</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço protege o conjurador de ataques físicos e mágicos. Cada ponto de Magnitude dá ao conjurador <em>ou</em> um Ponto de Armadura em todos os Locais de Acerto, ou um ponto de proteção mágica, como em Escudo de Contramágica, ou uma combinação dos dois. Esses efeitos são cumulativos com outros feitiços de Magia Comum, bem como com qualquer armadura física que o conjurador esteja usando. Escudo é incompatível com Absorção, Bloqueio Espiritual e Reflexão, bem como com outros lançamentos de Escudo sobre o mesmo beneficiário.</p>
+<h3 id="estrondo-do-trovão"><a class="header" href="#estrondo-do-trovão">Estrondo do Trovão</a></h3>
+<p>Área Especial, Instantâneo, À Distância, Posto Acólito, Resistir (Resiliência)</p>
+<p>Este feitiço permite ao conjurador invocar uma poderosa explosão de trovão do céu aberto, dirigida contra seus inimigos. O feitiço afeta uma área ao redor do conjurador igual a 10 vezes a Magnitude, em metros, forçando todos os que não sejam membros do Culto a resistir ao feitiço. Aqueles que falham são derrubados por 1D2 Ações de Combate e ficam surdos por 1D6 minutos. Se alguém obtiver uma falha crítica no teste de resistência ao feitiço, fica permanentemente surdo. Além disso, quaisquer itens de vidro ou cerâmica se estilhaçam automaticamente dentro da área do feitiço.</p>
+<h3 id="excomungar"><a class="header" href="#excomungar">Excomungar</a></h3>
+<p>Permanente, Posto Sacerdote, Resistir (Persistência), Toque</p>
+<p>Este feitiço leva uma hora para ser lançado e corta o elo místico que um adorador desfruta com seu deus, fazendo com que o alvo do feitiço perca imediata e permanentemente toda a Magia Divina do culto do conjurador. Além disso, o alvo também perde a perícia Pacto, liberando qualquer POD dedicado ao deus. O alvo nunca mais poderá aprender ou usar feitiços de Magia Divina do culto, embora ainda possa usar Saber (Teologia Específica) para fins puramente acadêmicos.</p>
+<h3 id="exorcismo"><a class="header" href="#exorcismo">Exorcismo</a></h3>
+<p>Instantâneo, Posto Acólito, Resistir (Persistência), Toque</p>
+<p>Por meio deste feitiço, um conjurador divino apela a seu deus para expulsar um espírito que esteja possuindo um ser corpóreo. Não importa se a possessão é dominante ou oculta. O conjurador deve estar aberto ao mundo espiritual para lançar este feitiço – ele não pode estar protegido por um Bloqueio Espiritual ou efeito semelhante.</p>
+<p>O espírito recebe uma penalidade de –5% por ponto de Magnitude para resistir ao feitiço. Uma falha encerra a possessão, mas deixa o espírito livre para enfrentar qualquer <em>outro</em> alvo próximo em Combate Espiritual, se desejar. Assim, este feitiço pode ser potencialmente perigoso para o conjurador.</p>
+<h3 id="explosão-mental"><a class="header" href="#explosão-mental">Explosão Mental</a></h3>
+<p>Duração 15, À Distância, Posto Iniciado, Resistir (Persistência)</p>
+<p>Este feitiço aplica uma penalidade à INT da vítima igual à Magnitude do feitiço. Isso pode fazer com que o alvo perca o acesso a alguns feitiços de Feitiçaria ou reduzir a magnitude máxima da Magia Comum lançada. Se a INT do alvo for reduzida a menos de 8, ele perde o poder da fala e passa a ter processos de pensamento animalescos.</p>
+<h3 id="extensão"><a class="header" href="#extensão">Extensão</a></h3>
+<p>Duração Especial, Posto Acólito</p>
+<p>Este feitiço prolonga a duração de qualquer feitiço de Magia Divina com a propriedade Duração, pelo tempo que o conjurador desejar mantê-lo. Extensão e o feitiço que ela prolonga são lançados simultaneamente pelo conjurador – essa é uma exceção à regra normal de que apenas um feitiço de Magia Divina pode ser lançado durante uma única Ação de Combate.</p>
+<p>Se o lançamento do feitiço Extensão falhar enquanto o do feitiço ampliado tiver sucesso, o feitiço ampliado não é prolongado e funciona normalmente. Se o lançamento do feitiço ampliado falhar enquanto o do feitiço Extensão tiver sucesso, o feitiço Extensão não é lançado.</p>
+<p>Extensão impede a recuperação ou a liberação tanto do feitiço prolongado quanto da própria Extensão, enquanto o feitiço for mantido.</p>
+<h3 id="fluxo-e-refluxo"><a class="header" href="#fluxo-e-refluxo">Fluxo e Refluxo</a></h3>
+<p>Duração Especial, Posto Iniciado, À Distância</p>
+<p>Este feitiço permite ao conjurador acelerar ou retardar seriamente uma embarcação de qualquer tipo, forçando a água em que ela repousa a empurrá-la mais rápido ou a trabalhar contra ela. O conjurador pode aumentar a velocidade de uma embarcação em metade ou reduzi-la à metade, o que é escolhido no momento do lançamento do feitiço. O feitiço continua até ser encerrado, permitindo que lançamentos mais poderosos do feitiço causem mudanças consideráveis no tempo de viagem de barco, navio ou jangada. Este feitiço não pode ser recuperado nem liberado enquanto for mantido.</p>
+<h3 id="forma-bestial"><a class="header" href="#forma-bestial">Forma Bestial</a></h3>
+<p>Duração 15, Posto Acólito, Toque</p>
+<p>Este feitiço transforma o conjurador e todos os seus pertences pessoais em um animal que seja sagrado para seu culto ou sua fé. O conjurador mantém seus valores de INT, CAR e POD, mas troca seus valores de FOR, DES, CON e TAM pelos valores médios da forma animal e ganha um bônus de +1 por ponto de Magnitude em cada Característica física. Ele também ganha as habilidades naturais da criatura. O animal não pode ser místico nem mágico de forma alguma, e o Mestre deve ter a palavra final sobre que tipo de criatura se encaixaria em um culto específico, se isso não for óbvio.</p>
+<h3 id="fulgor"><a class="header" href="#fulgor">Fulgor</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço encanta uma única arma com um ponto de luz brilhante que dança ao longo de seu fio, sempre reluzindo nos olhos do alvo que se opõe a seus ataques. Qualquer um que tente Aparar uma arma que esteja sob os efeitos de Fulgor, ou Esquivar-se dela, tem seus Testes de Perícia reduzidos em –5% por ponto de Magnitude, por causa da luz ofuscante. Fulgor é incompatível com qualquer magia que aumente o dano ou melhore a perícia com a arma, como Golpe Contundente, Lâmina Afiada ou feitiços semelhantes.</p>
+<h3 id="fúria"><a class="header" href="#fúria">Fúria</a></h3>
+<p>Duração 15, Posto Acólito, Resistir (Persistência), Toque</p>
+<p>O beneficiário deste feitiço é tomado pela sede de sangue, que o faz desconsiderar sua própria segurança e suas lealdades, mas o imbui de vigor e capacidade de combate tremendos.</p>
+<p>Pela duração do feitiço, as perícias de Combate Corpo a Corpo do beneficiário são aumentadas em metade, seu Modificador de Dano aumenta em um nível e ele tem sucesso automático em qualquer teste, oposto ou sem oposição, de Resiliência ou Fadiga… embora um Ferimento Grave ainda o incapacite. No entanto, em troca, ele não pode Aparar, Esquivar-se nem lançar nenhuma magia enquanto estiver sob a influência da Fúria.</p>
+<p>Alvos que não estejam dispostos recebem uma chance de resistir. Normalmente, o beneficiário permanece em estado de Fúria por toda a duração do feitiço, mas os Mestres podem permitir que um Aventureiro em Fúria se livre dos efeitos com um teste de Persistência sem oposição. No fim do feitiço, o beneficiário cai imediatamente dois níveis de Fadiga. Fúria não pode ser combinada com Fanatismo – a Fúria sempre terá precedência nesses casos.</p>
+<h3 id="ilusão"><a class="header" href="#ilusão">Ilusão</a></h3>
+<p>Duração 15, À Distância, Posto Iniciado, Resistir (Especial)</p>
+<p>Este feitiço é usado para modificar temporariamente as <em>projeções</em> sensoriais de um único alvo; por exemplo, uma vaca pode ser levada a parecer um tigre, soar como um lobo uivante quando muge, cheirar a rosas, ter gosto de caramelo, parecer gelada ao toque ou uma combinação disso tudo. O conjurador pode ajustar uma projeção sensorial por ponto de Magnitude. Uma vez definida, a ilusão não pode mais ser modificada pela duração do feitiço.</p>
+<p>Dependendo do alvo, a ilusão pode se estender por até sua Magnitude, em metros, em qualquer dimensão. Para cobrir um alvo maior, vários lançamentos de Ilusão podem ser combinados; assim, uma pequena fortaleza poderia ser levada a parecer uma colina coberta de sarças, por exemplo.</p>
+<p>Se o feitiço for lançado diretamente sobre um alvo vivo que não esteja disposto, ele pode resistir com sua Resiliência. Observadores que interajam com a ilusão têm direito a um teste oposto de Persistência contra o feitiço, para resistir a quaisquer efeitos psicossomáticos debilitantes que ele crie, ou seja, surdez, dor, náusea e assim por diante. A ilusão em si é incapaz de causar dano, mas o alvo por baixo dela permanece tão perigoso quanto era antes do feitiço.</p>
+<h3 id="invocação-de-elemental"><a class="header" href="#invocação-de-elemental">Invocação de Elemental</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço invoca um elemental associado aos domínios do deus. Por exemplo, cultos associados a um deus da Terra invocariam Gnomos. O conjurador invoca um elemental de um metro cúbico por ponto de Magnitude em 1D3 Rodadas de Combate, e ele permanece na área por toda a duração do feitiço. Por razões óbvias, o conjurador deve ter acesso ao mesmo volume do material do elemento para lançar este feitiço com sucesso. Se houver menos volume disponível, então o conjurador pode animar o material com um elemental menor, se desejado. O elemental segue as instruções do conjurador pela duração do feitiço, mas se dispersa quando o feitiço expira.</p>
+<h3 id="invocar-ventos"><a class="header" href="#invocar-ventos">Invocar Ventos</a></h3>
+<p>Área Especial, Duração 15, Posto Acólito</p>
+<p>Permite ao conjurador invocar os ventos ou dobrá-los à sua vontade, em uma área cujo diâmetro, em quilômetros, é igual à Magnitude do feitiço. A força máxima dos ventos que o conjurador pode controlar ou invocar depende de seu Posto no Culto. Acólitos podem invocar até Ventos Moderados; Sacerdotes, até Vendavais; e Sumos Sacerdotes, até Furacões (veja a tabela Força do Vento no capítulo Mestrando Lendas). Se o conjurador puder controlar o vento, ele pode reduzi-lo a Calmaria ou mudar sua direção, se desejar. Este feitiço não pode alterar efeitos climáticos criados por magia de Magnitude maior.</p>
+<h3 id="lança-solar"><a class="header" href="#lança-solar">Lança Solar</a></h3>
+<p>Instantâneo, À Distância, Posto Sacerdote, Resistir (Esquiva)</p>
+<p>Este feitiço só funciona sob a luz direta do sol. Quando lançado, um feixe de luz com dois metros de largura desce do céu para fulminar um único alvo. Se o alvo não se esquivar, a luz abrasadora o queimará, causando 2D6 de dano por Local de Acerto (jogue separadamente para cada local). Pontos de Armadura não são eficazes contra esse dano, que conta tanto como dano mágico quanto como dano de fogo.</p>
+<h3 id="loucura"><a class="header" href="#loucura">Loucura</a></h3>
+<p>Instantâneo, À Distância, Posto Iniciado, Resistir (Persistência)</p>
+<p>Este feitiço faz com que o alvo perca o contato com a realidade e se torne um lunático balbuciante. Loucura não tem efeito sobre alvos inconscientes, alvos sem uma Característica INT ou alvos que estejam no momento sob o efeito de outro feitiço que influencie a sanidade de Magnitude maior.</p>
+<p>Alvos que não consigam resistir balbuciam e deliram incontrolavelmente por um número de minutos igual à Magnitude do feitiço. As vítimas realizarão Ações de Combate aleatórias durante esse período. Jogue 1D6. 1: Mover-se para atacar em Combate Corpo a Corpo um alvo aleatório. 2: Correr em uma direção aleatória. 3: Lançar um feitiço em um alvo aleatório. 4: Usar um ataque à distância contra um alvo aleatório. 5: Gritar com um alvo aleatório. 6: Dançar freneticamente. Em situações fora de combate, o Mestre deve permitir que o alvo realize ações passivas, mas talvez mais assustadoras ou divertidas.</p>
+<h3 id="meditar"><a class="header" href="#meditar">Meditar</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço concede a um único alvo a capacidade de recuperar sua força mágica por meio da meditação mística. Isso exige que o alvo passe um quarto de hora em solidão, sem interrupção, mas restaurará todos os Pontos de Magia gastos do alvo depois desse tempo. Essa meditação não é profunda e pode ser interrompida por qualquer contato externo, mas o alvo pode fazer um Teste de Perícia de Persistência para ignorar quaisquer estímulos externos que poderiam despertá-lo (desde que não seja um ataque direto).</p>
+<h3 id="medo"><a class="header" href="#medo">Medo</a></h3>
+<p>Instantâneo, À Distância, Posto Iniciado, Resistir (Persistência)</p>
+<p>Este feitiço faz com que o alvo seja tomado por um medo avassalador. Medo não tem efeito sobre alvos inconscientes, alvos sem uma Característica INT ou alvos que estejam no momento sob o efeito de outro feitiço de controle de emoções de Magnitude maior.</p>
+<p>Alvos que não consigam resistir fogem aterrorizados por um número de minutos igual à Magnitude do feitiço. As vítimas evitarão entrar em combate, a menos que sejam forçadas a isso.</p>
+<h3 id="nevoeiro"><a class="header" href="#nevoeiro">Nevoeiro</a></h3>
+<p>Área Especial, Duração 15, Posto Acólito</p>
+<p>O conjurador cria um nevoeiro denso que obscurece toda a visão e abafa a audição, em uma área com um diâmetro, em quilômetros, igual à Magnitude do feitiço. Qualquer um pego no nevoeiro tem sua perícia Percepção reduzida à metade. O nevoeiro permanecerá na área em que foi lançado, mas pode ser empurrado para longe ou disperso por um vento significativamente forte. Este feitiço é útil para mover furtivamente grandes números de animais ou tropas.</p>
+<h3 id="reflexão"><a class="header" href="#reflexão">Reflexão</a></h3>
+<p>Duração 15, À Distância, Posto Iniciado</p>
+<p>Este feitiço reflete feitiços recebidos que sejam dirigidos ao alvo ou a seu equipamento, redirecionando o feitiço de volta ao conjurador original. Ele não terá nenhum efeito sobre feitiços que já estejam afetando o alvo. Os efeitos da Reflexão dependem da Magnitude relativa dela mesma e do feitiço recebido – veja a tabela Resultados da Reflexão para mais detalhes.</p>
+<p>Reflexão é incompatível com Absorção, Bloqueio Espiritual e Escudo.</p>
+<h5 id="resultados-da-reflexão"><a class="header" href="#resultados-da-reflexão">Resultados da Reflexão</a></h5>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>A Magnitude do Feitiço Recebido é…</th><th>Efeito</th></tr>
+</thead>
+<tbody>
+<tr><td>Igual à Magnitude da Reflexão ou mais fraca que ela.</td><td>O feitiço recebido é refletido, e a Reflexão permanece.</td></tr>
+<tr><td>1 ou mais pontos mais forte que a Magnitude da Reflexão.</td><td>A Reflexão é eliminada, e o feitiço recebido faz efeito.</td></tr>
+</tbody>
+</table>
+</div>
+<h3 id="regenerar-membro"><a class="header" href="#regenerar-membro">Regenerar Membro</a></h3>
+<p>Concentração Especial, Posto Acólito, Toque</p>
+<p>Este feitiço faz com que um local decepado ou mutilado por um Ferimento Grave se regenere ou, se o local separado ainda estiver presente, com que ele se religue a seu coto.</p>
+<p>Regenerar Membro leva um número de rodadas igual aos PV do local para religá-lo ou repará-lo, tempo durante o qual o conjurador deve manter a concentração no feitiço. O Local de Acerto é imediatamente restaurado a 1 Ponto de Vida no fim desse período. Regenerar um local decepado funciona da mesma maneira, mas leva minutos em vez de rodadas.</p>
+<h3 id="relâmpago"><a class="header" href="#relâmpago">Relâmpago</a></h3>
+<p>Instantâneo, À Distância, Posto Iniciado, Resistir (Esquiva)</p>
+<p>Este feitiço faz com que um raio crepitante dispare da mão do conjurador em direção ao alvo. Se o alvo não se esquivar do raio, o feitiço causará 3D6 de dano em um Local de Acerto especificado. A armadura natural ou vestida não oferece nenhuma proteção contra esse dano, mas a proteção mágica oferece. No entanto, quaisquer Pontos de Armadura <em>mágicos</em> que o alvo possua são reduzidos em 1 PA por ponto de Magnitude.</p>
+<h3 id="respirar-água"><a class="header" href="#respirar-água">Respirar Água</a></h3>
+<p>Duração Especial, Posto Iniciado, Toque</p>
+<p>Respirar Água permite que uma criatura que respira ar respire debaixo d’água (ela ainda poderá respirar ar também), por até uma hora por ponto de Magnitude. Este feitiço não pode ser recuperado nem liberado até que termine.</p>
+<h3 id="ressuscitar"><a class="header" href="#ressuscitar">Ressuscitar</a></h3>
+<p>Concentração Especial, Posto Sacerdote, Resistir (Persistência), Toque</p>
+<p>Este feitiço traz os mortos de volta à vida. O corpo do falecido deve estar presente e não pode ter perdido nenhum Local de Acerto vital para a vida. Se o alvo morreu por doença ou veneno, o mal deve ser eliminado primeiro, ou o feitiço falhará.</p>
+<p>Ressuscitar invoca o espírito do falecido para que se aproxime de seu antigo corpo. O conjurador do feitiço deve então persuadir o espírito que retorna a entrar novamente em seu corpo – enquanto aqueles com objetivos inacabados ou em busca de vingança podem estar mais que dispostos a voltar à vida, aqueles que morreram em dor prolongada, por velhice ou doença persistente, podem não ficar nada felizes com um retorno à corporeidade e podem resistir à invocação.</p>
+<p>Ressuscitar leva um número de horas igual à Característica POD do alvo para fazer efeito, tempo durante o qual o conjurador deve manter a concentração no feitiço. Um Aventureiro ressuscitado volta à vida com zero Pontos de Vida em todos os locais.</p>
+<p>Após a morte, Ressuscitar deve ser lançado dentro de um número de dias igual à Magnitude do feitiço; caso contrário, a magia falha automaticamente.</p>
+<h3 id="riso"><a class="header" href="#riso">Riso</a></h3>
+<p>Duração 15, À Distância, Posto Iniciado, Resistir (Persistência)</p>
+<p>Este feitiço contagia os inimigos do conjurador com o riso, tornando as atividades comuns difíceis e exaustivas. O conjurador escolhe um número de alvos igual à Magnitude do feitiço, e todos eles devem resistir ao feitiço individualmente. Aqueles que falham ficam sujeitos a gargalhadas convulsivas pela duração do feitiço, sofrendo uma penalidade de –20% em todos os Testes de Perícia relacionados à DES e um nível de Fadiga quando o feitiço expira.</p>
+<h3 id="romper-espírito"><a class="header" href="#romper-espírito">Romper Espírito</a></h3>
+<p>Instantâneo, Posto Sacerdote, Resistir (Resiliência)</p>
+<p>Este feitiço rompe o vínculo entre corpo e alma, com efeito devastador. O alvo pode resistir ao feitiço opondo sua Resiliência ao teste de Saber (Teologia Específica) feito pelo conjurador para lançar o feitiço. Se a tentativa de resistência falhar, então o alvo morre. Se o teste de resistência for bem-sucedido, então o alvo sofre um ponto de dano para cada dois pontos de Magnitude do feitiço em cada Local de Acerto simultaneamente. Isso ainda pode, em alguns casos, resultar na morte do alvo do feitiço, se ele falhar em outros testes de Resiliência pelo dano sofrido.</p>
+<h3 id="sempre-verde"><a class="header" href="#sempre-verde">Sempre-verde</a></h3>
+<p>Duração Especial, Posto Iniciado, Toque</p>
+<p>Este feitiço concede ao conjurador a capacidade de abençoar uma única planta para que ela se torne imune aos estragos do clima natural. Uma árvore não perderá suas folhas, as flores não deixarão de brotar e desabrochar mesmo no inverno, e as trepadeiras se espalharão durante o calor fulminante do alto verão. Embora este feitiço altere o estado natural da planta encantada, ela permanece saudável – ainda que algumas plantas possam não conseguir dar sementes se encantadas dessa maneira. Este feitiço não pode ser recuperado nem liberado enquanto for mantido.</p>
+<h3 id="tiro-certeiro"><a class="header" href="#tiro-certeiro">Tiro Certeiro</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Tiro Certeiro guia magicamente a trajetória dos projéteis arremessados ou disparados pelo beneficiário, de modo que eles quase sempre acertem, não importando os modificadores situacionais ou a cobertura, desde que o alvo esteja dentro da distância da arma.</p>
+<p>Pela duração do feitiço, qualquer teste de ataque de projétil que falhe é tratado como um sucesso. Falhas críticas, sucessos normais e sucessos críticos não são afetados. O alvo do ataque de projétil ainda pode tentar Aparar ou Esquivar-se normalmente.</p>
+<p>Tiro Certeiro não pode ser combinado com Dardo Veloz, Flecha de Fogo ou Projétil Múltiplo – o Tiro Certeiro sempre terá precedência nesses casos. Tentativas de Ataque Preciso não funcionam enquanto este feitiço estiver em operação.</p>
+<h3 id="visão-da-alma"><a class="header" href="#visão-da-alma">Visão da Alma</a></h3>
+<p>Duração 15, Posto Iniciado, Toque</p>
+<p>Este feitiço permite ao beneficiário ver a aura de POD de qualquer um para quem olhe, o que lhe possibilita discernir os Pontos de Magia atuais daquela criatura, bem como a natureza de quaisquer feitiços ativos, a origem de sua magia e quaisquer itens encantados que a criatura esteja carregando. Ele também permite ao beneficiário enxergar o mundo espiritual.</p>
+
+                    </main>
+
+                    <nav class="nav-wrapper" aria-label="Page navigation">
+                        <!-- Mobile navigation buttons -->
+                            <a rel="prev" href="../pt-BR/8_Magia_Comum.html" class="mobile-nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                            </a>
+
+                            <a rel="next prefetch" href="../pt-BR/10_Feitiçaria.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                                <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                            </a>
+
+                        <div style="clear: both"></div>
+                    </nav>
+                </div>
+            </div>
+
+            <nav class="nav-wide-wrapper" aria-label="Page navigation">
+                    <a rel="prev" href="../pt-BR/8_Magia_Comum.html" class="nav-chapters previous" title="Previous chapter" aria-label="Previous chapter" aria-keyshortcuts="Left">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/></svg></span>
+                    </a>
+
+                    <a rel="next prefetch" href="../pt-BR/10_Feitiçaria.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
+                        <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/></svg></span>
+                    </a>
+            </nav>
+
+        </div>
+
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
+
+
+
+        <script>
+            window.playground_copyable = true;
+        </script>
+
+
+        <script src="../elasticlunr-ef4e11c1.min.js"></script>
+        <script src="../mark-09e88c2c.min.js"></script>
+        <script src="../searcher-09f2665d.js"></script>
+
+        <script src="../clipboard-1626706a.min.js"></script>
+        <script src="../highlight-abc7f01d.js"></script>
+        <script src="../book-609e4cb8.js"></script>
+
+        <!-- Custom JS scripts -->
+
+
+
+    </div>
+    </body>
+</html>
