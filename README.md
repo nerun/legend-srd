@@ -19,7 +19,7 @@ This project is led by [Daniel Dias Rodrigues](https://github.com/nerun) (a.k.a.
 
 Please, take the time to read my very short _Apologetic Manifesto of the Universal Format_ ([en-US](manifesto%20en_US.md), [pt-BR](manifesto%20pt_BR.md)), where I explain the reasons for this project, and for choosing the UTF-8 format and the markdown language.
 
-### A Work in progress
+### Project status
 
 #### Conversion to markdown
 
