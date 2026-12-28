@@ -51,7 +51,7 @@ Gods demand service from their followers, in the form of quests. The nature and 
 
 Many cults have rituals or myth-cycles that must be enacted again and again as lesser quests. For example, to advance in the cult of the Thunderer, Alaric must enter the underground pits in the Vale of Storms and fight his way past the snake-men who dwell there until he finds the Great Green Gong and sounds it. Completing this lesser quest increases his Pact score by 1D4+1%. Every aspiring follower of the Thunderer in Alaric's tribe undertakes this quest.
 
-By contrast, every great quest is unique and extremely perilous. Great quests do not re-enact tired old ancient myths – they forge brave new legends! 
+By contrast, every great quest is unique and extremely perilous. Great quests do not re-enact tired old ancient myths – they forge brave new legends!
 
 #### Limits to Dedicated POW
 
@@ -194,7 +194,7 @@ Duration 15, Rank Initiate, Touch
 
 The caster requests that his god boosts the magical abilities of the recipient. While the spell is in effect all castings of Common Magic with the Progressive trait have their Magnitude boosted by the Magnitude of this spell. No Common Magic spell can have its Magnitude boosted beyond 10. This increase in Magnitude does not cost the recipient any more Magic Points than normal.
 
-_For example, Thrace casts a Magnitude 3 Bladesharp, spending the required 3 Magic Points and makes the Common Magic Skill Test. Since he is currently under the effects of a Magnitude 5 Amplify cast by Lilina a few minutes before, the Bladesharp counts as having been cast with Magnitude 8 for all purposes._ 
+_For example, Thrace casts a Magnitude 3 Bladesharp, spending the required 3 Magic Points and makes the Common Magic Skill Test. Since he is currently under the effects of a Magnitude 5 Amplify cast by Lilina a few minutes before, the Bladesharp counts as having been cast with Magnitude 8 for all purposes._
 
 ### Aphrodisiac
 
@@ -392,7 +392,7 @@ Heals one location back to its full Hit Points but will not cause a severed limb
 
 ### Illusion
 
-Duration 15, Ranged, Rank Initiate, Resist Special
+Duration 15, Ranged, Rank Initiate, Resist (Special)
 
 This spell is used to temporarily modify the sensory _projections_ of a single target, for example a cow can be made to look like a tiger, sound like a howling wolf when it moos, smell of roses, taste of butterscotch, feel like it is icy cold, or a combination of these. The caster can adjust one sensory projection per point of Magnitude. Once set, the illusion can no longer be modified for the duration of the spell.
 

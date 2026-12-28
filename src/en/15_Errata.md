@@ -152,6 +152,7 @@ This chapter is not part of the original book. It lists the errors found in the 
 | Cure Disease/Poison     | as long its POW                            | as long as its POW                                                          |
 | Elemental Summoning     | Combat Rounds and remains in               | Combat Rounds and it remains in                                             |
 | Heal Body               | the Regrow Limb spell                      | the Regenerate Limb spell                                                   |
+| Illusion                | Resist Special                             | Resist (Special), as in the Detect X spell                                  |
 | Mindlink                | morale-effecting                           | morale-affecting                                                            |
 
 ### 10. Sorcery
@@ -224,6 +225,9 @@ The following points look like errors, but the book does not make clear what the
   - **Entertainer's Smile** (Common Magic): the bonus is granted to the caster, but applies to the _target's_ next test, and the spell has neither the Touch nor the Ranged trait.
   - **Extinguish** (Common Magic): the Magnitudes cover Flame, Small Fire, Large Fire and Inferno, but not the Large Flame of the Fire and Heat table.
   - **Light** (Common Magic): the radius is one metre per point of Magnitude, but the spell is Magnitude 1 and not Progressive.
+  - **Pact** (Divine Magic): an Initiate can dedicate at most one quarter of his POW, but in Alaric's Tale Alaric dedicates 4 points with POW 14 (14/4 = 3.5). The book does not say whether to round up.
+  - **Shield** (Divine Magic): the effects are cumulative with "other Common Magic spells", but Shield is a Divine Magic spell.
+  - **Sureshot** (Divine Magic): the text mentions "Precise Attack attempts", but there is no such rule in the book.
   - **Guild of Assassins** (Guilds, Factions and Cults): the Guild Skills are identical to the Order Skills of the Order of the Black Serpent, including Sorcery (Black Serpent Grimoire), which suggests a copying error.
   - **Magic** (Gamemastering Legend): the text mentions "four magic systems", but the book presents only three: Common Magic, Divine Magic and Sorcery.
 
